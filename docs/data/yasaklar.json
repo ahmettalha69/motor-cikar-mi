@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T23:14+03:00",
+ "guncelleme": "2026-12-08T23:28+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -1659,6 +1659,123 @@
    }
   },
   {
+   "id": "81-tatil-2026-12-08",
+   "plaka": 81,
+   "il": "Düzce",
+   "gunler": [
+    "2026-12-08",
+    "2026-12-09"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Düzce’de eğitime 1 gün ara verildi!",
+   "kaynaklar": [
+    {
+     "url": "https://www.haberizlenim.com/duzce-de-egitime-1-gun-ara-verildi-motosikletlerin-trafige-cikisi-kisitlandi/202564/",
+     "baslik": "Düzce’de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı!",
+     "tarih": "2026-12-07T06:18+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/yerel-haberler/duzce/duzcede-egitime-1-gun-ara-verildi-43405474",
+     "baslik": "Düzce'de eğitime 1 gün ara verildi",
+     "tarih": "2026-12-07T17:14+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05QTFhdXJJeFJWTVFBc0QyNldoV2gzM08zUk1kaWVHWnlyUVdHanJROGVXYVg1OWJOcmRNOEdmbmNWVkNJZllzV0hvdS0xc2ZFQ2hBOVUyRG90a1FvSFVqdlVPOGpTQllBR1NWaTVjLTVUY1VEV1E?oc=5",
+     "baslik": "Düzce'de Eğitime 8 Aralık'ta Ara Verildi - Zonguldak Haber - Son Dakika",
+     "tarih": "2026-12-07T22:31+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZXZVeDQ4OTN4WDk3eEJ4WHFvbkNUR2s4ckZ3dGpYTjJGRWhjWUZQSE9fdlg2RGMxaTlTcmVwRjR5ZVloOUt6Ny0wNlRteFhiVDBkbzRKUVJBeUd0TFZYV05vanUtWWVGbXpjZzVMNDFJTEtoWWNVSm9WWkRtcFlES2thdVlQUk00RlhsTFFvemxxTU5JR0N0Sw?oc=5",
+     "baslik": "Düzce'de kar tatili! Valilikten peş peşe tedbir kararları",
+     "tarih": "2026-12-07T09:52+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZUtXVUNNM1RuUmp3czVXN2FBQ193ZVlpaHdOTEpCSVRlS05DeVBTcmJhMDluWVB4WmpycWNnNlM2Nm14MzlnNVdvWS0tU0VoT1hiSUY0cFhlNXB2Nmc4MzBhSlhRQ3hRV3gtU1lBVWMxbEIzcjRkZ3p0UU95NF8tbmhPRTY4TkJBRUVwV2pNTHllU1NsUElUcjdwS2lEWk92eS1F0gGjAUFVX3lxTE9lS1dVQ00zVG5SandzNVc3YUFDX3dlWWlod05MSkJJVGVLTkN5UFNyYmEwOW5ZUHhaanJxY2c2UzY2bXgzOWc1V29ZLS1TRWhPWGJJRjRwWGU1cHY2ZzgzMGFKWFFDeFFXeC1TWUFVYzFsQjNyNGRnenRRT3k0Xy1uaE9FNjhOQkFFRXBXak1MeWVTU2xQSVRyN3BLaURaT3Z5LUU?oc=5",
+     "baslik": "Son dakika! Düzce'de okullar tatil edildi! Valilik duyurdu",
+     "tarih": "2026-12-07T20:33+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXl1bHRJb1FNazB4VDNUNmZDRkxQMmNFN1prRXN5ZnNFajJWYzZ0ZUtZSEhkYlEwZ2l0QXpxd3d1eGZtT21FVU1mTC1MM0JlZjNqTFhQUnFNbjZ0VDRsS09sUjRJVHdiVEhYV2VfNmx6REk0RnBFRG5ESDNXbmhSeVhUeWF4THZ3MEQtN2N5ZGVzTzhzd2k3eGZzZFJpVS1VekZhOHBxOFg?oc=5",
+     "baslik": "Düzce’de kar tatili uzatıldı, motosikletlere trafik kısıtlaması getirildi",
+     "tarih": "2026-12-07T20:57+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV043MWhBUG95ZnN2ZERYal9RSWFiQUcyNVh5R185clh3OXpub3VWaVBqU1pmbjNyNXkzRVJva1B5WnF6YlNLaUpyZ25MUUt5aXA0ZVhybGRkdk81aG5WQ3dPeWd6M05zakl1dlRRbTFqbEQxYXVpeTE4bzdwUVVfOGpsdUR6UUlTWmpmOW5oYjJHbTJ6TEFtUHg0eXlDSnE0YkMyYTB5OHJncjBkUnfSAVdBVV95cUxOSXBOdUVSbUhWRk9LLUlVdTNQaW1lOGF3el9wTmlSSGRSNHRDVlNyNE5KSktDbF80UV83TldvRmZaWG5XRTJnbTBUMGdsTjZkUC1DV1YwYmM?oc=5",
+     "baslik": "Düzce'de Eğitime 1 Gün Ara Verildi, Motosikletlere Kısıtlama Getirildi",
+     "tarih": "2026-12-07T20:57+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG0zZ1BMVDh6Z19hV2xxbjBZYXZ1cUExcWhBbVYtQTNJUWNBQXpveHQtWnVXWTV3Y0lGUW8xWjU2Vzd6ZmhnQmxhSmFaS3dYVEZ4OUxmam1ySHZlQUxiRWpfMHhJV3Ayb2hyeTdTYkt1eUlLTUVyYi1IVDJkZzNhRktVZzJKOTFtVjQzOGtSR3J2X21VUEN6QXhLQkpnSV9ZZ1N3VldvV1NuWXNfbHBWMkJhYXlhTXJQYnRHVA?oc=5",
+     "baslik": "Düzce’de kar tatili uzatıldı, motosikletlere trafik kısıtlaması getirildi İhlas Haber Ajansı",
+     "tarih": "2026-12-07T20:57+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeGJLazY5aUNMUTdyTmhjVFdlVm95bEpKNEI2WkRNRXVZQVVHaXFWUGFfWkg5MkR2Qm8xX05FQUhHTkpuOWViMmswZWFLbG5MNG5kX29QLU03ZDhzbEx5OUZaUlZoaFVsV1FiMXk0cktGVkR0MFl5cF83Q1RLUHUzOVY0VjFqRF91QmREZFlxZw?oc=5",
+     "baslik": "Düzce'de kar tatili uzatıldı! Valilik yeni kararları duyurdu",
+     "tarih": "2026-12-07T21:05+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM0ZGOHd1dU1TSmotM3JLZ21yMUVPWkptSTFfYWRXbzh5NHhXRENfMzJybGQ1d01xTWZkSFY5X3RaMzlCVzR0M3NNek83RG1ONWhMT0FQY1oxMVVHbWVTRDVFNFpNTXptckE4VmFMNFpyUG1JbnU5VDYxSV9xZkNQR0FqZldkZzRFajBrMFVacThLOVVnVi04cmpDRU93OS0wRXFVTGFMMjlTTDFjcURMUVhLU2Y2bFpO0gG-AUFVX3lxTE9nZmIzZmhmLXQwUjdKWnEyVE1HbjVMU3VzM3gyQThMZExURnZVWFZlMlhZVk5pNDNMc0o1RjNHMkhQVDR4THRVTE1ENElTYTFBZVJGVGZZaTlzdnJTcjRFYmxJRGtLblJWTzduYl94SmNXeUlCRkJRSElQSU13Ml9sWE5sNEQxWlJtd1F4eHh4VmQ1dm9Tc1F0N1ZlNzBzNzNTV0NWQlRBQ20xZ0dFSGlaOWNBMHBGSmF0Z0JGRHc?oc=5",
+     "baslik": "Düzce’de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı! - MUDANYA Gazetesi",
+     "tarih": "2026-12-07T22:45+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JcE51RVJtSFZGT0stSVV1M1BpbWU4YXd6X3BOaVJIZFI0dENWU3I0TkpKS0NsXzRRXzdOV29GZlpYbldFMmdtMFQwZ2xONmRQLUNXVjBiY9IBV0FVX3lxTE5JcE51RVJtSFZGT0stSVV1M1BpbWU4YXd6X3BOaVJIZFI0dENWU3I0TkpKS0NsXzRRXzdOV29GZlpYbldFMmdtMFQwZ2xONmRQLUNXVjBiYw?oc=5",
+     "baslik": "Düzce'de Eğitime 1 Gün Ara Verildi, Motosikletlere Kısıtlama Getirildi",
+     "tarih": "2026-12-07T20:57+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ0tKTmdDMDVoTmdRRU5BazVpd2tCQXVWVE1NdnY1SjVJanlURXlQWHcxa1hMOUZkb2hxVjNzUGNTeGFKSENFY3paU3AzN0l4a0FjclE3SDVkUHJyRnlwb2VveUN0a1MzWHNGNDNmN2EtZVlfRTh2N2l0SzFtWUR2X3dpa2NwallNbHFXT1ZOT1I4VmxxZmZPcjlCSDU1OS1FejNvTVZDSEFzdDRoQVpFM9IBtgFBVV95cUxNZ3UxOHV4U2NKX29hM3luR3BuLVh1TlRyMG9XMGVsQnRoRUl0OVlWdkdWcGtjMHZUelR6eHg4UVpfeDVMYWFvMFhNdFJ0eG9LcFBVYzJ1Z0RaMHRWeGgtM0E0T1pBQlplU19ZMXVUNDNENjBlRDNMNml5NWdhZW1nb3lNR3Q1V3gxdGFJb194THlfT0Z0Q2ozdDNKZXBQY1JvNnZqV2dzUy0tSDIzMTlpcUVqZTYwQQ?oc=5",
+     "baslik": "Düzce’de kar tatili uzatıldı, motosikletlere trafik kısıtlaması getirildi",
+     "tarih": "2026-12-07T20:57+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkdoUEl4c0o1a0FvV29CbkpuYTRWdXdCWmM0VUkxcl8wYVpqWFBHVm9nUkczZWItT2ZqbmJyeDFNRHpuSGJYdExPWW9GWGs1NGpJczRLUUhmMmUyNm1PU2lEbGhRQ0tUaDdQRlQ2Ym1NVEJTbDRjY2dBV3QyMl9JV0xhd2RUMFEyX1RHSlR6VTRBem1zTWU1SWx0bFhZdXV3NHhwTjJkZWVwRy0zMG1OVGYtV2xNUlV4b2ZZTEdjcG45X2hFSTNJ?oc=5",
+     "baslik": "Düzce'de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı!",
+     "tarih": "2026-12-07T22:40+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://bolgeninsesigazetesi.com/duzce-de-kar-tatili-uzatildi-motosikletlere-trafik-kisitlamasi-getirildi",
+     "baslik": "Düzce’de kar tatili uzatıldı, motosikletlere trafik kısıtlaması getirildi",
+     "tarih": "2026-12-07T22:37+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazJ0eERMM05XLXd1eDZnbFNhY09jbVBnUVFERUI1M285NXVPRmlteC0td3JpU1FicC1zTVZjUzh6UUszak1SeTJKMWkwSnFVTU5wdXNqaEdSc0MtTW5rUXNBN2xGUjlPbVpFTnp1dTVwaEpIT0F4TVBUMExzazI1VC1pTEdYVk5BWTVqeVZJZkctSXVRb0N3djBZbklrYnpVNlZJZGUtMWNQMF9BVUpOVGY5VGg?oc=5",
+     "baslik": "Düzce’de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı!",
+     "tarih": "2026-12-07T23:04+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.pusulagazetesi.com.tr/egitime-1-gun-daha-kar-engeli",
+     "baslik": "Eğitime 1 gün daha kar engeli",
+     "tarih": "2026-12-08T03:57+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-08T17:38+03:00",
+   "guncelleme": "2026-12-08T23:28+03:00",
+   "surum": 16,
+   "bildirim": {
+    "surum": 16
+   }
+  },
+  {
    "id": "04-tatil-2026-12-08",
    "plaka": 4,
    "il": "Ağrı",
@@ -2707,116 +2824,6 @@
    "surum": 16,
    "bildirim": {
     "surum": 16
-   }
-  },
-  {
-   "id": "81-tatil-2026-12-08",
-   "plaka": 81,
-   "il": "Düzce",
-   "gunler": [
-    "2026-12-08"
-   ],
-   "kapsam": "il geneli",
-   "dogrulandi": false,
-   "kesin": true,
-   "ozet": "Düzce’de eğitime 1 gün ara verildi!",
-   "kaynaklar": [
-    {
-     "url": "https://www.haberizlenim.com/duzce-de-egitime-1-gun-ara-verildi-motosikletlerin-trafige-cikisi-kisitlandi/202564/",
-     "baslik": "Düzce’de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı!",
-     "tarih": "2026-12-07T06:18+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.hurriyet.com.tr/yerel-haberler/duzce/duzcede-egitime-1-gun-ara-verildi-43405474",
-     "baslik": "Düzce'de eğitime 1 gün ara verildi",
-     "tarih": "2026-12-07T17:14+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05QTFhdXJJeFJWTVFBc0QyNldoV2gzM08zUk1kaWVHWnlyUVdHanJROGVXYVg1OWJOcmRNOEdmbmNWVkNJZllzV0hvdS0xc2ZFQ2hBOVUyRG90a1FvSFVqdlVPOGpTQllBR1NWaTVjLTVUY1VEV1E?oc=5",
-     "baslik": "Düzce'de Eğitime 8 Aralık'ta Ara Verildi - Zonguldak Haber - Son Dakika",
-     "tarih": "2026-12-07T22:31+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZXZVeDQ4OTN4WDk3eEJ4WHFvbkNUR2s4ckZ3dGpYTjJGRWhjWUZQSE9fdlg2RGMxaTlTcmVwRjR5ZVloOUt6Ny0wNlRteFhiVDBkbzRKUVJBeUd0TFZYV05vanUtWWVGbXpjZzVMNDFJTEtoWWNVSm9WWkRtcFlES2thdVlQUk00RlhsTFFvemxxTU5JR0N0Sw?oc=5",
-     "baslik": "Düzce'de kar tatili! Valilikten peş peşe tedbir kararları",
-     "tarih": "2026-12-07T09:52+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZUtXVUNNM1RuUmp3czVXN2FBQ193ZVlpaHdOTEpCSVRlS05DeVBTcmJhMDluWVB4WmpycWNnNlM2Nm14MzlnNVdvWS0tU0VoT1hiSUY0cFhlNXB2Nmc4MzBhSlhRQ3hRV3gtU1lBVWMxbEIzcjRkZ3p0UU95NF8tbmhPRTY4TkJBRUVwV2pNTHllU1NsUElUcjdwS2lEWk92eS1F0gGjAUFVX3lxTE9lS1dVQ00zVG5SandzNVc3YUFDX3dlWWlod05MSkJJVGVLTkN5UFNyYmEwOW5ZUHhaanJxY2c2UzY2bXgzOWc1V29ZLS1TRWhPWGJJRjRwWGU1cHY2ZzgzMGFKWFFDeFFXeC1TWUFVYzFsQjNyNGRnenRRT3k0Xy1uaE9FNjhOQkFFRXBXak1MeWVTU2xQSVRyN3BLaURaT3Z5LUU?oc=5",
-     "baslik": "Son dakika! Düzce'de okullar tatil edildi! Valilik duyurdu",
-     "tarih": "2026-12-07T20:33+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXl1bHRJb1FNazB4VDNUNmZDRkxQMmNFN1prRXN5ZnNFajJWYzZ0ZUtZSEhkYlEwZ2l0QXpxd3d1eGZtT21FVU1mTC1MM0JlZjNqTFhQUnFNbjZ0VDRsS09sUjRJVHdiVEhYV2VfNmx6REk0RnBFRG5ESDNXbmhSeVhUeWF4THZ3MEQtN2N5ZGVzTzhzd2k3eGZzZFJpVS1VekZhOHBxOFg?oc=5",
-     "baslik": "Düzce’de kar tatili uzatıldı, motosikletlere trafik kısıtlaması getirildi",
-     "tarih": "2026-12-07T20:57+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV043MWhBUG95ZnN2ZERYal9RSWFiQUcyNVh5R185clh3OXpub3VWaVBqU1pmbjNyNXkzRVJva1B5WnF6YlNLaUpyZ25MUUt5aXA0ZVhybGRkdk81aG5WQ3dPeWd6M05zakl1dlRRbTFqbEQxYXVpeTE4bzdwUVVfOGpsdUR6UUlTWmpmOW5oYjJHbTJ6TEFtUHg0eXlDSnE0YkMyYTB5OHJncjBkUnfSAVdBVV95cUxOSXBOdUVSbUhWRk9LLUlVdTNQaW1lOGF3el9wTmlSSGRSNHRDVlNyNE5KSktDbF80UV83TldvRmZaWG5XRTJnbTBUMGdsTjZkUC1DV1YwYmM?oc=5",
-     "baslik": "Düzce'de Eğitime 1 Gün Ara Verildi, Motosikletlere Kısıtlama Getirildi",
-     "tarih": "2026-12-07T20:57+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG0zZ1BMVDh6Z19hV2xxbjBZYXZ1cUExcWhBbVYtQTNJUWNBQXpveHQtWnVXWTV3Y0lGUW8xWjU2Vzd6ZmhnQmxhSmFaS3dYVEZ4OUxmam1ySHZlQUxiRWpfMHhJV3Ayb2hyeTdTYkt1eUlLTUVyYi1IVDJkZzNhRktVZzJKOTFtVjQzOGtSR3J2X21VUEN6QXhLQkpnSV9ZZ1N3VldvV1NuWXNfbHBWMkJhYXlhTXJQYnRHVA?oc=5",
-     "baslik": "Düzce’de kar tatili uzatıldı, motosikletlere trafik kısıtlaması getirildi İhlas Haber Ajansı",
-     "tarih": "2026-12-07T20:57+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeGJLazY5aUNMUTdyTmhjVFdlVm95bEpKNEI2WkRNRXVZQVVHaXFWUGFfWkg5MkR2Qm8xX05FQUhHTkpuOWViMmswZWFLbG5MNG5kX29QLU03ZDhzbEx5OUZaUlZoaFVsV1FiMXk0cktGVkR0MFl5cF83Q1RLUHUzOVY0VjFqRF91QmREZFlxZw?oc=5",
-     "baslik": "Düzce'de kar tatili uzatıldı! Valilik yeni kararları duyurdu",
-     "tarih": "2026-12-07T21:05+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM0ZGOHd1dU1TSmotM3JLZ21yMUVPWkptSTFfYWRXbzh5NHhXRENfMzJybGQ1d01xTWZkSFY5X3RaMzlCVzR0M3NNek83RG1ONWhMT0FQY1oxMVVHbWVTRDVFNFpNTXptckE4VmFMNFpyUG1JbnU5VDYxSV9xZkNQR0FqZldkZzRFajBrMFVacThLOVVnVi04cmpDRU93OS0wRXFVTGFMMjlTTDFjcURMUVhLU2Y2bFpO0gG-AUFVX3lxTE9nZmIzZmhmLXQwUjdKWnEyVE1HbjVMU3VzM3gyQThMZExURnZVWFZlMlhZVk5pNDNMc0o1RjNHMkhQVDR4THRVTE1ENElTYTFBZVJGVGZZaTlzdnJTcjRFYmxJRGtLblJWTzduYl94SmNXeUlCRkJRSElQSU13Ml9sWE5sNEQxWlJtd1F4eHh4VmQ1dm9Tc1F0N1ZlNzBzNzNTV0NWQlRBQ20xZ0dFSGlaOWNBMHBGSmF0Z0JGRHc?oc=5",
-     "baslik": "Düzce’de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı! - MUDANYA Gazetesi",
-     "tarih": "2026-12-07T22:45+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JcE51RVJtSFZGT0stSVV1M1BpbWU4YXd6X3BOaVJIZFI0dENWU3I0TkpKS0NsXzRRXzdOV29GZlpYbldFMmdtMFQwZ2xONmRQLUNXVjBiY9IBV0FVX3lxTE5JcE51RVJtSFZGT0stSVV1M1BpbWU4YXd6X3BOaVJIZFI0dENWU3I0TkpKS0NsXzRRXzdOV29GZlpYbldFMmdtMFQwZ2xONmRQLUNXVjBiYw?oc=5",
-     "baslik": "Düzce'de Eğitime 1 Gün Ara Verildi, Motosikletlere Kısıtlama Getirildi",
-     "tarih": "2026-12-07T20:57+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ0tKTmdDMDVoTmdRRU5BazVpd2tCQXVWVE1NdnY1SjVJanlURXlQWHcxa1hMOUZkb2hxVjNzUGNTeGFKSENFY3paU3AzN0l4a0FjclE3SDVkUHJyRnlwb2VveUN0a1MzWHNGNDNmN2EtZVlfRTh2N2l0SzFtWUR2X3dpa2NwallNbHFXT1ZOT1I4VmxxZmZPcjlCSDU1OS1FejNvTVZDSEFzdDRoQVpFM9IBtgFBVV95cUxNZ3UxOHV4U2NKX29hM3luR3BuLVh1TlRyMG9XMGVsQnRoRUl0OVlWdkdWcGtjMHZUelR6eHg4UVpfeDVMYWFvMFhNdFJ0eG9LcFBVYzJ1Z0RaMHRWeGgtM0E0T1pBQlplU19ZMXVUNDNENjBlRDNMNml5NWdhZW1nb3lNR3Q1V3gxdGFJb194THlfT0Z0Q2ozdDNKZXBQY1JvNnZqV2dzUy0tSDIzMTlpcUVqZTYwQQ?oc=5",
-     "baslik": "Düzce’de kar tatili uzatıldı, motosikletlere trafik kısıtlaması getirildi",
-     "tarih": "2026-12-07T20:57+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkdoUEl4c0o1a0FvV29CbkpuYTRWdXdCWmM0VUkxcl8wYVpqWFBHVm9nUkczZWItT2ZqbmJyeDFNRHpuSGJYdExPWW9GWGs1NGpJczRLUUhmMmUyNm1PU2lEbGhRQ0tUaDdQRlQ2Ym1NVEJTbDRjY2dBV3QyMl9JV0xhd2RUMFEyX1RHSlR6VTRBem1zTWU1SWx0bFhZdXV3NHhwTjJkZWVwRy0zMG1OVGYtV2xNUlV4b2ZZTEdjcG45X2hFSTNJ?oc=5",
-     "baslik": "Düzce'de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı!",
-     "tarih": "2026-12-07T22:40+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://bolgeninsesigazetesi.com/duzce-de-kar-tatili-uzatildi-motosikletlere-trafik-kisitlamasi-getirildi",
-     "baslik": "Düzce’de kar tatili uzatıldı, motosikletlere trafik kısıtlaması getirildi",
-     "tarih": "2026-12-07T22:37+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazJ0eERMM05XLXd1eDZnbFNhY09jbVBnUVFERUI1M285NXVPRmlteC0td3JpU1FicC1zTVZjUzh6UUszak1SeTJKMWkwSnFVTU5wdXNqaEdSc0MtTW5rUXNBN2xGUjlPbVpFTnp1dTVwaEpIT0F4TVBUMExzazI1VC1pTEdYVk5BWTVqeVZJZkctSXVRb0N3djBZbklrYnpVNlZJZGUtMWNQMF9BVUpOVGY5VGg?oc=5",
-     "baslik": "Düzce’de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı!",
-     "tarih": "2026-12-07T23:04+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:59+03:00",
-   "surum": 15,
-   "bildirim": {
-    "surum": 15
    }
   },
   {
