@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T19:19+03:00",
+ "guncelleme": "2026-12-08T19:33+03:00",
  "kayitlar": [
   {
    "id": "55-202612081544-2",
@@ -184,11 +184,23 @@
      "baslik": "Motosiklet ve motokuryelerin trafiğe çıkışı kısıtlandı",
      "tarih": "2026-12-07T23:45+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.gazetegercek.com.tr/samsun-valiligi-az-once-bildirdi-bu-saat-itibariyle-yasaklandi/246615",
+     "baslik": "Samsun Valiliği az önce bildirdi: bu saat itibariyle yasaklandı",
+     "tarih": "2026-12-08T10:39+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.kamu3.com/samsunda-motosiklet-ve-motokuryelerin-trafige-cikisi-kisitlandi/1413051",
+     "baslik": "Samsun’da motosiklet ve motokuryelerin trafiğe çıkışı kısıtlandı",
+     "tarih": "2026-12-08T10:47+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:35+03:00",
-   "guncelleme": "2026-12-08T19:05+03:00",
-   "surum": 28,
+   "guncelleme": "2026-12-08T19:33+03:00",
+   "surum": 30,
    "bildirim": {
     "yeni": true,
     "surum": 2,
