@@ -2,7 +2,8 @@ name: Tara
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # 15 dakikada bir (GitHub yoğunken birkaç dakika gecikebilir)
+    # 15 dakikada bir. Dakikalar bilerek :00/:15/:30/:45 değil: GitHub o anlarda çok yoğun, çalıştırmaları geciktirip atlayabiliyor.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:          # Actions sekmesinden elle çalıştırmak için
   push:
     paths:
