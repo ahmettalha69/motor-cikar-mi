@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T17:59+03:00",
+ "guncelleme": "2026-12-08T18:11+03:00",
  "kayitlar": [
   {
    "id": "55-202612081544-2",
@@ -160,11 +160,23 @@
      "baslik": "Samsun'da motosiklet ve motokuryelere trafik kısıtlaması",
      "tarih": "2026-12-08T09:51+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.milliyet.com.tr/yerel-haberler/samsun/samsunda-motosikletlerin-trafige-cikisi-kar-ve-7717407",
+     "baslik": "Samsun'da motosikletlerin trafiğe çıkışı kar ve buzlanma nedeniyle yasaklandı",
+     "tarih": "2026-12-07T22:42+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://dogruhaber.com.tr/samsunda-motosiklet-ve-motokuryelerin-trafige-cikisi-kisitlandi",
+     "baslik": "Samsun'da motosiklet ve motokuryelerin trafiğe çıkışı kısıtlandı",
+     "tarih": "2026-12-08T02:37+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:35+03:00",
-   "guncelleme": "2026-12-08T17:59+03:00",
-   "surum": 24,
+   "guncelleme": "2026-12-08T18:11+03:00",
+   "surum": 26,
    "bildirim": {
     "yeni": true,
     "surum": 2,
@@ -1360,6 +1372,70 @@
    }
   },
   {
+   "id": "52-tatil-2026-12-07",
+   "plaka": 52,
+   "il": "Ordu",
+   "gunler": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
+   ],
+   "kapsam": "bazı ilçeler",
+   "dogrulandi": true,
+   "kesin": true,
+   "ozet": "Tatil edilen bölgelerden İlçe merkezindeki okullara taşıma yoluyla gelen Özel Eğitim öğrencileri;",
+   "kaynaklar": [
+    {
+     "url": "https://www.ordu.gov.tr/basin-duyurusu-2026-40",
+     "baslik": "Basın Duyurusu (2026-40)",
+     "tarih": "2026-12-07T12:00+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.ordu.gov.tr/basin-duyurusu-2026-39",
+     "baslik": "Basın Duyurusu (2026-39)",
+     "tarih": "2026-12-07T12:00+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.ordu.gov.tr/basin-duyurusu-2026-42",
+     "baslik": "Basın Duyurusu (2026-42)",
+     "tarih": "2026-12-08T17:38+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.ordu.gov.tr/basin-duyurusu-2026-41",
+     "baslik": "Basın Duyurusu (2026-41)",
+     "tarih": "2026-12-08T17:38+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/egitim/bir%C3%A7ok-il-ve-il%C3%A7ede-e%C4%9Fitime-ara-verildi/ar-AA2j2NXC",
+     "baslik": "Birçok il ve ilçede eğitime ara verildi",
+     "tarih": "2026-12-08T02:35+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.ordu.gov.tr/basin-duyurusu-2026-43",
+     "baslik": "Basın Duyurusu (2026-43)",
+     "tarih": "2026-12-08T18:11+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/egitim/bircok-il-ve-ilcede-egitime-ara-verildi-43405216",
+     "baslik": "Birçok il ve ilçede eğitime ara verildi",
+     "tarih": "2026-12-07T13:57+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-08T17:38+03:00",
+   "guncelleme": "2026-12-08T18:11+03:00",
+   "surum": 7,
+   "bildirim": {
+    "surum": 7
+   }
+  },
+  {
    "id": "71-tatil-2026-12-09",
    "plaka": 71,
    "il": "Kırıkkale",
@@ -1461,13 +1537,19 @@
      "baslik": "İstanbul'da kar tatili! Arnavutköy'de öğleden sonraki dersler iptal edildi",
      "tarih": "2026-12-07T07:01+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.milliyet.com.tr/gundem/istanbulda-kar-tatili-arnavutkoyde-ogleden-sonraki-dersler-iptal-edildi-7716101",
+     "baslik": "İstanbul'da kar tatili! Arnavutköy'de öğleden sonraki dersler iptal edildi",
+     "tarih": "2026-12-07T07:01+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:59+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-08T18:11+03:00",
+   "surum": 3,
    "bildirim": {
-    "surum": 2
+    "surum": 3
    }
   },
   {
@@ -1657,57 +1739,6 @@
    "surum": 7,
    "bildirim": {
     "surum": 7
-   }
-  },
-  {
-   "id": "52-tatil-2026-12-07",
-   "plaka": 52,
-   "il": "Ordu",
-   "gunler": [
-    "2026-12-07",
-    "2026-12-08"
-   ],
-   "kapsam": "bazı ilçeler",
-   "dogrulandi": true,
-   "kesin": true,
-   "ozet": "Tatil edilen bölgelerden İlçe merkezindeki okullara taşıma yoluyla gelen Özel Eğitim öğrencileri;",
-   "kaynaklar": [
-    {
-     "url": "https://www.ordu.gov.tr/basin-duyurusu-2026-40",
-     "baslik": "Basın Duyurusu (2026-40)",
-     "tarih": "2026-12-07T12:00+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://www.ordu.gov.tr/basin-duyurusu-2026-39",
-     "baslik": "Basın Duyurusu (2026-39)",
-     "tarih": "2026-12-07T12:00+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://www.ordu.gov.tr/basin-duyurusu-2026-42",
-     "baslik": "Basın Duyurusu (2026-42)",
-     "tarih": "2026-12-08T17:38+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://www.ordu.gov.tr/basin-duyurusu-2026-41",
-     "baslik": "Basın Duyurusu (2026-41)",
-     "tarih": "2026-12-08T17:38+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://www.msn.com/tr-tr/haber/egitim/bir%C3%A7ok-il-ve-il%C3%A7ede-e%C4%9Fitime-ara-verildi/ar-AA2j2NXC",
-     "baslik": "Birçok il ve ilçede eğitime ara verildi",
-     "tarih": "2026-12-08T02:35+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:38+03:00",
-   "surum": 5,
-   "bildirim": {
-    "surum": 5
    }
   },
   {
@@ -1906,13 +1937,19 @@
      "baslik": "Birçok il ve ilçede eğitime ara verildi",
      "tarih": "2026-12-08T02:35+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/egitim/bircok-il-ve-ilcede-egitime-ara-verildi-43405216",
+     "baslik": "Birçok il ve ilçede eğitime ara verildi",
+     "tarih": "2026-12-07T13:57+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:38+03:00",
-   "surum": 4,
+   "guncelleme": "2026-12-08T18:11+03:00",
+   "surum": 5,
    "bildirim": {
-    "surum": 4
+    "surum": 5
    }
   },
   {
@@ -2171,13 +2208,19 @@
      "baslik": "Erzincan'da Kar ve Dondurucu Soğuk Nedeniyle Eğitimlere Bir Gün Ara Verildi",
      "tarih": "2026-12-07T20:36+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/egitim/bircok-il-ve-ilcede-egitime-ara-verildi-43405216",
+     "baslik": "Birçok il ve ilçede eğitime ara verildi",
+     "tarih": "2026-12-07T13:57+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:59+03:00",
-   "surum": 16,
+   "guncelleme": "2026-12-08T18:11+03:00",
+   "surum": 17,
    "bildirim": {
-    "surum": 16
+    "surum": 17
    }
   },
   {
@@ -2589,13 +2632,19 @@
      "baslik": "Ardahan'da Yoğun Kar Yağışı Nedeniyle Tüm Okullar ve Kreşler Tatil Edildi",
      "tarih": "2026-12-07T20:27+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/egitim/bircok-il-ve-ilcede-egitime-ara-verildi-43405216",
+     "baslik": "Birçok il ve ilçede eğitime ara verildi",
+     "tarih": "2026-12-07T13:57+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:46+03:00",
-   "surum": 4,
+   "guncelleme": "2026-12-08T18:11+03:00",
+   "surum": 5,
    "bildirim": {
-    "surum": 4
+    "surum": 5
    }
   },
   {
@@ -2739,11 +2788,17 @@
      "baslik": "Birçok il ve ilçede eğitime ara verildi",
      "tarih": "2026-12-08T02:35+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/egitim/bircok-il-ve-ilcede-egitime-ara-verildi-43405216",
+     "baslik": "Birçok il ve ilçede eğitime ara verildi",
+     "tarih": "2026-12-07T13:57+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:38+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-08T18:11+03:00",
+   "surum": 4,
    "bildirim": {
     "surum": 3
    }
