@@ -146,3 +146,12 @@ def test_gercek_yapi_menu_ve_cerez_atlanir(monkeypatch):
     assert d.baslik == "Trafik Tedbiri Basın Duyurusu !"
     assert d.analiz["baslangic"] == datetime(2026, 12, 7, 0, tzinfo=TZ)
     assert d.analiz["bitis"] == datetime(2026, 12, 8, 8, tzinfo=TZ)
+
+
+def test_bozuk_html_kapanmamis_pencere():
+    # Çerez penceresinin div'i kapanmamış: içerik pencerenin içine düşüyor gibi görünse de okunmalı.
+    html = GERCEK_DETAY.replace('</p></div></div>\n<h2 class="page-title">', '</p>\n<h2 class="page-title">')
+    baslik, govde, tarih = kaynaklar._icerik_ve_tarih(html, datetime(2026, 12, 8, 17, tzinfo=TZ))
+    assert baslik == "Trafik Tedbiri Basın Duyurusu !"
+    assert "motokuryelerin 07.12.2026" in govde
+    assert tarih.date().isoformat() == "2026-12-06"

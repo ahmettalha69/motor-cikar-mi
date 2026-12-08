@@ -66,8 +66,12 @@ def oturum() -> requests.Session:
 def _getir(s: requests.Session, url: str) -> requests.Response:
     r = s.get(url, timeout=ZAMAN_ASIMI, allow_redirects=True)
     r.raise_for_status()
-    if not r.encoding or r.encoding.lower() == "iso-8859-1":
-        r.encoding = r.apparent_encoding
+    if "charset" not in r.headers.get("Content-Type", "").lower():
+        try:
+            r.content.decode("utf-8")
+            r.encoding = "utf-8"
+        except UnicodeDecodeError:
+            r.encoding = r.apparent_encoding
     return r
 
 
@@ -104,25 +108,28 @@ def _tarih_bul(metin: str) -> datetime | None:
 
 
 def _icerik_ve_tarih(html: str, simdi: datetime) -> tuple[str, str, datetime]:
-    soup = BeautifulSoup(html, "html.parser")
+    # html5lib bozuk HTML'i tarayıcıyla aynı biçimde onarır; basit okuyucular iç içe etiketleri farklı kurabiliyor.
+    soup = BeautifulSoup(html, "html5lib")
     for etiket in soup(["script", "style"]):
         etiket.decompose()
+
+    # Valiliklerin ortak altyapısı: başlık .page-title, metin .icerik. Temizlikten önce alınır.
+    pt = soup.select_one(".page-title")
+    icerik = soup.select_one(".icerik")
+    if icerik and len(icerik.get_text(strip=True)) > 40:
+        baslik = pt.get_text(" ", strip=True) if pt else ""
+        govde = icerik.get_text("\n", strip=True)
+        tarih = _tarih_bul((pt.parent.get_text(" ", strip=True) if pt and pt.parent else "")) or _tarih_bul(govde)
+        if tarih is None or tarih.date() == simdi.date() or tarih > simdi:
+            tarih = simdi
+        return baslik, govde, tarih
+
     for etiket in soup.select(_GURULTU):
         etiket.decompose()
-
     baslik = ""
     h = soup.select_one(".page-title") or soup.find("h1") or soup.find("h2")
     if h:
         baslik = h.get_text(" ", strip=True)
-
-    # Valiliklerin ortak altyapısında duyuru metni .icerik içinde durur.
-    icerik = soup.select_one(".icerik")
-    if icerik and len(icerik.get_text(strip=True)) > 40:
-        govde = icerik.get_text("\n", strip=True)
-        tarih = _tarih_bul(soup.get_text(" ", strip=True))
-        if tarih is None or tarih.date() == simdi.date() or tarih > simdi:
-            tarih = simdi
-        return baslik, govde, tarih
 
     # En çok paragraf metni barındıran blok = duyurunun gövdesi
     en_iyi, puan = None, 0
@@ -171,11 +178,16 @@ def valilik_tara(il: dict, goruldu: set, simdi: datetime, tercih: str | None = N
                 hata = f"{yol}: {type(e).__name__}: {str(e)[:120]}"
                 continue
             basarili = True
-            soup = BeautifulSoup(r.text, "html.parser")
-            for etiket in soup.select(_GURULTU):
-                etiket.decompose()
+            soup = BeautifulSoup(r.text, "html5lib")
+            liste = soup.select(".ministry-announcements")
+            if liste:  # ortak altyapı: sadece duyuru listesinin içindeki linkler
+                linkler = [a for kutu in liste for a in kutu.find_all("a", href=True)]
+            else:
+                for etiket in soup.select(_GURULTU):
+                    etiket.decompose()
+                linkler = soup.find_all("a", href=True)
             n = 0
-            for a in soup.find_all("a", href=True):
+            for a in linkler:
                 metin = a.get_text(" ", strip=True)
                 url = urljoin(r.url, a["href"]).split("#")[0]
                 if len(metin) < 12 or not _detay_linki_mi(url, il["site"]):
