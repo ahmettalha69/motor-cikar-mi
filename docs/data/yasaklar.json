@@ -1,6 +1,36 @@
 {
- "guncelleme": "2026-12-08T21:25+03:00",
+ "guncelleme": "2026-12-08T21:39+03:00",
  "kayitlar": [
+  {
+   "id": "04-202612082359",
+   "plaka": 4,
+   "il": "Ağrı",
+   "baslangic": "2026-12-08T23:59+03:00",
+   "bitis": "2026-12-10T08:00+03:00",
+   "bitis_turu": "saat",
+   "kapsam": [
+    "motokurye"
+   ],
+   "dogrulandi": false,
+   "kesin": true,
+   "son_teyit": "2026-12-08T02:33+03:00",
+   "ozet": "Ağrı'da olumsuz hava koşulları nedeniyle eğitime ara verildi",
+   "kaynaklar": [
+    {
+     "url": "https://gazetememur.com/egitim/agrida-egitime-bir-gun-daha-ara-motokuryelere-de-yasak-geldi,c06xkDNJ40COnDX0crBU-Q",
+     "baslik": "Ağrı'da olumsuz hava koşulları nedeniyle eğitime ara verildi",
+     "tarih": "2026-12-08T02:33+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-08T21:39+03:00",
+   "guncelleme": "2026-12-08T21:39+03:00",
+   "surum": 1,
+   "bildirim": {
+    "yeni": true,
+    "surum": 1
+   }
+  },
   {
    "id": "55-202612081544-2",
    "plaka": 55,
@@ -1587,7 +1617,7 @@
     "2026-12-08",
     "2026-12-09"
    ],
-   "kapsam": "belirtilmedi",
+   "kapsam": "il geneli",
    "dogrulandi": false,
    "kesin": true,
    "ozet": "Ağrı’da Kar Tatili Kararı!",
@@ -1603,13 +1633,19 @@
      "baslik": "Ağrı’da kar ve buzlanma nedeniyle eğitime 1 gün ara verildi",
      "tarih": "2026-12-07T19:00+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://gazetememur.com/egitim/agrida-egitime-bir-gun-daha-ara-motokuryelere-de-yasak-geldi,c06xkDNJ40COnDX0crBU-Q",
+     "baslik": "Ağrı'da olumsuz hava koşulları nedeniyle eğitime ara verildi",
+     "tarih": "2026-12-08T02:33+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T21:25+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-08T21:39+03:00",
+   "surum": 3,
    "bildirim": {
-    "surum": 2
+    "surum": 3
    }
   },
   {
