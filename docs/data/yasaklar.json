@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T18:24+03:00",
+ "guncelleme": "2026-12-08T18:38+03:00",
  "kayitlar": [
   {
    "id": "55-202612081544-2",
@@ -172,11 +172,17 @@
      "baslik": "Samsun'da motosiklet ve motokuryelerin trafiğe çıkışı kısıtlandı",
      "tarih": "2026-12-08T02:37+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.milliyet.com.tr/yerel-haberler/samsun/samsunda-motosiklet-ve-motorkuryelerin-trafige-7717417",
+     "baslik": "Samsun'da motosiklet ve motorkuryelerin trafiğe çıkışı kısıtlandı",
+     "tarih": "2026-12-08T08:47+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:35+03:00",
-   "guncelleme": "2026-12-08T18:11+03:00",
-   "surum": 26,
+   "guncelleme": "2026-12-08T18:38+03:00",
+   "surum": 27,
    "bildirim": {
     "yeni": true,
     "surum": 2,
