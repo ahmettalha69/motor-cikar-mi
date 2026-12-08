@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T19:05+03:00",
+ "guncelleme": "2026-12-08T19:19+03:00",
  "kayitlar": [
   {
    "id": "55-202612081544-2",
@@ -1056,7 +1056,7 @@
    "id": "69-202612071610",
    "plaka": 69,
    "il": "Bayburt",
-   "baslangic": "2026-12-07T16:10+03:00",
+   "baslangic": "2026-12-07T16:02+03:00",
    "bitis": "2026-12-08T10:10+03:00",
    "bitis_turu": "belirtilmemis",
    "kapsam": [
@@ -1073,11 +1073,17 @@
      "baslik": "Bayburt'ta kar yağışı nedeniyle yarın eğitime ara verildi",
      "tarih": "2026-12-07T16:10+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/guncel/haber-bayburt-valiligi-kar-nedeniyle-yarin-egitime-ara-v-20501690/",
+     "baslik": "Bayburt Valiliği kar nedeniyle yarın eğitime ara verdi, motosiklete kısıtlama getirdi",
+     "tarih": "2026-12-07T16:02+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:35+03:00",
-   "guncelleme": "2026-12-08T17:35+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-08T19:19+03:00",
+   "surum": 3,
    "bildirim": {
     "yeni": true,
     "bitti": true,
@@ -1494,6 +1500,32 @@
    ],
    "olusturma": "2026-12-08T17:38+03:00",
    "guncelleme": "2026-12-08T17:38+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
+   }
+  },
+  {
+   "id": "68-tatil-2026-12-09",
+   "plaka": 68,
+   "il": "Aksaray",
+   "gunler": [
+    "2026-12-09"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Eğitime kar engeli! Aksaray’da okullar tatil edildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.cnnturk.com/turkiye/egitime-kar-engeli-aksarayda-okullar-tatil-edildi-3504067",
+     "baslik": "Eğitime kar engeli! Aksaray’da okullar tatil edildi",
+     "tarih": "2026-12-08T00:05+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-08T19:19+03:00",
+   "guncelleme": "2026-12-08T19:19+03:00",
    "surum": 1,
    "bildirim": {
     "surum": 1
@@ -2574,13 +2606,19 @@
      "baslik": "Bayburt'ta okullara bir gün daha ara verildi",
      "tarih": "2026-12-07T20:31+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/guncel/haber-bayburt-valiligi-kar-nedeniyle-yarin-egitime-ara-v-20501690/",
+     "baslik": "Bayburt Valiliği kar nedeniyle yarın eğitime ara verdi, motosiklete kısıtlama getirdi",
+     "tarih": "2026-12-07T16:02+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:38+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-08T19:19+03:00",
+   "surum": 3,
    "bildirim": {
-    "surum": 2
+    "surum": 3
    }
   },
   {
