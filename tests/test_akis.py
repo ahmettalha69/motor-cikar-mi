@@ -107,3 +107,42 @@ def test_bildirimler():
     assert len(giden) == 1 and "yasak başladı" in giden[0]
     bildirimleri_gonder(kayit, SIMDI + timedelta(days=1), lambda m: giden.append(m) or True)
     assert len(giden) == 2 and "yasak bitti" in giden[1]
+
+
+# Valiliklerin ortak altyapısına benzeyen sayfa: menü linkleri, çerez penceresi, .icerik gövdesi
+GERCEK_LISTE = """<html><body>
+<header><nav class="navbar"><div class="dropdown-menu">
+  <a href="/vali-yardimcisi-mustafa-ayhan">Vali Yardımcısı Mustafa Ayhan</a>
+  <a href="/kamu-hizmet-standartlari">Kamu Hizmet Standardı Belgeleri</a></div></nav></header>
+<div class="modal"><a href="/cerez-politikasi-ve-gizlilik">Gizlilik ve Çerez Politikası Metni</a></div>
+<div class="lefside-menu"><ul class="nav"><li class="nav-item"><a href="/basin-aciklamalari">Basın Açıklamaları</a></li></ul></div>
+<div class="row"><div class="col"><div class="ministry-announcements">
+  <a href="/asilsiz-yardim-talepleri-hakkinda-basin-duyurusu">Asılsız Yardım Talepleri Hakkında Basın Duyurusu</a>
+  <a href="/trafik-tedbiri-basin-duyurusu-06122026">Trafik Tedbiri Basın Duyurusu !</a>
+</div></div></div></body></html>"""
+
+GERCEK_DETAY = """<html><body>
+<div class="modal"><div class="modal-content"><h1>Teknik olarak web sitemizde kullanılan çerez türleri</h1>
+<p>Web sitemizi ziyaret edenlerin kişisel verilerini 6698 sayılı Kanun uyarınca işlemekte ve gizliliğini korumaktayız. Çerezler küçük metin dosyalarıdır.</p></div></div>
+<h2 class="page-title">Trafik Tedbiri Basın Duyurusu !</h2><span>06.12.2026</span>
+<div class="icerik"><div>
+<p>Meteoroloji Genel Müdürlüğü’nce yapılan son değerlendirmelere göre;</p>
+<p>Kocaeli’de bugün (06.12.2026 Pazar) akşam saatlerinden sonra kuvvetli kar yağışı beklenmektedir.</p>
+<p>Motosiklet, scooter, elektrikli scooter ve motokuryelerin 07.12.2026 Pazartesi 00.00 ile 08.12.2026 Salı 08.00 saatleri arasında trafiğe çıkması tedbiren yasaklanmıştır.</p>
+<p>Kamuoyuna saygıyla duyurulur.</p></div></div></body></html>"""
+
+
+def test_gercek_yapi_menu_ve_cerez_atlanir(monkeypatch):
+    monkeypatch.setattr(kaynaklar, "_getir", _sahte_getir({
+        "/basin-aciklamalari": GERCEK_LISTE, "/duyurular": GERCEK_LISTE, "/haberler": GERCEK_LISTE,
+        "/trafik-tedbiri-basin-duyurusu-06122026": GERCEK_DETAY,
+        "/asilsiz-yardim-talepleri-hakkinda-basin-duyurusu": "<html><body><div class='icerik'><p>Vatandaşlarımızın dikkatine, asılsız yardım talepleri hakkında.</p></div></body></html>",
+    }))
+    s = kaynaklar.valilik_tara(AD["Kocaeli"], set(), datetime(2026, 12, 6, 14, tzinfo=TZ))
+    assert s.ok
+    assert not any("vali-yardimcisi" in u or "cerez" in u or "kamu-hizmet" in u for u in s.incelenen)
+    assert len(s.duyurular) == 1
+    d = s.duyurular[0]
+    assert d.baslik == "Trafik Tedbiri Basın Duyurusu !"
+    assert d.analiz["baslangic"] == datetime(2026, 12, 7, 0, tzinfo=TZ)
+    assert d.analiz["bitis"] == datetime(2026, 12, 8, 8, tzinfo=TZ)

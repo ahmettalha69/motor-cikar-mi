@@ -58,8 +58,8 @@ _KALDIRMA = re.compile(
 # "kaldırılıncaya kadar" gibi ifadeler kaldırma değil, yasağın süresini anlatır.
 _KALDIRMA_DEGIL = re.compile(r"kaldırıl(?:ıncaya|ana|ana dek) kadar|sona erene kadar|sona erinceye kadar")
 _ACIK_UCLU = re.compile(
-    r"(?:ikinci|yeni|tekrar|başka) bir (?:açıklama|duyuru|karar)|aksi (?:bir )?(?:açıklama|duyuru|karar)|"
-    r"kaldırıl(?:ıncaya|ana) kadar|ikinci bir talimat"
+    r"(?:ikinci|yeni|tekrar|başka) (?:bir )?(?:açıklama|duyuru|karar|talimat)\w* (?:kadar|dek|yapılıncaya|yapılana)|"
+    r"aksi (?:bir )?(?:açıklama|duyuru|karar)|kaldırıl(?:ıncaya|ana) kadar"
 )
 _SURE = re.compile(r"(\d+|bir|iki|üç|dört)\s+(gün|saat)\s+(?:süreyle|boyunca|süre ile)")
 _SAYI = {"bir": 1, "iki": 2, "üç": 3, "dört": 4}
@@ -68,24 +68,38 @@ _SAYI = {"bir": 1, "iki": 2, "üç": 3, "dört": 4}
 _GUN_ADI = r"pazartesi|salı|çarşamba|perşembe|cumartesi|cuma|pazar"
 _AY = "|".join(AYLAR)
 _REL = r"bu gece|bu akşam|bu sabah|bugün|yarın sabah|yarın akşam|yarın gece|yarın|dün gece|dün akşam|dün"
-_SAAT = r"(?P<hh>[01]?\d|2[0-4])[.:](?P<mm>[0-5]\d)"
 _SON = r"(?:\s+(?P<son>itibaren|itibarıyla|itibariyle|itibari ile|kadar|sonra|başlayarak|dek))?"
 
+
+def _tarih(p: str) -> str:
+    """'7 Aralık [2026]', '07.12.2026' ya da 'yarın' gibi bir tarih; grup adları p ön ekli."""
+    return (
+        rf"(?:(?P<{p}gun>\d{{1,2}})\s+(?P<{p}ay>{_AY})(?:\s+(?P<{p}yil>20\d\d))?"
+        rf"|(?<!\d)(?P<{p}sg>\d{{1,2}})[./](?P<{p}sa>\d{{1,2}})[./](?P<{p}sy>20\d\d)"
+        rf"|(?P<{p}rel>{_REL}))"
+    )
+
+
+def _nokta(p: str) -> str:
+    """İsteğe bağlı tarih + saat: '07.12.2026 Pazartesi 00.00', 'yarın saat 10.00', '22.00'."""
+    return (
+        rf"(?:{_tarih(p)}(?:\s*\(?(?:{_GUN_ADI})\)?)?(?:\s+günü)?\s*,?\s+(?:saat\s*:?\s*)?"
+        rf"|(?<![\d.:])(?:saat\s*:?\s*)?)"
+        rf"(?P<{p}hh>[01]?\d|2[0-4])[.:](?P<{p}mm>[0-5]\d)(?![.:]?\d)"
+    )
+
+
 _NOKTA = re.compile(
-    rf"(?:(?:(?P<gun>\d{{1,2}})\s+(?P<ay>{_AY})(?:\s+(?P<yil>20\d\d))?|(?P<rel>{_REL}))"
-    rf"(?:\s*\(?(?:{_GUN_ADI})\)?)?(?:\s+günü)?\s*,?\s+(?:saat\s*:?\s*)?"
-    rf"|(?<![\d.:])(?:saat\s*:?\s*)?)"
-    rf"{_SAAT}(?![.:]?\d)"
-    rf"(?:'?(?P<ek>[a-zçğıöşü]{{1,4}})(?![a-zçğıöşü]))?"
-    rf"{_SON}"
+    _nokta("")
+    + r"(?:'?(?P<ek>[a-zçğıöşü]{1,4})(?![a-zçğıöşü]))?"
+    + _SON
 )
 _SADECE_TARIH = re.compile(
-    rf"(?<!\d)(?P<gun>\d{{1,2}})\s+(?P<ay>{_AY})(?:\s+(?P<yil>20\d\d))?(?:\s+(?:{_GUN_ADI}))?(?:\s+günü)?"
+    _tarih("") + rf"(?:\s+(?:{_GUN_ADI}))?(?:\s+günü)?(?:\s+tarihin)?"
     rf"'?(?P<ek>[a-zçğıöşü]{{0,4}})\s+(?P<son>kadar|itibaren|dek)"
 )
 _ARALIK = re.compile(
-    rf"(?<![\d.:])(?P<h1>[01]?\d|2[0-4])[.:](?P<m1>[0-5]\d)\s*(?:ile|-|–|ila)\s*(?P<h2>[01]?\d|2[0-4])[.:](?P<m2>[0-5]\d)"
-    rf"\s+(?:saatleri\s+)?arası"
+    _nokta("a") + r"\s*(?:ile|-|–|ila)\s*" + _nokta("b") + r"\s+(?:saatleri\s+)?arası"
 )
 
 
@@ -115,25 +129,41 @@ def _nokta_tipi(ek: str | None, son: str | None) -> str:
     return "?"
 
 
+def _gun(m, p: str):
+    """Eşleşmeden (gün, ay, yıl|None) ya da None."""
+    if m[p + "gun"]:
+        return int(m[p + "gun"]), AYLAR[m[p + "ay"]], int(m[p + "yil"]) if m[p + "yil"] else None
+    if m[p + "sg"]:
+        return int(m[p + "sg"]), int(m[p + "sa"]), int(m[p + "sy"])
+    return None
+
+
 def _zaman_noktalari(metin: str, ref: datetime):
-    """Metindeki zaman ifadelerini sırayla [(konum, tip, datetime|None, tarihli_mi)] olarak döndürür."""
+    """Metindeki zaman ifadelerini sırayla [(konum, tip, datetime, ham)] olarak döndürür."""
     noktalar = []
+    aralik_yerleri = []
     for m in _ARALIK.finditer(metin):
-        for h, mi, tip, kaydir in ((m["h1"], m["m1"], "bas", 0), (m["h2"], m["m2"], "bit", 0)):
-            noktalar.append((m.start() + kaydir, tip, (int(h), int(mi)), None, None, m.group(0)))
-    aralik_yerleri = [(m.start(), m.end()) for m in _ARALIK.finditer(metin)]
+        aralik_yerleri.append((m.start(), m.end()))
+        for p, tip in (("a", "bas"), ("b", "bit")):
+            noktalar.append((m.start(p + "hh"), tip, (int(m[p + "hh"]), int(m[p + "mm"])), _gun(m, p), m[p + "rel"], m.group(0)))
+
+    def aralikta(i):
+        return any(a <= i < b for a, b in aralik_yerleri)
 
     for m in _NOKTA.finditer(metin):
-        if any(a <= m.start("hh") < b for a, b in aralik_yerleri):
+        if aralikta(m.start("hh")):
             continue
         tip = _nokta_tipi(m["ek"], m["son"])
-        gun = (int(m["gun"]), AYLAR[m["ay"]], int(m["yil"]) if m["yil"] else None) if m["gun"] else None
-        noktalar.append((m.start(), tip, (int(m["hh"]), int(m["mm"])), gun, m["rel"], m.group(0)))
+        noktalar.append((m.start(), tip, (int(m["hh"]), int(m["mm"])), _gun(m, ""), m["rel"], m.group(0)))
 
     for m in _SADECE_TARIH.finditer(metin):
+        if aralikta(m.start()):
+            continue
         tip = "bit" if m["son"] in ("kadar", "dek") else "bas"
         saat = (23, 59) if tip == "bit" else (0, 0)
-        gun = (int(m["gun"]), AYLAR[m["ay"]], int(m["yil"]) if m["yil"] else None)
+        gun = _gun(m, "")
+        if gun is None:
+            continue
         noktalar.append((m.start(), tip, saat, gun, None, m.group(0)))
 
     noktalar.sort(key=lambda n: n[0])

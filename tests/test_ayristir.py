@@ -181,3 +181,30 @@ def test_haber_basligindan_il():
     assert [i["ad"] for i in metindeki_iller("KOCAELİ'DE MOTOKURYE YASAĞI")] == ["Kocaeli"]
     assert metindeki_iller("ordu birlikleri tatbikat yaptı") == []
     assert metindeki_iller("İstanbullular sabırlı olsun") == []
+
+
+def test_kocaeli_gercek_duyuru_sayisal_tarih():
+    # kocaeli.gov.tr, "Trafik Tedbiri Basın Duyurusu !", 06.12.2026
+    metin = (
+        "Trafik Tedbiri Basın Duyurusu !.\n"
+        "Meteoroloji Genel Müdürlüğü’nce yapılan son değerlendirmelere göre;\n"
+        "Kocaeli’de bugün (06.12.2026 Pazar) akşam saatlerinden sonra kuvvetli kar yağışı beklenmektedir.\n"
+        "Motosiklet, scooter, elektrikli scooter ve motokuryelerin 07.12.2026 Pazartesi 00.00 ile "
+        "08.12.2026 Salı 08.00 saatleri arasında trafiğe çıkması tedbiren yasaklanmıştır.\n"
+        "Kamuoyuna saygıyla duyurulur."
+    )
+    r = analiz(metin, t(2026, 12, 6, 12))
+    assert r["tur"] == "yasak"
+    assert r["baslangic"] == t(2026, 12, 7, 0)
+    assert r["bitis"] == t(2026, 12, 8, 8)
+    assert set(r["kapsam"]) >= {"motokurye", "motosiklet", "scooter"}
+
+
+def test_sayisal_tarihe_kadar():
+    r = analiz("Motokuryelerin trafiğe çıkışı 10.12.2026 tarihine kadar yasaklanmıştır.", t(2026, 12, 8, 9))
+    assert r["bitis"] == t(2026, 12, 10, 23, 59)
+
+
+def test_ikinci_duyuruya_kadar():
+    r = analiz("Samsun'da motosiklet ve motokuryelerin trafiğe çıkışı ikinci duyuruya kadar kısıtlandı", t(2026, 12, 8, 15))
+    assert r["bitis_turu"] == "ikinci_aciklama"

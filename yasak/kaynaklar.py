@@ -20,8 +20,14 @@ UA = (
     "Chrome/126.0 Safari/537.36 motokurye-yasak-takip"
 )
 ZAMAN_ASIMI = 20
-LISTE_YOLLARI = ["/duyurular", "/haberler"]
-SAYFA_BASINA_LINK = 25
+# Valiliklerin ortak altyapısında yasaklar çoğunlukla "Basın Açıklamaları"nda, bazen "Duyurular"da çıkıyor.
+LISTE_YOLLARI = ["/basin-aciklamalari", "/duyurular", "/haberler"]
+SAYFA_BASINA_LINK = 15
+# Menü, çerez penceresi gibi her sayfada tekrar eden kısımlar: link ve metin toplarken atlanır.
+_GURULTU = (
+    "nav, header, footer, form, noscript, .modal, .navbar, .dropdown-menu, .mm-menu, .mm-panels, "
+    ".lefside-menu, .yanmenualani, .share-buttons, .breadcrumb, [class*=cookie], [id*=cookie]"
+)
 ESKI_DUYURU_GUN = 10
 
 # Liste sayfasındaki başlıkta bunlardan biri yoksa detayına hiç girilmez.
@@ -99,13 +105,24 @@ def _tarih_bul(metin: str) -> datetime | None:
 
 def _icerik_ve_tarih(html: str, simdi: datetime) -> tuple[str, str, datetime]:
     soup = BeautifulSoup(html, "html.parser")
-    for etiket in soup(["script", "style", "nav", "header", "footer", "noscript", "form"]):
+    for etiket in soup(["script", "style"]):
+        etiket.decompose()
+    for etiket in soup.select(_GURULTU):
         etiket.decompose()
 
     baslik = ""
-    h = soup.find("h1") or soup.find("h2")
+    h = soup.select_one(".page-title") or soup.find("h1") or soup.find("h2")
     if h:
         baslik = h.get_text(" ", strip=True)
+
+    # Valiliklerin ortak altyapısında duyuru metni .icerik içinde durur.
+    icerik = soup.select_one(".icerik")
+    if icerik and len(icerik.get_text(strip=True)) > 40:
+        govde = icerik.get_text("\n", strip=True)
+        tarih = _tarih_bul(soup.get_text(" ", strip=True))
+        if tarih is None or tarih.date() == simdi.date() or tarih > simdi:
+            tarih = simdi
+        return baslik, govde, tarih
 
     # En çok paragraf metni barındıran blok = duyurunun gövdesi
     en_iyi, puan = None, 0
@@ -155,13 +172,15 @@ def valilik_tara(il: dict, goruldu: set, simdi: datetime, tercih: str | None = N
                 continue
             basarili = True
             soup = BeautifulSoup(r.text, "html.parser")
+            for etiket in soup.select(_GURULTU):
+                etiket.decompose()
             n = 0
             for a in soup.find_all("a", href=True):
                 metin = a.get_text(" ", strip=True)
                 url = urljoin(r.url, a["href"]).split("#")[0]
                 if len(metin) < 12 or not _detay_linki_mi(url, il["site"]):
                     continue
-                if url not in adaylar:
+                if url not in adaylar and urlparse(url).path.rstrip("/") not in LISTE_YOLLARI:
                     adaylar[url] = metin
                     n += 1
                 if n >= SAYFA_BASINA_LINK:
