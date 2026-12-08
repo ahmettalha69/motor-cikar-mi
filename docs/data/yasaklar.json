@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T23:55+03:00",
+ "guncelleme": "2026-12-09T00:09+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -409,7 +409,8 @@
    "surum": 23,
    "bildirim": {
     "yeni": true,
-    "surum": 23
+    "surum": 23,
+    "bitti": true
    }
   },
   {
@@ -500,7 +501,8 @@
    "surum": 11,
    "bildirim": {
     "yeni": true,
-    "surum": 11
+    "surum": 11,
+    "bitti": true
    }
   },
   {
@@ -615,7 +617,8 @@
    "surum": 15,
    "bildirim": {
     "yeni": true,
-    "surum": 15
+    "surum": 15,
+    "bitti": true
    }
   },
   {
@@ -1236,7 +1239,8 @@
    "surum": 9,
    "bildirim": {
     "yeni": true,
-    "surum": 9
+    "surum": 9,
+    "bitti": true
    }
   },
   {
