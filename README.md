@@ -23,7 +23,7 @@ Sunucu, veritabanı ya da ücretli bir servis kullanmaz. Tamamen GitHub Actions 
  │ 81 valilik sitesi            │──┐
  │  /duyurular, /haberler       │  │   ┌───────────────┐    ┌────────────────────┐
  ├──────────────────────────────┤  ├──▶│ ayrıştırıcı   │───▶│ docs/data/*.json   │──▶ GitHub Pages sayfası
- │ Google News RSS              │──┤   │ (kural tabanlı)│    │ (repoya commit)    │──▶ Telegram bildirimi
+ │ Bing News + Google News RSS  │──┤   │ (kural tabanlı)│    │ (repoya commit)    │──▶ Telegram bildirimi
  ├──────────────────────────────┤  │   └───────────────┘    └────────────────────┘
  │ data/manuel.json (elle giriş)│──┘
  └──────────────────────────────┘
@@ -39,7 +39,7 @@ Sunucu, veritabanı ya da ücretli bir servis kullanmaz. Tamamen GitHub Actions 
 3. **Birleştirme** (`yasak/durum.py`): Her il için tek bir açık kayıt tutulur. Yeni duyuru gelince kayıt uzatılır ya da güncellenir, kaldırma duyurusu gelince kapatılır.
 4. **Güven seviyesi:**
    - **Valilik sitesinden** gelen kayıt resmidir.
-   - **Sadece haberde** görülen kayıt "teyit bekliyor" olarak gösterilir. 18 saat içinde valilikten teyit gelmezse kendiliğinden düşer.
+   - **Sadece haberde** görülen kayıt "haberlerde var, valilik sitesinde yok" olarak gösterilir. Bazı valilikler (ör. Erzincan, Elazığ) açıklamayı basına verip sitesine koymuyor; bu yüzden haberler de taranır. Tek ili anlatan haberin metni okunur ve valiliğin verdiği gün/saat oradan alınır. Bitiş bilgisi yoksa 18 saat sonra kendiliğinden düşer.
    - Resmi bir kayıt için haberlerde "yasak kalktı" çıkarsa kayıt kapatılmaz, sadece uyarı gösterilir.
 5. **Durum hesabı sayfada yapılır:** Bitiş saati gelen yasak, bir sonraki taramayı beklemeden sayfada "bitti" görünür.
 

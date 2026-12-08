@@ -36,13 +36,17 @@ def durum(k: dict, simdi: datetime) -> str:
     return "aktif"
 
 
-def _acik_kayit(kayitlar, plaka, ref):
-    """Duyurunun ait olduğu kayıt: o anda süren ya da az önce biten, ve duyurudan çok sonra başlamayan."""
+def _acik_kayit(kayitlar, plaka, ref, pay=timedelta(hours=6)):
+    """Duyurunun ait olduğu kayıt: o anda süren ya da az önce biten, ve duyurudan çok sonra başlamayan.
+
+    pay: kaydın duyurudan ne kadar sonra başlayabileceği. Saat vermeyen haberler genelde ertesi günün
+    yasağını önceki akşam duyurur; onlar için pay daha geniştir.
+    """
     adaylar = [
         k for k in kayitlar
         if k["plaka"] == plaka
         and (k.get("bitis") is None or dt(k["bitis"]) >= ref - timedelta(hours=2))
-        and dt(k["baslangic"]) <= ref + timedelta(hours=6)
+        and dt(k["baslangic"]) <= ref + pay
     ]
     return max(adaylar, key=lambda k: k["baslangic"]) if adaylar else None
 
@@ -79,7 +83,8 @@ def birlestir(kayitlar: list[dict], d, simdi: datetime) -> bool:
     a = d.analiz
     plaka = d.il["plaka"]
     ref = a["an"] if a["tur"] == "kaldirma" else a["baslangic"]
-    k = _acik_kayit(kayitlar, plaka, ref)
+    kaba = not d.resmi and not a.get("kesin", True)
+    k = _acik_kayit(kayitlar, plaka, ref, timedelta(hours=18) if kaba else timedelta(hours=6))
 
     if a["tur"] == "kaldirma":
         if not k:
@@ -109,6 +114,7 @@ def birlestir(kayitlar: list[dict], d, simdi: datetime) -> bool:
             "bitis_turu": a["bitis_turu"],
             "kapsam": a["kapsam"],
             "dogrulandi": d.resmi,
+            "kesin": bool(a.get("kesin", True)) or d.resmi,
             "son_teyit": iso(d.ref),
             "ozet": a["ozet"],
             "kaynaklar": [],
@@ -127,12 +133,25 @@ def birlestir(kayitlar: list[dict], d, simdi: datetime) -> bool:
     if d.resmi and not k["dogrulandi"]:
         # Haberden açılan kayıt valilik duyurusuyla teyit edildi: resmi saatleri al.
         k.update(
-            dogrulandi=True, baslangic=iso(a["baslangic"]), bitis=iso(a["bitis"]),
+            dogrulandi=True, kesin=True, baslangic=iso(a["baslangic"]), bitis=iso(a["bitis"]),
             bitis_turu=a["bitis_turu"], ozet=a["ozet"],
         )
         k.pop("kapanis", None)
         _degisti(k, simdi)
         return True
+
+    kesin = bool(a.get("kesin", True))
+    if not d.resmi and not k["dogrulandi"] and kesin and not k.get("kesin", True):
+        # Kaba kayıt (sadece başlıktan, süre yayın saatinden tahmin) ilk kez gerçek gün/saat aldı: tamamen değiştir.
+        k.update(baslangic=iso(a["baslangic"]), bitis=iso(a["bitis"]), bitis_turu=a["bitis_turu"], ozet=a["ozet"], kesin=True)
+        k.pop("kapanis", None)
+        _degisti(k, simdi)
+        return True
+    if not d.resmi and not kesin and k.get("kesin", True):
+        # Kaba haber, saatleri belli bir kaydı değiştirmez; sadece kaynak olarak eklenir.
+        if degisti:
+            _degisti(k, simdi)
+        return degisti
 
     if d.resmi or not k["dogrulandi"]:
         # Uzatma / güncelleme: bitiş bilgisi varsa yenisini al.

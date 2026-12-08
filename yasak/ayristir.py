@@ -273,6 +273,8 @@ def analiz(metin: str, ref: datetime) -> dict | None:
         bas = tam_gun
         if bit is None and not _ACIK_UCLU.search(zaman_metni):
             bit = tam_gun + timedelta(days=1)
+    # Metinde gerçek bir gün/saat var mı? Yoksa süre, duyurunun okunduğu andan tahmin edilir (kaba).
+    kesin = bas is not None or bit is not None
     if bas is None:
         bas = ref
     if bit is not None and bit <= bas:
@@ -298,4 +300,5 @@ def analiz(metin: str, ref: datetime) -> dict | None:
         "bitis_turu": bitis_turu,
         "kapsam": kapsam,
         "ozet": ozet,
+        "kesin": kesin,
     }

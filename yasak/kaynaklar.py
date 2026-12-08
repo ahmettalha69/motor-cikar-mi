@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
-from urllib.parse import quote_plus, urljoin, urlparse
+from urllib.parse import parse_qs, quote_plus, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -252,43 +252,133 @@ def valilik_tara(il: dict, goruldu: set, simdi: datetime, tercih: str | None = N
 HABER_SORGULARI = [
     "motokurye yasağı",
     "motokuryelerin trafiğe çıkışı",
-    "motosiklet trafiğe çıkış yasağı valilik",
-    "kurye yasağı valilik",
+    "motosiklet trafiğe çıkışı kısıtlandı",
+    "iki tekerlekli araçların trafiğe çıkışı",
+    "motosiklet motokurye valilik kar",
+    "eğitime ara motosiklet motokurye",
 ]
 HABER_GECERLILIK_SAAT = 36
+HABER_METNI_SINIRI = 30  # bir turda en fazla kaç haberin metni okunur
 _SORU = re.compile(r"\?|\s(?:mı|mi|mu|mü)(?:\s|$|,)|\s(?:mıydı|miydi|mısın)")
+
+
+@dataclass
+class Haber:
+    baslik: str
+    ozet: str
+    link: str
+    ref: datetime
+    dogrudan: bool  # link haberin kendisine mi gidiyor (Google News linkleri yönlendirme)
+
+
+def _tarih_coz(metin: str | None, simdi: datetime) -> datetime:
+    try:
+        return parsedate_to_datetime(metin).astimezone(TZ)
+    except Exception:  # noqa: BLE001
+        return simdi
+
+
+def _etiketsiz(metin: str) -> str:
+    return " ".join(BeautifulSoup(metin or "", "html.parser").get_text(" ").split())
+
+
+def google_haberleri(s, q: str, simdi: datetime) -> list[Haber]:
+    url = f"https://news.google.com/rss/search?q={quote_plus(q + ' when:2d')}&hl=tr&gl=TR&ceid=TR:tr"
+    kok = ET.fromstring(_getir(s, url).content)
+    sonuc = []
+    for item in kok.iter("item"):
+        baslik = re.sub(r"\s+-\s+[^-]+$", "", (item.findtext("title") or "").strip())  # "Başlık - Kaynak"
+        link = (item.findtext("link") or "").strip()
+        if baslik and link:
+            sonuc.append(Haber(baslik, "", link, _tarih_coz(item.findtext("pubDate"), simdi), dogrudan=False))
+    return sonuc
+
+
+def _bing_gercek_link(link: str) -> str:
+    u = urlparse(link)
+    if "bing.com" in u.netloc:
+        hedef = parse_qs(u.query).get("url")
+        if hedef:
+            return hedef[0]
+    return link
+
+
+def bing_haberleri(s, q: str, simdi: datetime) -> list[Haber]:
+    """Bing News RSS: gerçek haber linki ve kısa özet verir (Google News vermez)."""
+    url = f"https://www.bing.com/news/search?q={quote_plus(q)}&format=rss&setlang=tr&cc=TR&mkt=tr-TR"
+    kok = ET.fromstring(_getir(s, url).content)
+    sonuc = []
+    for item in kok.iter("item"):
+        baslik = (item.findtext("title") or "").strip()
+        link = _bing_gercek_link((item.findtext("link") or "").strip())
+        if baslik and link:
+            sonuc.append(Haber(baslik, _etiketsiz(item.findtext("description")), link,
+                               _tarih_coz(item.findtext("pubDate"), simdi), dogrudan=True))
+    return sonuc
+
+
+def makale_metni(html: str) -> str:
+    """Haber sayfasından ana metin: menü, yan kutular ve 'ilgili haberler' dışarıda."""
+    soup = BeautifulSoup(html, "html5lib")
+    for etiket in soup(["script", "style", "aside", "figure"]):
+        etiket.decompose()
+    for etiket in soup.select(_GURULTU + ", [class*=related], [class*=ilgili], [class*=sidebar], [class*=comment]"):
+        etiket.decompose()
+    en_iyi, puan = None, 0
+    for el in soup.find_all(["article", "main", "section", "div"]):
+        p = sum(len(x.get_text(" ", strip=True)) for x in el.find_all("p", recursive=False))
+        if p > puan:
+            en_iyi, puan = el, p
+    if en_iyi is None or puan < 80:
+        return ""
+    return _bloklar(en_iyi)[:6000]
 
 
 def haber_tara(goruldu: set, simdi: datetime) -> tuple[list[Duyuru], list[str], bool]:
     s = oturum()
-    duyurular, incelenen, ok = [], [], False
+    haberler: list[Haber] = []
+    ok = False
     for q in HABER_SORGULARI:
-        url = f"https://news.google.com/rss/search?q={quote_plus(q + ' when:2d')}&hl=tr&gl=TR&ceid=TR:tr"
-        try:
-            r = _getir(s, url)
-            kok = ET.fromstring(r.content)
-        except Exception:  # noqa: BLE001
-            continue
-        ok = True
-        for item in kok.iter("item"):
-            link = (item.findtext("link") or "").strip()
-            baslik = (item.findtext("title") or "").strip()
-            if not link or link in goruldu or link in incelenen:
-                continue
-            incelenen.append(link)
-            # "Başlık - Kaynak" biçimindeki kaynak adını at
-            baslik_temiz = re.sub(r"\s+-\s+[^-]+$", "", baslik)
+        for kaynak in (bing_haberleri, google_haberleri):
             try:
-                ref = parsedate_to_datetime(item.findtext("pubDate")).astimezone(TZ)
+                haberler += kaynak(s, q, simdi)
+                ok = True
             except Exception:  # noqa: BLE001
-                ref = simdi
-            if ref < simdi - timedelta(hours=HABER_GECERLILIK_SAAT):
                 continue
-            if _SORU.search(normalle(baslik_temiz)) or not ilgili_mi(baslik_temiz):
-                continue
-            a = analiz(baslik_temiz, ref)
-            if not a:
-                continue
-            for il in metindeki_iller(baslik_temiz):
-                duyurular.append(Duyuru(il, a, ref, link, baslik_temiz, resmi=False))
+
+    # Önce özeti ve gerçek linki olanlar (Bing), sonra Google; aynı başlık bir kez
+    haberler.sort(key=lambda h: (not h.dogrudan, h.ref))
+    duyurular, incelenen, basliklar = [], [], set()
+    okunan_metin = 0
+    for h in haberler:
+        anahtar = normalle(h.baslik)
+        if h.link in goruldu or h.link in incelenen or anahtar in basliklar:
+            continue
+        incelenen.append(h.link)
+        basliklar.add(anahtar)
+        if h.ref < simdi - timedelta(hours=HABER_GECERLILIK_SAAT):
+            continue
+        if _SORU.search(normalle(h.baslik)):
+            continue  # "Kuryelere yasak geldi mi?" türü derleme haberleri
+        kisa = f"{h.baslik}.\n{h.ozet}" if h.ozet else h.baslik
+        if not ilgili_mi(kisa):
+            continue
+        iller = metindeki_iller(h.baslik) or metindeki_iller(h.ozet)
+        if not iller:
+            continue
+        metin = kisa
+        # Tek ili anlatan haberde metni oku: valiliğin verdiği gün ve saatler orada yazar
+        if len(iller) == 1 and h.dogrudan and okunan_metin < HABER_METNI_SINIRI:
+            okunan_metin += 1
+            try:
+                govde = makale_metni(_getir(s, h.link).text)
+            except Exception:  # noqa: BLE001
+                govde = ""
+            if govde and ilgili_mi(govde):
+                metin = f"{h.baslik}.\n{govde}"
+        a = analiz(metin, h.ref) or analiz(kisa, h.ref)
+        if not a:
+            continue
+        for il in iller:
+            duyurular.append(Duyuru(il, a, h.ref, h.link, h.baslik, resmi=False))
     return duyurular, incelenen, ok
