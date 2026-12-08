@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T22:20+03:00",
+ "guncelleme": "2026-12-08T22:33+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -396,14 +396,20 @@
      "baslik": "Erzincan’da motosiklet ve motokuryelerin trafiğe çıkışı bir gün süreyle kısıtlandı",
      "tarih": "2026-12-07T09:21+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-olumsuz-hava-kosullari-nedeniyle-egitime-1-gun-ara-verildi-527871032",
+     "baslik": "Erzincan’da olumsuz hava koşulları nedeniyle eğitime 1 gün ara verildi",
+     "tarih": "2026-12-07T15:33+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:30+03:00",
-   "guncelleme": "2026-12-08T17:59+03:00",
-   "surum": 22,
+   "guncelleme": "2026-12-08T22:33+03:00",
+   "surum": 23,
    "bildirim": {
     "yeni": true,
-    "surum": 22
+    "surum": 23
    }
   },
   {
@@ -1557,6 +1563,59 @@
    }
   },
   {
+   "id": "29-tatil-2026-12-06",
+   "plaka": 29,
+   "il": "Gümüşhane",
+   "gunler": [
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": true,
+   "kesin": true,
+   "ozet": "BASIN AÇIKLAMASI (KAR TATİLİ).",
+   "kaynaklar": [
+    {
+     "url": "https://www.gumushane.gov.tr/basin-aciklamasi-kar-tatili-7",
+     "baslik": "BASIN AÇIKLAMASI (KAR TATİLİ)",
+     "tarih": "2026-12-06T12:00+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.gumushane.gov.tr/basin-aciklamasi-kar-tatili07",
+     "baslik": "BASIN AÇIKLAMASI (KAR TATİLİ)",
+     "tarih": "2026-12-08T17:38+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.gumushane.gen.tr/gumushane/gumushane-valiligi-duyurdu-il-genelinde-egitime-1-gun-daha-ara-verildi/88480",
+     "baslik": "Gümüşhane Valiliği Duyurdu: İl Genelinde Eğitime 1 Gün Daha Ara Verildi",
+     "tarih": "2026-12-07T15:31+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.memurlar.net/haber/1186586/kar-nedeniyle-egitime-yarin-ara-verilen-il-ve-ilceler.html",
+     "baslik": "Kar nedeniyle eğitime yarın ara verilen il ve ilçeler",
+     "tarih": "2026-12-08T03:13+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.gumushane.gov.tr/basin-aciklamasi-kar-tatili-8",
+     "baslik": "BASIN AÇIKLAMASI (KAR TATİLİ)",
+     "tarih": "2026-12-08T22:33+03:00",
+     "tur": "valilik"
+    }
+   ],
+   "olusturma": "2026-12-08T17:38+03:00",
+   "guncelleme": "2026-12-08T22:33+03:00",
+   "surum": 5,
+   "bildirim": {
+    "surum": 5
+   }
+  },
+  {
    "id": "28-tatil-2026-12-09",
    "plaka": 28,
    "il": "Giresun",
@@ -2326,52 +2385,6 @@
    }
   },
   {
-   "id": "29-tatil-2026-12-06",
-   "plaka": 29,
-   "il": "Gümüşhane",
-   "gunler": [
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08"
-   ],
-   "kapsam": "il geneli",
-   "dogrulandi": true,
-   "kesin": true,
-   "ozet": "BASIN AÇIKLAMASI (KAR TATİLİ).",
-   "kaynaklar": [
-    {
-     "url": "https://www.gumushane.gov.tr/basin-aciklamasi-kar-tatili-7",
-     "baslik": "BASIN AÇIKLAMASI (KAR TATİLİ)",
-     "tarih": "2026-12-06T12:00+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://www.gumushane.gov.tr/basin-aciklamasi-kar-tatili07",
-     "baslik": "BASIN AÇIKLAMASI (KAR TATİLİ)",
-     "tarih": "2026-12-08T17:38+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://www.gumushane.gen.tr/gumushane/gumushane-valiligi-duyurdu-il-genelinde-egitime-1-gun-daha-ara-verildi/88480",
-     "baslik": "Gümüşhane Valiliği Duyurdu: İl Genelinde Eğitime 1 Gün Daha Ara Verildi",
-     "tarih": "2026-12-07T15:31+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.memurlar.net/haber/1186586/kar-nedeniyle-egitime-yarin-ara-verilen-il-ve-ilceler.html",
-     "baslik": "Kar nedeniyle eğitime yarın ara verilen il ve ilçeler",
-     "tarih": "2026-12-08T03:13+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T22:20+03:00",
-   "surum": 4,
-   "bildirim": {
-    "surum": 4
-   }
-  },
-  {
    "id": "25-tatil-2026-12-06",
    "plaka": 25,
    "il": "Erzurum",
@@ -2554,13 +2567,19 @@
      "baslik": "Erzincan’da olumsuz hava koşulları nedeniyle eğitime 1 gün ara verildi",
      "tarih": "2026-12-07T15:33+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.iha.com.tr/erzincan-haberleri/erzincanda-olumsuz-hava-kosullari-nedeniyle-egitime-1-gun-ara-verildi-527871032",
+     "baslik": "Erzincan’da olumsuz hava koşulları nedeniyle eğitime 1 gün ara verildi",
+     "tarih": "2026-12-07T15:33+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T21:10+03:00",
-   "surum": 18,
+   "guncelleme": "2026-12-08T22:33+03:00",
+   "surum": 19,
    "bildirim": {
-    "surum": 18
+    "surum": 19
    }
   },
   {
