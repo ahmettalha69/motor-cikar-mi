@@ -11,7 +11,10 @@ on:
 
 permissions:
   contents: write
+  actions: write   # zincir: bir sonraki taramayı başlatabilmek için
 
+# Aynı anda en fazla bir tarama çalışır, bir tane de bekler. Fazladan başlatılan bekleyen tarama iptal olur;
+# böylece zincir + cron + elle başlatma üst üste binse bile tek bir zincir kalır.
 concurrency:
   group: tara
   cancel-in-progress: false
@@ -21,7 +24,7 @@ jobs:
     # Valilik siteleri GitHub sunucularını engellerse: kendi bilgisayarınıza ücretsiz
     # "self-hosted runner" kurup bu satırı `runs-on: self-hosted` yapın (README'de anlatılıyor).
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
@@ -54,3 +57,14 @@ jobs:
             sleep 5
           done
           exit 1
+
+      # Zincir: GitHub'ın zamanlayıcısına güvenmeden ~15 dakikada bir tarama.
+      # Bekleyip bir sonraki taramayı başlatır. Tarama hata verse bile çalışır ki zincir kopmasın.
+      # Durdurmak için: Settings > Variables > ZINCIR_KAPALI = 1
+      - name: Bir sonraki taramayı başlat
+        if: always() && github.ref == 'refs/heads/main' && vars.ZINCIR_KAPALI != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 690
+          gh workflow run tara.yml --ref main --repo "${{ github.repository }}"

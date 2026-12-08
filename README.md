@@ -57,6 +57,15 @@ Sunucu, veritabanı ya da ücretli bir servis kullanmaz. Tamamen GitHub Actions 
 6. Sayfa `https://ahmettalha69.github.io/motor-cikar-mi/` adresinde açılır.
    - Örnek veriyle görmek için adrese `?demo=1` ekleyin.
 
+### Taramanın kendi kendine sürmesi
+
+GitHub'ın zamanlanmış görevleri yeni repolarda geç başlayabiliyor, yoğun saatlerde de atlanabiliyor. Bu yüzden iki katman var:
+
+- **Zincir:** Her tarama bittikten ~12 dakika sonra bir sonrakini kendisi başlatır. Bir kez elle başlatmak yeter.
+- **Zamanlama (cron):** Saat başından sonraki 7, 22, 37 ve 52. dakikalarda. Zincir koparsa onu yeniden başlatır.
+
+Aynı anda en fazla bir tarama çalışır, fazlası kendiliğinden iptal olur. Zinciri durdurmak için **Settings → Secrets and variables → Actions → Variables** bölümüne `ZINCIR_KAPALI = 1` ekleyin. Public repolarda Actions dakikaları ücretsizdir.
+
 ### İlk turdan sonra kontrol
 
 Sayfadaki **"valilik sitesi okunabiliyor"** kutusu kaç valiliğin okunduğunu gösterir (ör. `74/81`). Okunamayan iller sayfanın altında listelenir; hata ayrıntısı `docs/data/saglik.json` dosyasındadır.
