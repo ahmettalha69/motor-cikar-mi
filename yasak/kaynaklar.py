@@ -4,10 +4,12 @@ from __future__ import annotations
 
 import re
 import xml.etree.ElementTree as ET
+import threading
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
 from urllib.parse import parse_qs, quote_plus, urljoin, urlparse
+from urllib.robotparser import RobotFileParser
 
 import requests
 from bs4 import BeautifulSoup
@@ -15,10 +17,7 @@ from bs4 import BeautifulSoup
 from .ayristir import AYLAR, TZ, analiz, ilgili_mi, normalle, tatil_analiz
 from .iller import metindeki_iller
 
-UA = (
-    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
-    "Chrome/126.0 Safari/537.36 motokurye-yasak-takip"
-)
+UA = "motor-cikar-mi/1.0 (+https://github.com/ahmettalha69/motor-cikar-mi; valilik duyurusu takip botu)"
 ZAMAN_ASIMI = 20
 # Valiliklerin ortak altyapısında yasaklar çoğunlukla "Basın Açıklamaları"nda, bazen "Duyurular"da çıkıyor.
 LISTE_YOLLARI = ["/basin-aciklamalari", "/duyurular", "/haberler"]
@@ -65,7 +64,36 @@ def oturum() -> requests.Session:
     return s
 
 
+_ROBOTS: dict[str, RobotFileParser | None] = {}
+_ROBOTS_KILIT = threading.Lock()
+
+
+class RobotsEngeli(Exception):
+    """Sitenin robots.txt dosyası bu sayfanın otomatik okunmasına izin vermiyor."""
+
+
+def _izinli(s: requests.Session, url: str) -> bool:
+    """Sitenin robots.txt kuralına uyar. robots.txt okunamazsa (yok, hata) izinli sayılır."""
+    u = urlparse(url)
+    kok = f"{u.scheme}://{u.netloc}"
+    with _ROBOTS_KILIT:
+        if kok not in _ROBOTS:
+            rp = None
+            try:
+                r = s.get(kok + "/robots.txt", timeout=10)
+                if r.status_code == 200 and "text" in r.headers.get("Content-Type", "text"):
+                    rp = RobotFileParser()
+                    rp.parse(r.text.splitlines())
+            except Exception:  # noqa: BLE001
+                rp = None
+            _ROBOTS[kok] = rp
+        rp = _ROBOTS[kok]
+    return rp is None or rp.can_fetch(UA, url)
+
+
 def _getir(s: requests.Session, url: str) -> requests.Response:
+    if not _izinli(s, url):
+        raise RobotsEngeli(url)
     r = s.get(url, timeout=ZAMAN_ASIMI, allow_redirects=True)
     r.raise_for_status()
     if "charset" not in r.headers.get("Content-Type", "").lower():

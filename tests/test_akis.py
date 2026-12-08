@@ -211,3 +211,22 @@ def test_malatya_art_arda_iki_gunluk_yasak():
     k = kayit[0]
     assert (k["baslangic"][:16], k["bitis"][:16]) == ("2026-12-07T00:00", "2026-12-09T00:00")
     assert {"v7", "v8"} <= {x["url"] for x in k["kaynaklar"]}
+
+
+def test_robots_txt_engeline_uyulur(monkeypatch):
+    from yasak.kaynaklar import RobotsEngeli, _ROBOTS, _getir, oturum
+
+    class Cevap:
+        status_code = 200
+        headers = {"Content-Type": "text/plain"}
+        text = "User-agent: *\nDisallow: /gizli\n"
+
+    s = oturum()
+    monkeypatch.setattr(s, "get", lambda url, **k: Cevap())
+    _ROBOTS.clear()
+    try:
+        _getir(s, "https://ornek.gov.tr/gizli/sayfa")
+        assert False, "robots.txt engeli uygulanmadı"
+    except RobotsEngeli:
+        pass
+    _ROBOTS.clear()

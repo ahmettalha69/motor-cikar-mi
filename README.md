@@ -141,6 +141,13 @@ python -m yasak.main --il 34 41     # sadece İstanbul ve Kocaeli
 python -m http.server -d docs       # http://localhost:8000/?demo=1
 ```
 
+## Kaynaklara saygı
+
+- Bot kendini açıkça tanıtır (`motor-cikar-mi/1.0` ve repo adresi) ve her sitenin `robots.txt` kuralına uyar; izin verilmeyen sayfayı okumaz.
+- Her valilikte yalnızca birkaç liste sayfası ve sadece **yeni** duyurular okunur; 15 dakikada bir, düşük yük.
+- Haberlerden metin kopyalanmaz: sayfada haberin yalnızca başlığı ve linki gösterilir. Valilik duyurularından ise ilgili tek cümle alıntılanır.
+- Kişisel veri toplanmaz.
+
 ## Bilinen sınırlar
 
 - **Görsel duyurular okunamaz.** Bazı valilikler yasağı sadece görsel olarak paylaşıyor. Bu durumda haber akışı ya da elle giriş devreye girer.

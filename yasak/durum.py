@@ -116,7 +116,8 @@ def birlestir(kayitlar: list[dict], d, simdi: datetime) -> bool:
             "dogrulandi": d.resmi,
             "kesin": bool(a.get("kesin", True)) or d.resmi,
             "son_teyit": iso(d.ref),
-            "ozet": a["ozet"],
+            # Haberden gelen kayıtta haber sitesinin metni kopyalanmaz: sadece başlık (kaynak linki ayrıca durur)
+            "ozet": a["ozet"] if d.resmi else d.baslik[:200],
             "kaynaklar": [],
             "olusturma": iso(simdi),
             "guncelleme": iso(simdi),
@@ -143,7 +144,7 @@ def birlestir(kayitlar: list[dict], d, simdi: datetime) -> bool:
     kesin = bool(a.get("kesin", True))
     if not d.resmi and not k["dogrulandi"] and kesin and not k.get("kesin", True):
         # Kaba kayıt (sadece başlıktan, süre yayın saatinden tahmin) ilk kez gerçek gün/saat aldı: tamamen değiştir.
-        k.update(baslangic=iso(a["baslangic"]), bitis=iso(a["bitis"]), bitis_turu=a["bitis_turu"], ozet=a["ozet"], kesin=True)
+        k.update(baslangic=iso(a["baslangic"]), bitis=iso(a["bitis"]), bitis_turu=a["bitis_turu"], ozet=d.baslik[:200], kesin=True)
         k.pop("kapanis", None)
         _degisti(k, simdi)
         return True
@@ -224,7 +225,7 @@ def tatil_birlestir(tatiller: list[dict], d, simdi: datetime) -> bool:
         tatiller.append({
             "id": f"{plaka:02d}-tatil-{min(gunler)}",
             "plaka": plaka, "il": d.il["ad"], "gunler": sorted(gunler), "kapsam": t["kapsam"],
-            "dogrulandi": d.resmi, "kesin": kesin, "ozet": t["ozet"], "kaynaklar": [kaynak],
+            "dogrulandi": d.resmi, "kesin": kesin, "ozet": t["ozet"] if d.resmi else d.baslik[:200], "kaynaklar": [kaynak],
             "olusturma": iso(simdi), "guncelleme": iso(simdi), "surum": 1, "bildirim": {},
         })
         return True
