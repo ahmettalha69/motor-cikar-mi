@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T22:33+03:00",
+ "guncelleme": "2026-12-08T22:47+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -1328,12 +1328,11 @@
    "plaka": 65,
    "il": "Van",
    "gunler": [
-    "2026-12-08",
     "2026-12-09"
    ],
-   "kapsam": "belirtilmedi",
+   "kapsam": "il geneli",
    "dogrulandi": false,
-   "kesin": false,
+   "kesin": true,
    "ozet": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi",
    "kaynaklar": [
     {
@@ -1395,13 +1394,19 @@
      "baslik": "Van'da kar yağışı ve tipi 514 yerleşim yerinin yolunu kapattı, okullar tatil edildi",
      "tarih": "2026-12-08T09:13+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/guncel/van-valiligi-buzlanma-ve-don-nedeniyle-tum-egitim-20506102-haberi/",
+     "baslik": "Van Valiliği buzlanma ve don nedeniyle tüm eğitim kurumlarında eğitime ara verdi",
+     "tarih": "2026-12-08T03:33+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:59+03:00",
-   "surum": 10,
+   "guncelleme": "2026-12-08T22:47+03:00",
+   "surum": 11,
    "bildirim": {
-    "surum": 10
+    "surum": 11
    }
   },
   {
