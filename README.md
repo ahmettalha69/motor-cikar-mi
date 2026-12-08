@@ -130,4 +130,4 @@ En değerli katkı, gerçek duyuru örnekleri ve okunamayan valilik adresleri i�
 
 ## Lisans
 
-MIT
+Kod: MIT. Yazı tipi (Barlow): SIL Open Font License, `docs/fonts/OFL.txt`.
