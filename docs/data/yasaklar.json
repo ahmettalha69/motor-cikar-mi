@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T22:47+03:00",
+ "guncelleme": "2026-12-08T23:01+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -1400,13 +1400,19 @@
      "baslik": "Van Valiliği buzlanma ve don nedeniyle tüm eğitim kurumlarında eğitime ara verdi",
      "tarih": "2026-12-08T03:33+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.vanhavadis.com/haber/29301681/vanda-egitime-1-gun-ara-verildi",
+     "baslik": "Van’da Eğitime 1 Gün Ara Verildi!",
+     "tarih": "2026-12-08T03:30+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T22:47+03:00",
-   "surum": 11,
+   "guncelleme": "2026-12-08T23:01+03:00",
+   "surum": 12,
    "bildirim": {
-    "surum": 11
+    "surum": 12
    }
   },
   {
