@@ -1,4 +1,4 @@
-"""81 ilin sınırlarından sayfadaki SVG haritayı üretir -> docs/data/iller.json
+"""81 ilin sınırlarından sayfadaki SVG haritayı üretir -> docs/data/harita.json
 
 Bir kez çalıştırılır; çıktısı repoda durur. Sınırlar Natural Earth'ün 1:10m
 "admin 1" katmanından gelir (kamu malı, https://www.naturalearthdata.com).
@@ -86,7 +86,7 @@ for il in ILLER:
     cikti.append({"plaka": il["plaka"], "ad": il["ad"], "kisa": il["kisa"],
                   "lx": lx, "ly": ly, "etiket": etiket, "d": yol(g)})
 
-hedef = Path(__file__).resolve().parent.parent / "docs" / "data" / "iller.json"
+hedef = Path(__file__).resolve().parent.parent / "docs" / "data" / "harita.json"
 hedef.write_text(json.dumps({"genislik": GENISLIK, "yukseklik": yukseklik, "iller": cikti},
                             ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print(f"{hedef}: {hedef.stat().st_size // 1024} KB, {yukseklik=}, "

@@ -752,7 +752,7 @@
   (async () => {
     if (DEMO) $("demo-bant").hidden = false;
     [iller, laflar] = await Promise.all([
-      fetch("data/iller.json").then((r) => r.json()),
+      fetch("data/harita.json").then((r) => r.json()),
       fetch("data/laflar.json").then((r) => r.json()).catch(() => null),
     ]);
     await getir();
