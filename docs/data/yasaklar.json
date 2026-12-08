@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T20:57+03:00",
+ "guncelleme": "2026-12-08T21:10+03:00",
  "kayitlar": [
   {
    "id": "55-202612081544-2",
@@ -2356,13 +2356,19 @@
      "baslik": "Birçok il ve ilçede eğitime ara verildi",
      "tarih": "2026-12-07T13:57+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/egitim/erzincan-da-olumsuz-hava-ko%C5%9Fullar%C4%B1-nedeniyle-e%C4%9Fitime-1-g%C3%BCn-ara-verildi/ar-AA2j3g5D",
+     "baslik": "Erzincan’da olumsuz hava koşulları nedeniyle eğitime 1 gün ara verildi",
+     "tarih": "2026-12-07T15:33+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T18:11+03:00",
-   "surum": 17,
+   "guncelleme": "2026-12-08T21:10+03:00",
+   "surum": 18,
    "bildirim": {
-    "surum": 17
+    "surum": 18
    }
   },
   {
