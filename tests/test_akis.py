@@ -189,3 +189,25 @@ def test_bitissiz_resmi_yasak_36_saatte_duser():
     birlestir(kayit, _d("Gümüşhane", "Motokuryelerin trafiğe çıkışı yasaklanmıştır.", SIMDI), SIMDI)
     kayit, _ = temizle(kayit, SIMDI + timedelta(hours=37))
     assert durum(kayit[0], SIMDI + timedelta(hours=37)) == "bitti"
+
+
+def test_malatya_art_arda_iki_gunluk_yasak():
+    kayit = []
+    m7 = ("Bu kapsamda, 7 Aralık 2026 Pazartesi günü il genelinde motosiklet, motorlu bisiklet (mobilet) ve motorlu kurye "
+          "faaliyetlerinin can ve mal güvenliğini tehlikeye düşürebileceği değerlendirilerek bir (1) gün süreyle trafiğe "
+          "çıkışları yasaklanmıştır.")
+    m8 = m7.replace("7 Aralık 2026 Pazartesi", "08 Aralık 2026 Salı")
+    duyurular = [
+        _d("Malatya", m7, datetime(2026, 12, 7, 12, tzinfo=TZ), url="v7"),
+        _d("Malatya", "Malatya'da eğitime ara verildi, motokuryelere trafik yasağı geldi", datetime(2026, 12, 7, 22, 6, tzinfo=TZ), resmi=False, url="h1"),
+        _d("Malatya", m8, datetime(2026, 12, 8, 17, 7, tzinfo=TZ), url="v8"),
+        _d("Malatya", "Malatya'da motokuryelere trafik yasağı", datetime(2026, 12, 8, 0, 47, tzinfo=TZ), resmi=False, url="h2"),
+    ]
+    duyurular.sort(key=lambda d: (d.analiz["baslangic"], not d.resmi))
+    for d in duyurular:
+        birlestir(kayit, d, SIMDI)
+    # Art arda iki tam gün yasağı: arada açık an olmadığı için tek kesintisiz yasak, iki duyuru da kaynakta
+    assert len(kayit) == 1
+    k = kayit[0]
+    assert (k["baslangic"][:16], k["bitis"][:16]) == ("2026-12-07T00:00", "2026-12-09T00:00")
+    assert {"v7", "v8"} <= {x["url"] for x in k["kaynaklar"]}

@@ -98,6 +98,10 @@ _SADECE_TARIH = re.compile(
     _tarih("") + rf"(?:\s+(?:{_GUN_ADI}))?(?:\s+günü)?(?:\s+tarihin)?"
     rf"'?(?P<ek>[a-zçğıöşü]{{0,4}})\s+(?P<son>kadar|itibaren|dek)"
 )
+# "08 Aralık 2026 Salı günü" / "07.12.2026 tarihinde": saat verilmemiş, günün tamamı
+_GUN_BOYU = re.compile(
+    _tarih("") + rf"(?:\s+(?:{_GUN_ADI}))?\s+(?:günü|tarihinde|tarihi boyunca)(?!\s+(?:saat\s*)?\d)"
+)
 _ARALIK = re.compile(
     _nokta("a") + r"\s*(?:ile|-|–|ila)\s*" + _nokta("b") + r"\s+(?:saatleri\s+)?arası"
 )
@@ -165,6 +169,13 @@ def _zaman_noktalari(metin: str, ref: datetime):
         if gun is None:
             continue
         noktalar.append((m.start(), tip, saat, gun, None, m.group(0)))
+
+    for m in _GUN_BOYU.finditer(metin):
+        if aralikta(m.start()) or m["rel"]:
+            continue
+        gun = _gun(m, "")
+        if gun is not None:
+            noktalar.append((m.start(), "gun", (0, 0), gun, None, m.group(0)))
 
     noktalar.sort(key=lambda n: n[0])
 
@@ -256,6 +267,12 @@ def analiz(metin: str, ref: datetime) -> dict | None:
 
     bas = next((n[2] for n in noktalar if n[1] == "bas"), None)
     bit = next((n[2] for n in noktalar if n[1] == "bit" and (bas is None or n[2] > bas)), None)
+    tam_gun = next((n[2] for n in noktalar if n[1] == "gun"), None)
+    if bas is None and tam_gun is not None:
+        # Saat verilmeden bir gün için yasak: o günün tamamı
+        bas = tam_gun
+        if bit is None and not _ACIK_UCLU.search(zaman_metni):
+            bit = tam_gun + timedelta(days=1)
     if bas is None:
         bas = ref
     if bit is not None and bit <= bas:

@@ -171,8 +171,10 @@ def test_buyuk_harf_baslik():
 
 
 def test_tarih_rakamlari_saat_sanilmaz():
+    # "19.01" saat sanılmamalı; tarih saat vermeden geçtiği için günün tamamı sayılır
     r = analiz("19.01.2026 tarihinde motokuryelerin trafiğe çıkışı yasaklanmıştır.", t(2026, 1, 19, 9))
-    assert r["baslangic"] == t(2026, 1, 19, 9)
+    assert r["baslangic"] == t(2026, 1, 19, 0)
+    assert r["bitis"] == t(2026, 1, 20, 0)
 
 
 def test_haber_basligindan_il():
@@ -217,3 +219,21 @@ def test_gumushane_parantezli_gun():
         t(2026, 12, 6, 12),
     )
     assert r["bitis"] == t(2026, 12, 7, 12)
+
+
+def test_malatya_tam_gun():
+    # malatya.gov.tr "08 Aralık 2026 Basın Duyurusu" (akşam okundu)
+    r = analiz(
+        "Bugün gece saatlerinden itibaren ilimizde etkili olması beklenen don ve buzlanma nedeniyle, trafik güvenliğinin "
+        "sağlanması amacıyla, 08 Aralık 2026 Salı günü il genelinde motosiklet, motorlu bisiklet (mobilet) ve motorlu kurye "
+        "faaliyetlerinin can ve mal güvenliğini tehlikeye düşürebileceği değerlendirilerek bir (1) gün süreyle trafiğe "
+        "çıkışları yasaklanmıştır.",
+        t(2026, 12, 8, 17, 7),
+    )
+    assert r["baslangic"] == t(2026, 12, 8, 0)
+    assert r["bitis"] == t(2026, 12, 9, 0)
+
+
+def test_gun_adi_ve_saat_varsa_saat_kazanir():
+    r = analiz("Motokuryelerin 9 Aralık Çarşamba günü saat 06.00'dan itibaren trafiğe çıkışı yasaklanmıştır.", t(2026, 12, 8, 17))
+    assert r["baslangic"] == t(2026, 12, 9, 6)
