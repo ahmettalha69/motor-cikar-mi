@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T20:15+03:00",
+ "guncelleme": "2026-12-08T20:29+03:00",
  "kayitlar": [
   {
    "id": "55-202612081544-2",
@@ -1474,13 +1474,19 @@
      "baslik": "Ordu Valiliği kar ve buzlanma nedeniyle 15 ilçede eğitime yarın ara verdi",
      "tarih": "2026-12-08T00:29+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://halktv.com.tr/turkiye/kar-yagisi-okullari-kapatti-tatil-kararlari-pes-pese-aciklandi-1063409h",
+     "baslik": "Kar yağışı okulları kapattı: Tatil kararları peş peşe açıklandı",
+     "tarih": "2026-12-08T01:21+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T19:47+03:00",
-   "surum": 9,
+   "guncelleme": "2026-12-08T20:29+03:00",
+   "surum": 10,
    "bildirim": {
-    "surum": 9
+    "surum": 10
    }
   },
   {
@@ -1526,13 +1532,19 @@
      "baslik": "Kars'ta okullar bir gün daha tatil edildi",
      "tarih": "2026-12-08T00:46+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://halktv.com.tr/turkiye/kar-yagisi-okullari-kapatti-tatil-kararlari-pes-pese-aciklandi-1063409h",
+     "baslik": "Kar yağışı okulları kapattı: Tatil kararları peş peşe açıklandı",
+     "tarih": "2026-12-08T01:21+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T20:01+03:00",
-   "guncelleme": "2026-12-08T20:01+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-08T20:29+03:00",
+   "surum": 2,
    "bildirim": {
-    "surum": 1
+    "surum": 2
    }
   },
   {
@@ -1578,13 +1590,19 @@
      "baslik": "Eğitime kar engeli! Aksaray’da okullar tatil edildi",
      "tarih": "2026-12-08T00:05+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://halktv.com.tr/turkiye/kar-yagisi-okullari-kapatti-tatil-kararlari-pes-pese-aciklandi-1063409h",
+     "baslik": "Kar yağışı okulları kapattı: Tatil kararları peş peşe açıklandı",
+     "tarih": "2026-12-08T01:21+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T19:19+03:00",
-   "guncelleme": "2026-12-08T19:19+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-08T20:29+03:00",
+   "surum": 2,
    "bildirim": {
-    "surum": 1
+    "surum": 2
    }
   },
   {
