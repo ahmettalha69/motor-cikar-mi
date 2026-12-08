@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T17:46+03:00",
+ "guncelleme": "2026-12-08T17:59+03:00",
  "kayitlar": [
   {
    "id": "55-202612081544-2",
@@ -148,11 +148,23 @@
      "baslik": "Samsun'da yoğun kar yağışı: Şehir beyaza büründü Kar nedeniyle eğitime ara verildi, motosikletlerin trafiğe çıkışı yasaklandı",
      "tarih": "2026-12-08T10:16+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.trthaber.com/haber/turkiye/samsunda-motosiklet-ve-motokuryelerin-trafige-cikisi-kisitlandi-965767.html",
+     "baslik": "Samsun'da motosiklet ve motokuryelerin trafiğe çıkışı kısıtlandı",
+     "tarih": "2026-12-08T02:33+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOS16aGFlVl9GQ2Y3Z1dJSGpNbE5JaTM3R0F2WjFpMEZYa0xTT1UyV3ROOWRXa3loYnkyM3p5dDItTC04S19WNW1JenRwWnZwWHpVQnF1TUs3cW1SRjR4cGpWY3pwSzk4Zkt1d1MxalRpOU1adXFkVVUwM1kzQmJDQjZqQzRIWl9FMTJjd0d6OS1yTUFr0gGaAUFVX3lxTFBXZkRjVHIzUXoxeERaYnFQSF9ZXzItV1dpWU5JOUFOeWd4VTNZQXEwcmtMYnh6NWNXUURyQm9yZ3ZwNHBpZU1JLXBfaXBoY19TdUg0ZDlIYTVqZW9iSWVPVXpCalJXWlpWTnVXSHpQTDdFU2FpQS1JRGZnUWxSaFpvMVZVR2VsS1FfaU9XUWZQWnVTcmt0WWFsYWc?oc=5",
+     "baslik": "Samsun'da motosiklet ve motokuryelere trafik kısıtlaması",
+     "tarih": "2026-12-08T09:51+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:35+03:00",
-   "guncelleme": "2026-12-08T17:46+03:00",
-   "surum": 22,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 24,
    "bildirim": {
     "yeni": true,
     "surum": 2,
@@ -300,14 +312,20 @@
      "baslik": "Erzincan'da kar tatili: Okullar kapalı, motosiklet yasak",
      "tarih": "2026-12-08T12:19+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWGJndEh2RGdZZjJfY0dNUzdNdlRBNXp5bUx0VUZRYlhwZjQ5ODY2OEsyNHhRekJibVVreGsxMmhmLW53OU1IRk9icG4xZ0MyUjQ2WVA2OTd6R3AycEY3UHBoTXhyYXFjU2V6MzZheGRDc09yZXVBamt4R3hsOWdTT0ZxR2hkWVd4ZU1qV1BzWnRxZ2cwbUZFdzA4WXloYXRQNW1OZnlDdDAzSnFpaVNqTUlySGhKVUlVdVJKZA?oc=5",
+     "baslik": "Erzincan’da motosiklet ve motokuryelerin trafiğe çıkışı bir gün süreyle kısıtlandı",
+     "tarih": "2026-12-07T09:21+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:30+03:00",
-   "guncelleme": "2026-12-08T17:46+03:00",
-   "surum": 21,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 22,
    "bildirim": {
     "yeni": true,
-    "surum": 21
+    "surum": 22
    }
   },
   {
@@ -494,14 +512,26 @@
      "baslik": "Düzce'de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı!",
      "tarih": "2026-12-07T22:40+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazJ0eERMM05XLXd1eDZnbFNhY09jbVBnUVFERUI1M285NXVPRmlteC0td3JpU1FicC1zTVZjUzh6UUszak1SeTJKMWkwSnFVTU5wdXNqaEdSc0MtTW5rUXNBN2xGUjlPbVpFTnp1dTVwaEpIT0F4TVBUMExzazI1VC1pTEdYVk5BWTVqeVZJZkctSXVRb0N3djBZbklrYnpVNlZJZGUtMWNQMF9BVUpOVGY5VGg?oc=5",
+     "baslik": "Düzce’de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı!",
+     "tarih": "2026-12-07T23:04+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://bolgeninsesigazetesi.com/duzce-de-kar-tatili-uzatildi-motosikletlere-trafik-kisitlamasi-getirildi",
+     "baslik": "Düzce’de kar tatili uzatıldı, motosikletlere trafik kısıtlaması getirildi",
+     "tarih": "2026-12-07T22:37+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:30+03:00",
-   "guncelleme": "2026-12-08T17:46+03:00",
-   "surum": 13,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 15,
    "bildirim": {
     "yeni": true,
-    "surum": 13
+    "surum": 15
    }
   },
   {
@@ -555,14 +585,20 @@
      "baslik": "Samsun'da motosiklet ve motorkuryelerin trafiğe çıkışı kısıtlandı",
      "tarih": "2026-12-08T17:02+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZkkzcUxCOWVOaVdYSFJuWUNqSGozQWdkUjlRWHlJTGUxN2FSbFFMekpCVjMzWFhheXVZMWc4OHJTTmtiTHIyX2E5LXUxUnFEVlhlQUtZWWFiTHRHTTdETjRodXJJOFNQb01KeHUtcVpSRUtMN2t6Z3AtUGFaTnNzampvOG5hR3Rj?oc=5",
+     "baslik": "Samsun'da Motosiklet ve Motokuryelere Trafik Yasağı",
+     "tarih": "2026-12-08T16:16+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:46+03:00",
-   "surum": 6,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 7,
    "bildirim": {
     "yeni": true,
-    "surum": 6
+    "surum": 7
    }
   },
   {
@@ -951,7 +987,7 @@
    "id": "57-202612071952",
    "plaka": 57,
    "il": "Sinop",
-   "baslangic": "2026-12-07T19:52+03:00",
+   "baslangic": "2026-12-07T16:29+03:00",
    "bitis": "2026-12-08T13:52+03:00",
    "bitis_turu": "belirtilmemis",
    "kapsam": [
@@ -974,11 +1010,17 @@
      "baslik": "Sinop'ta motosiklet ve motokuryelerin trafiğe çıkışı yasaklandı",
      "tarih": "2026-12-07T22:03+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://ilkha.com/guncel/sinopta-motosiklet-ve-motokuryelerin-trafige-cikisi-yasaklandi-580706",
+     "baslik": "Sinop'ta motosiklet ve motokuryelerin trafiğe çıkışı yasaklandı",
+     "tarih": "2026-12-07T16:29+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:30+03:00",
-   "guncelleme": "2026-12-08T17:46+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 4,
    "bildirim": {
     "yeni": true,
     "bitti": true,
@@ -1091,14 +1133,20 @@
      "baslik": "Malatya’da eğitime ara verildi, motokuryelere trafik yasağı geldi",
      "tarih": "2026-12-07T17:34+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/egitim/malatya-da-e%C4%9Fitime-1-g%C3%BCn-daha-ara-verildi/ar-AA2j3G1n",
+     "baslik": "Malatya’da eğitime 1 gün daha ara verildi",
+     "tarih": "2026-12-07T15:15+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:30+03:00",
-   "guncelleme": "2026-12-08T17:38+03:00",
-   "surum": 8,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 9,
    "bildirim": {
     "yeni": true,
-    "surum": 8
+    "surum": 9
    }
   },
   {
@@ -1251,13 +1299,64 @@
      "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi (4)",
      "tarih": "2026-12-08T13:01+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXVYRFNWWGtXTl9ES0tweHVrVnJzUzBVX2hlaW92ZFZBblc4ZEZpUHhYMmZWX0toVndGZzhubk5NQXQ4cEVJMHJqelQ3S2VlMGliNy0zWHFTbGRJLW5rdExRN2hhOWI0SUlwVkxSejBmSTRGMFVQRUZyUTdMY01tVTJtdnVManFON0VGOFZ3S0JONkFFYm1JajNR0gGXAUFVX3lxTE1JcVFENW5QZ3p6QkhSQVBlTlhPNnd4cUFwTkxWVmQySGRPX0p1Z2VrYnF4TFVxdm9KdkFfcWpaLW5GcEpRU1lTdmZLOEdPeFVXRGpKS2JxY3lvT0FPWl93ZTRyNVFvenp1YngtWFVXcTU4NXdtclRvQnRfU1NzMHp4ZWdSOHI4Mmw1QXFmR3NOaVpFQmtkLTQ?oc=5",
+     "baslik": "Van'da kar yağışı ve tipi 514 yerleşim yerinin yolunu kapattı, okullar tatil edildi",
+     "tarih": "2026-12-08T09:13+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:46+03:00",
-   "surum": 9,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 10,
    "bildirim": {
-    "surum": 9
+    "surum": 10
+   }
+  },
+  {
+   "id": "55-tatil-2026-12-08",
+   "plaka": 55,
+   "il": "Samsun",
+   "gunler": [
+    "2026-12-08",
+    "2026-12-09"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": false,
+   "kesin": false,
+   "ozet": "Samsun genelinde okullara kar tatili!",
+   "kaynaklar": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlg1dG5KNnVqWU0yZEFvRmRfWWtaRjJjbmtkbHpCWTB5eEQyWkRWMWF2NEVyUmhLNjBjMlFJNGZCLWh1SVdqYlA0UVIxWTV0bWd1Ui00cmljZHAxQ3YtcHJpU1RWRi1tU19JR05RU3F5ZW9ZQmFBV2xzTFF3amxmVHJRYWstOW9ocTl3?oc=5",
+     "baslik": "Samsun genelinde okullara kar tatili! Valilik duyurdu",
+     "tarih": "2026-12-07T22:45+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdTVjVW5MZFpWbEpIc3k3eS1WbWNncldoMU9mSXVIUmZrSnpwaU11eVNhOUFXQk5FU09MOXBlbnY1VXlqNE9UX09Oc1Btbmltc29JM2U0aEVGWWUyc3BLS2plWks3Uzh1b2dXaEp0aFVJcDFfN0NnRFJPV0xONlpLTGpxdWwtd2VtUXRrbUdWY1pHYlBa0gFXQVVfeXFMTWxCdVVsQW9xa0xDUmxPNXBjSktwbXpJbDA2dWJPY2lWVDd5Vzl4Z2JVY2Y5VDVSYktlcXllYlpHVTZIOHpES2ZGaDVBdDhCeVhFWTdLSl9n?oc=5",
+     "baslik": "Samsun'da Kar Yağışı Nedeniyle Eğitime Ara Verildi",
+     "tarih": "2026-12-08T10:14+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdmNpM3hWNHA0N3RXSW55RjBRQkRWSFJtTnNMZzlIZzJ6TzFtS2ZqTm9wSl95ZEUxUnJiSmN6aEdna25nbEU2MEJhLTh0Y0xfV1FzWnRGR3MwejVFM2VsWTdtdUxHS25FMlBSaWRqQUJjc1N5UUZnLVRNdm5GVnRrMFQxZnRmQWFzaFBYQWlxbmI2cEFlMS1WVmYtRmN3MTQ4a1EwSjVXM0pzMWt3MmxNSGY4S1lDY29sMTBFM3I4UzhkclBXUnFmbUdTbXdIOTRra3VKSGdSc21rX256?oc=5",
+     "baslik": "Samsun'da yoğun kar yağışı: Şehir beyaza büründü Kar nedeniyle eğitime ara verildi, motosikletlerin trafiğe çıkışı yasaklandı",
+     "tarih": "2026-12-08T10:16+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEZNc0hfbjcwSnB4cGNSSi1ydUdNM3hUdlJkYWpVQVNKWS01bzY4Nnc0OTFyR3VUUHF0SzlNX0FCMFg2SWFiOWdIbGVCZlRCT0NTZ25vTFVqOE9ZY3V1SG9JdGVGT090UnlSaF9CdTFhdXdrTkMyU1BFLU1MbWpTdEFYMHo2aXAtYzlHaEJxbjEwUVdUSy0tZ2JTTmtJTDR0c294M0RabkNQUW9FYm9hb19FN05YUVdYUEpvcEI0YmlaTHc?oc=5",
+     "baslik": "Samsun'da tüm ilçeler karla kaplandı! Okullar tatil edildi, çocuklar kızaklarla kaydı",
+     "tarih": "2026-12-08T17:50+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-08T17:38+03:00",
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 4,
+   "bildirim": {
+    "surum": 4
    }
   },
   {
@@ -1343,6 +1442,7 @@
    "plaka": 34,
    "il": "İstanbul",
    "gunler": [
+    "2026-12-07",
     "2026-12-08"
    ],
    "kapsam": "bazı ilçeler",
@@ -1355,13 +1455,19 @@
      "baslik": "Son Dakika... İstanbul’da kar yağışı: Üç ilçede okullar tatil edildi",
      "tarih": "2026-12-07T12:36+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/diger/%C4%B0stanbulda-kar-tatili-arnavutk%C3%B6yde-%C3%B6%C4%9Fleden-sonraki-dersler-iptal-edildi/ar-AA2j1fqH",
+     "baslik": "İstanbul'da kar tatili! Arnavutköy'de öğleden sonraki dersler iptal edildi",
+     "tarih": "2026-12-07T07:01+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:38+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 2,
    "bildirim": {
-    "surum": 1
+    "surum": 2
    }
   },
   {
@@ -1425,13 +1531,31 @@
      "baslik": "Trabzon'da kar tatili veren ilçe sayısı arttı!",
      "tarih": "2026-12-08T10:50+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVm1EV0VBOVpJdVI4LWU2bi12US0zMVc2TmtPNXlpTWtPaHg0YXZYbDlPZHFoWVl4VkQySTRkd2lfY1hCME9ZS0ktaDQwalZya2tFVVQ2UHNydC1kWXRtcTg3NGI4aTZwNGJYZVFVc2RVZWYyTG8xbElGVGo1LWpYWDNPOGl0NDQyRzFSaF9FdHB2VmtTWXo3bVBnQlN2WUk?oc=5",
+     "baslik": "Trabzon’da ilk kar tatili haberi geldi! Okullar tatil edildi",
+     "tarih": "2026-12-07T20:28+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWxiRUQ2a1k5MF81QVZaX2xweGpqaUY5Z0Z6Z1VndEhzaUZvRDJJVVkyZ2s5VDV1aWIwTFFpTFN3VkJlTG1RaEZiakdfYUEyU3JFbkduRVJWazRIR0dINVQ5VW9IRmEwMFAzMU1IVkNmWXhsejdPc3VQc1Q0Wm82bWFHcVlLdlduTEdqd1U3bWlhUWVmWVlXbmU5azlkXzVsaGlYSWJ1NXpuSXFkY3E5UA?oc=5",
+     "baslik": "Trabzon’da ikinci kar tatili kararı! Bir ilçede daha okullar tatil edildi",
+     "tarih": "2026-12-07T20:47+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPenBsZWgzbU1Qcm1DdmdKa09qZkpGcS1qQ1dMVWZzVVB2d0c4eldyZFFKcGljRS1qX0dnSVplNjk2SmJzdFFfdG1sbnRwMHdWakVBTTdLUncyWHdpU2FLX3pTaUJGYmpYM19sVHlYbGxuRWlxekRPMThkSzlPODE5RlJCZF9ja2h6VXhKeEFFLTZqX1o5ZThyVjdR?oc=5",
+     "baslik": "Trabzon’da 4 ilçede okullar tatil edildi! İşte o ilçeler",
+     "tarih": "2026-12-07T22:21+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:38+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 4,
    "bildirim": {
-    "surum": 1
+    "surum": 4
    }
   },
   {
@@ -1474,44 +1598,6 @@
    }
   },
   {
-   "id": "55-tatil-2026-12-08",
-   "plaka": 55,
-   "il": "Samsun",
-   "gunler": [
-    "2026-12-08"
-   ],
-   "kapsam": "belirtilmedi",
-   "dogrulandi": false,
-   "kesin": false,
-   "ozet": "Samsun genelinde okullara kar tatili!",
-   "kaynaklar": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlg1dG5KNnVqWU0yZEFvRmRfWWtaRjJjbmtkbHpCWTB5eEQyWkRWMWF2NEVyUmhLNjBjMlFJNGZCLWh1SVdqYlA0UVIxWTV0bWd1Ui00cmljZHAxQ3YtcHJpU1RWRi1tU19JR05RU3F5ZW9ZQmFBV2xzTFF3amxmVHJRYWstOW9ocTl3?oc=5",
-     "baslik": "Samsun genelinde okullara kar tatili! Valilik duyurdu",
-     "tarih": "2026-12-07T22:45+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdTVjVW5MZFpWbEpIc3k3eS1WbWNncldoMU9mSXVIUmZrSnpwaU11eVNhOUFXQk5FU09MOXBlbnY1VXlqNE9UX09Oc1Btbmltc29JM2U0aEVGWWUyc3BLS2plWks3Uzh1b2dXaEp0aFVJcDFfN0NnRFJPV0xONlpLTGpxdWwtd2VtUXRrbUdWY1pHYlBa0gFXQVVfeXFMTWxCdVVsQW9xa0xDUmxPNXBjSktwbXpJbDA2dWJPY2lWVDd5Vzl4Z2JVY2Y5VDVSYktlcXllYlpHVTZIOHpES2ZGaDVBdDhCeVhFWTdLSl9n?oc=5",
-     "baslik": "Samsun'da Kar Yağışı Nedeniyle Eğitime Ara Verildi",
-     "tarih": "2026-12-08T10:14+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdmNpM3hWNHA0N3RXSW55RjBRQkRWSFJtTnNMZzlIZzJ6TzFtS2ZqTm9wSl95ZEUxUnJiSmN6aEdna25nbEU2MEJhLTh0Y0xfV1FzWnRGR3MwejVFM2VsWTdtdUxHS25FMlBSaWRqQUJjc1N5UUZnLVRNdm5GVnRrMFQxZnRmQWFzaFBYQWlxbmI2cEFlMS1WVmYtRmN3MTQ4a1EwSjVXM0pzMWt3MmxNSGY4S1lDY29sMTBFM3I4UzhkclBXUnFmbUdTbXdIOTRra3VKSGdSc21rX256?oc=5",
-     "baslik": "Samsun'da yoğun kar yağışı: Şehir beyaza büründü Kar nedeniyle eğitime ara verildi, motosikletlerin trafiğe çıkışı yasaklandı",
-     "tarih": "2026-12-08T10:16+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:46+03:00",
-   "surum": 3,
-   "bildirim": {
-    "surum": 3
-   }
-  },
-  {
    "id": "54-tatil-2026-12-08",
    "plaka": 54,
    "il": "Sakarya",
@@ -1546,13 +1632,31 @@
      "baslik": "Birçok il ve ilçede eğitime ara verildi",
      "tarih": "2026-12-08T02:35+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://medyabar.com/haber/29294755/valilik-duyurdu-sakaryada-tasimali-egitime-kar-tatili",
+     "baslik": "Valilik duyurdu! Sakarya'da taşımalı eğitime kar tatili!",
+     "tarih": "2026-12-07T13:37+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOXzdzZ0hXek9aR3FzVUJvZzNfdUoxLXh0cWhobFhfaEJXNklpOXBoQUwydkU5SXdQSXNfUFFKMFlhcVRNUGtmZFh2LXlRLXZvZC11WGRvZnlfeTJic2ktRXZvR1l4NVlLVF93MUp5cTd3YXBjZ3Z3ckh5RDVZM3ZDT0pfWENEOWxFSWpjMFlDTk9LenFNcU1zQWpQWUJhTXd3cmd30gGoAUFVX3lxTE5kaGxMaFR0WUdXRkVHdzY2T1Vic2J5aHhHMmtGVXNtQl91TjloQnJzc3dkalAtU0lwUW1sOVhwcEh3alBoZG9fVDBkWHZxVWxXa29ZbnpMYzZBeF9EUERNX3dldmZ4d05pMkFuM0J4YldqTFVsT09jNXpySVNfN3FPM3VJQTFPUmRoUnpGd3N0WDdrNFZMNTdRMC1icms1RmJ6eUEzY1B3dQ?oc=5",
+     "baslik": "Sakarya'da kar tatili genişletildi: Bu okullar tamamen tatil edildi",
+     "tarih": "2026-12-07T12:45+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTG15alhEWWxBRTFpd3h6cjRYX2NrdkZoME5wSEV5Xy1qRGQycXRSd29qTDNLQWZtQno1VTFuZGlFRmJUUEtabEY3R2x5Wkt1Tm9pTjVzczM4dHBTamdTZ09Zb2d2SU9lb3JaYWxVVFdHZ0VFVk5FU0ExQ3BkOTZQUnFNeVZVWG9SanJkalpn?oc=5",
+     "baslik": "Valilik açıkladı: Sakarya'da okullar tatil edildi",
+     "tarih": "2026-12-07T19:01+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:38+03:00",
-   "surum": 4,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 7,
    "bildirim": {
-    "surum": 4
+    "surum": 7
    }
   },
   {
@@ -1680,13 +1784,19 @@
      "baslik": "Malatya’da eğitime 1 gün daha ara verildi, motosiklet trafiği yasak",
      "tarih": "2026-12-07T18:17+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/egitim/malatya-da-e%C4%9Fitime-1-g%C3%BCn-daha-ara-verildi/ar-AA2j3G1n",
+     "baslik": "Malatya’da eğitime 1 gün daha ara verildi",
+     "tarih": "2026-12-07T15:15+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:38+03:00",
-   "surum": 6,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 7,
    "bildirim": {
-    "surum": 6
+    "surum": 7
    }
   },
   {
@@ -1828,13 +1938,45 @@
      "baslik": "Karabük’ün 3 İlçesinde Eğitime Kar Engeli! Bazı Okullar Tatil Edildi",
      "tarih": "2026-12-08T10:40+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQUJZTDY0YnNTSHM3NlBYcHRSVWhjRWFKMjBTNVR5YTZRdG90WUk4aG1JaGJuRlJ6R3FWUkZGLTF4ZzdCMXN3YWlHN2RsclMyQzJqd3dVUnQxN0NlNVVQRzBVT3RUSjg4dWtueXBUUExxUThlVi1mc3ZZZ1hKcEJpbGFFc0lPem1KMk9qY3pWc1F1b2NtWFhVd9IBmAFBVV95cUxPQUJZTDY0YnNTSHM3NlBYcHRSVWhjRWFKMjBTNVR5YTZRdG90WUk4aG1JaGJuRlJ6R3FWUkZGLTF4ZzdCMXN3YWlHN2RsclMyQzJqd3dVUnQxN0NlNVVQRzBVT3RUSjg4dWtueXBUUExxUThlVi1mc3ZZZ1hKcEJpbGFFc0lPem1KMk9qY3pWc1F1b2NtWFhVdw?oc=5",
+     "baslik": "Karabük'te kar nedeniyle 3 ilçede okullar tatil edilirken 91 köy yolu ulaşıma kapandı",
+     "tarih": "2026-12-08T10:50+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:38+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 3,
    "bildirim": {
-    "surum": 2
+    "surum": 3
+   }
+  },
+  {
+   "id": "46-tatil-2026-12-08",
+   "plaka": 46,
+   "il": "Kahramanmaraş",
+   "gunler": [
+    "2026-12-08"
+   ],
+   "kapsam": "bazı ilçeler",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Kahramanmaraş’ta 6 İlçede Okullar Tatil Edildi!",
+   "kaynaklar": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGVyT1hOVVRCSVFzUjJjSHg3R0hidnc2Ry16QVMwTm9mSlV2X3lEaE5WNXRvVU90aXB6eVJEdUtKakVJQWRUQmVJSWRNeEh0N1IxMm51eHgzU2tON1FZdHNXWmN1elBudlpNTE1nNjhwQXpxVXZqbG1nWU44WHo0Ulp1VGY3UWpmaWM1cE1IT2lieUlsQV9vaTFmUHN6Tnc?oc=5",
+     "baslik": "Kahramanmaraş’ta 6 İlçede Okullar Tatil Edildi! 8 Aralık Salı Kar Tatili",
+     "tarih": "2026-12-07T23:40+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-08T17:59+03:00",
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
@@ -1861,13 +2003,25 @@
      "baslik": "Hakkari'de kar nedeniyle okullar bir gün tatil edildi, öğrenciler halay çekti",
      "tarih": "2026-12-08T05:40+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSnM1ZTdta3NKRkIzWG4wMkgxcDFCVmtuMlJyZFo3ck15SFBxb1FVYndHRlN4ZEZXRkMtRVJwRndBQVNOQjA3MXRhdWdFSGdDZFNicTdxb21Ld3pPejIyYVpXMFN5aWRDN3VxYVlMZnMtU05NQXNvZDl5RGVQcUNiWVhCRm5xYjFPVGlvNDZwUUJyT3J6cG1udEZPVmVLdHdw0gGcAUFVX3lxTE9jUl8wbVcycVJ2NW1LdGNYMVBhTDludnJNdGRTODc4b3UzVkEzOU5ybFAyNXpmYUdQNkVob1RONURJeTdQTkxjejBxZzhRaTJyZncybzhuZkk2d3BwT2xwc0FuNXBnUDI1cXRtd3B3UjJwTlR1dXVLdGpUalRTTkpncnlOOEtuMTJNdDBUQzZYa1UzSENUYWZxcGJVXw?oc=5",
+     "baslik": "Hakkari'de kar ve tipi 267 yerleşim yerinin yolunu kapatırken okullar tatil edildi",
+     "tarih": "2026-12-08T12:12+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORmc3X0NHY1lSUHhMUUUtUGZ2aV9QNjRjaUxLSDl0RURLTFBEdkJXbFBpVlMtckFaYVd2TmdqOUZRZjBsenFlYnpPQ01iWm1lLUdkaTBmb3JKS2N2RWhaN3dTRGNvTElQNXlBakRmN0tLb3d5V3VtbHpSbHRvaVZSYXZ4T2d1SFE4VVl2YmNZWUFOMG4xR1MwRkNubULSAZwBQVVfeXFMTkZnN19DR2NZUlB4TFFFLVBmdmlfUDY0Y2lMS0g5dEVES0xQRHZCV2xQaVZTLXJBWmFXdk5najlGUWYwbHpxZWJ6T0NNYlptZS1HZGkwZm9ySktjdkVoWjd3U0Rjb0xJUDV5QWpEZjdLS293eVd1bWx6Umx0b2lWUmF2eE9ndUhROFVZdmJjWVlBTjBuMUdTMEZDbm1C?oc=5",
+     "baslik": "Kar ve tipi Hakkari'de 267 yerleşim yerine ulaşımı engellerken okullar tatil edildi",
+     "tarih": "2026-12-08T12:13+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:38+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 4,
    "bildirim": {
-    "surum": 2
+    "surum": 4
    }
   },
   {
@@ -2011,13 +2165,19 @@
      "baslik": "Erzincan'da kar tatili: Okullar kapalı, motosiklet yasak",
      "tarih": "2026-12-08T12:19+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjFwUUpzOWx0RkRVcG9YREtXZ0l1TlBTUGprUExsSHlTeVB5TmNwWEgtdExGd2tFZkY3a05sMm50VURhVldLUHRWakRMRmNwTEIzYld6WGlrdDFMM3NJdFRMWDBnMERnR2dKZHNKdnN5MnFIbmg5X01ya0JDbkRtTGY3VlJHN3p1VW12dEQ5X3pxLTZNc3hSNzMxZW85bS1pMy1oeUx6LXNDcmYyb2NZQWJYQVl4NU9WTHhfOUtxNNIBvwFBVV95cUxPTjFwUUpzOWx0RkRVcG9YREtXZ0l1TlBTUGprUExsSHlTeVB5TmNwWEgtdExGd2tFZkY3a05sMm50VURhVldLUHRWakRMRmNwTEIzYld6WGlrdDFMM3NJdFRMWDBnMERnR2dKZHNKdnN5MnFIbmg5X01ya0JDbkRtTGY3VlJHN3p1VW12dEQ5X3pxLTZNc3hSNzMxZW85bS1pMy1oeUx6LXNDcmYyb2NZQWJYQVl4NU9WTHhfOUtxNA?oc=5",
+     "baslik": "Erzincan'da Kar ve Dondurucu Soğuk Nedeniyle Eğitimlere Bir Gün Ara Verildi",
+     "tarih": "2026-12-07T20:36+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:46+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 16,
    "bildirim": {
-    "surum": 15
+    "surum": 16
    }
   },
   {
@@ -2225,13 +2385,25 @@
      "baslik": "Düzce'de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı!",
      "tarih": "2026-12-07T22:40+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://bolgeninsesigazetesi.com/duzce-de-kar-tatili-uzatildi-motosikletlere-trafik-kisitlamasi-getirildi",
+     "baslik": "Düzce’de kar tatili uzatıldı, motosikletlere trafik kısıtlaması getirildi",
+     "tarih": "2026-12-07T22:37+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazJ0eERMM05XLXd1eDZnbFNhY09jbVBnUVFERUI1M285NXVPRmlteC0td3JpU1FicC1zTVZjUzh6UUszak1SeTJKMWkwSnFVTU5wdXNqaEdSc0MtTW5rUXNBN2xGUjlPbVpFTnp1dTVwaEpIT0F4TVBUMExzazI1VC1pTEdYVk5BWTVqeVZJZkctSXVRb0N3djBZbklrYnpVNlZJZGUtMWNQMF9BVUpOVGY5VGg?oc=5",
+     "baslik": "Düzce’de eğitime 1 gün ara verildi! Motosikletlerin trafiğe çıkışı kısıtlandı!",
+     "tarih": "2026-12-07T23:04+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:46+03:00",
-   "surum": 13,
+   "guncelleme": "2026-12-08T17:59+03:00",
+   "surum": 15,
    "bildirim": {
-    "surum": 13
+    "surum": 15
    }
   },
   {
