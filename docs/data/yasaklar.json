@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T19:47+03:00",
+ "guncelleme": "2026-12-08T20:01+03:00",
  "kayitlar": [
   {
    "id": "55-202612081544-2",
@@ -196,11 +196,17 @@
      "baslik": "Samsun’da motosiklet ve motokuryelerin trafiğe çıkışı kısıtlandı",
      "tarih": "2026-12-08T10:47+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.gazetevatan.com/yerel-haberler/samsun/samsunda-motosiklet-ve-motorkuryelerin-trafige-2474169",
+     "baslik": "Samsun'da motosiklet ve motorkuryelerin trafiğe çıkışı kısıtlandı",
+     "tarih": "2026-12-08T11:47+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:35+03:00",
-   "guncelleme": "2026-12-08T19:33+03:00",
-   "surum": 30,
+   "guncelleme": "2026-12-08T20:01+03:00",
+   "surum": 31,
    "bildirim": {
     "yeni": true,
     "surum": 2,
@@ -1498,6 +1504,32 @@
    ],
    "olusturma": "2026-12-08T17:38+03:00",
    "guncelleme": "2026-12-08T17:38+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
+   }
+  },
+  {
+   "id": "36-tatil-2026-12-09",
+   "plaka": 36,
+   "il": "Kars",
+   "gunler": [
+    "2026-12-09"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Kars'ta okullar bir gün daha tatil edildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.evrensel.net/haber/6013082/kars-ta-okullar-bir-gun-daha-tatil-edildi",
+     "baslik": "Kars'ta okullar bir gün daha tatil edildi",
+     "tarih": "2026-12-08T00:46+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-08T20:01+03:00",
+   "guncelleme": "2026-12-08T20:01+03:00",
    "surum": 1,
    "bildirim": {
     "surum": 1
