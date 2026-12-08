@@ -73,6 +73,25 @@ Sayfadaki **"valilik sitesi okunabiliyor"** kutusu kaç valiliğin okunduğunu g
 - **Site adresi farklıysa:** `yasak/iller.py` içinde o ilin site alanını düzeltin.
 - **Çok sayıda il okunamıyorsa:** Bazı `gov.tr` siteleri yurt dışı IP'lerinden gelen istekleri engelleyebilir, GitHub sunucuları da yurt dışındadır. Bu durumda aşağıdaki "kendi bilgisayarında çalıştırma" bölümüne bakın.
 
+## Tarama durursa haber al (isteğe bağlı)
+
+Tarama her başarılı bitişte [healthchecks.io](https://healthchecks.io)'ya haber verir. 45 dakika ses gelmezse healthchecks e-posta (ya da Telegram) ile uyarır.
+
+1. healthchecks.io'da ücretsiz hesap açın, **Add Check** ile bir kontrol oluşturun: Period **15 dakika**, Grace **30 dakika**.
+2. Kontrolün ping adresini (`https://hc-ping.com/...`) kopyalayın.
+3. Repoda **Settings → Secrets and variables → Actions → New repository secret**: adı `HC_PING_URL`, değeri bu adres.
+
+## Yedek tetik (isteğe bağlı)
+
+Zincir de cron da durursa taramayı dışarıdan başlatmak için [cron-job.org](https://cron-job.org) kullanılabilir:
+
+1. GitHub'da **Settings → Developer settings → Fine-grained tokens** ile sadece bu repoya erişen bir token açın. İzin: **Actions: Read and write**. Başka izin vermeyin.
+2. cron-job.org'da yeni bir iş: her 30 dakikada bir, adres `https://api.github.com/repos/<kullanıcı>/motor-cikar-mi/actions/workflows/tara.yml/dispatches`, yöntem **POST**.
+   - Başlıklar: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`
+   - Gövde: `{"ref":"main"}`
+
+Fazladan başlayan taramalar sorun çıkarmaz; aynı anda en fazla bir tarama çalışır.
+
 ## Telegram bildirimi (isteğe bağlı)
 
 1. Telegram'da `@BotFather` ile bir bot oluşturun ve token'ı alın.
