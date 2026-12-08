@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T21:53+03:00",
+ "guncelleme": "2026-12-08T22:06+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -232,11 +232,17 @@
      "baslik": "Samsun'da motosiklet ve motorkuryelerin trafiğe çıkışı kısıtlandı",
      "tarih": "2026-12-08T11:47+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.samsungazetesi.com/samsunlular-dikkat-saat-1300e-kadar-yasaklandi",
+     "baslik": "Samsunlular dikkat! Saat 13.00'e kadar yasaklandı",
+     "tarih": "2026-12-08T03:38+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:35+03:00",
-   "guncelleme": "2026-12-08T20:01+03:00",
-   "surum": 31,
+   "guncelleme": "2026-12-08T22:06+03:00",
+   "surum": 32,
    "bildirim": {
     "yeni": true,
     "surum": 2,
@@ -1393,51 +1399,6 @@
    }
   },
   {
-   "id": "55-tatil-2026-12-08",
-   "plaka": 55,
-   "il": "Samsun",
-   "gunler": [
-    "2026-12-08",
-    "2026-12-09"
-   ],
-   "kapsam": "il geneli",
-   "dogrulandi": false,
-   "kesin": false,
-   "ozet": "Samsun genelinde okullara kar tatili!",
-   "kaynaklar": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlg1dG5KNnVqWU0yZEFvRmRfWWtaRjJjbmtkbHpCWTB5eEQyWkRWMWF2NEVyUmhLNjBjMlFJNGZCLWh1SVdqYlA0UVIxWTV0bWd1Ui00cmljZHAxQ3YtcHJpU1RWRi1tU19JR05RU3F5ZW9ZQmFBV2xzTFF3amxmVHJRYWstOW9ocTl3?oc=5",
-     "baslik": "Samsun genelinde okullara kar tatili! Valilik duyurdu",
-     "tarih": "2026-12-07T22:45+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdTVjVW5MZFpWbEpIc3k3eS1WbWNncldoMU9mSXVIUmZrSnpwaU11eVNhOUFXQk5FU09MOXBlbnY1VXlqNE9UX09Oc1Btbmltc29JM2U0aEVGWWUyc3BLS2plWks3Uzh1b2dXaEp0aFVJcDFfN0NnRFJPV0xONlpLTGpxdWwtd2VtUXRrbUdWY1pHYlBa0gFXQVVfeXFMTWxCdVVsQW9xa0xDUmxPNXBjSktwbXpJbDA2dWJPY2lWVDd5Vzl4Z2JVY2Y5VDVSYktlcXllYlpHVTZIOHpES2ZGaDVBdDhCeVhFWTdLSl9n?oc=5",
-     "baslik": "Samsun'da Kar Yağışı Nedeniyle Eğitime Ara Verildi",
-     "tarih": "2026-12-08T10:14+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdmNpM3hWNHA0N3RXSW55RjBRQkRWSFJtTnNMZzlIZzJ6TzFtS2ZqTm9wSl95ZEUxUnJiSmN6aEdna25nbEU2MEJhLTh0Y0xfV1FzWnRGR3MwejVFM2VsWTdtdUxHS25FMlBSaWRqQUJjc1N5UUZnLVRNdm5GVnRrMFQxZnRmQWFzaFBYQWlxbmI2cEFlMS1WVmYtRmN3MTQ4a1EwSjVXM0pzMWt3MmxNSGY4S1lDY29sMTBFM3I4UzhkclBXUnFmbUdTbXdIOTRra3VKSGdSc21rX256?oc=5",
-     "baslik": "Samsun'da yoğun kar yağışı: Şehir beyaza büründü Kar nedeniyle eğitime ara verildi, motosikletlerin trafiğe çıkışı yasaklandı",
-     "tarih": "2026-12-08T10:16+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEZNc0hfbjcwSnB4cGNSSi1ydUdNM3hUdlJkYWpVQVNKWS01bzY4Nnc0OTFyR3VUUHF0SzlNX0FCMFg2SWFiOWdIbGVCZlRCT0NTZ25vTFVqOE9ZY3V1SG9JdGVGT090UnlSaF9CdTFhdXdrTkMyU1BFLU1MbWpTdEFYMHo2aXAtYzlHaEJxbjEwUVdUSy0tZ2JTTmtJTDR0c294M0RabkNQUW9FYm9hb19FN05YUVdYUEpvcEI0YmlaTHc?oc=5",
-     "baslik": "Samsun'da tüm ilçeler karla kaplandı! Okullar tatil edildi, çocuklar kızaklarla kaydı",
-     "tarih": "2026-12-08T17:50+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:59+03:00",
-   "surum": 4,
-   "bildirim": {
-    "surum": 4
-   }
-  },
-  {
    "id": "52-tatil-2026-12-07",
    "plaka": 52,
    "il": "Ordu",
@@ -1891,6 +1852,56 @@
    }
   },
   {
+   "id": "55-tatil-2026-12-08",
+   "plaka": 55,
+   "il": "Samsun",
+   "gunler": [
+    "2026-12-08"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Samsun genelinde okullara kar tatili!",
+   "kaynaklar": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlg1dG5KNnVqWU0yZEFvRmRfWWtaRjJjbmtkbHpCWTB5eEQyWkRWMWF2NEVyUmhLNjBjMlFJNGZCLWh1SVdqYlA0UVIxWTV0bWd1Ui00cmljZHAxQ3YtcHJpU1RWRi1tU19JR05RU3F5ZW9ZQmFBV2xzTFF3amxmVHJRYWstOW9ocTl3?oc=5",
+     "baslik": "Samsun genelinde okullara kar tatili! Valilik duyurdu",
+     "tarih": "2026-12-07T22:45+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdTVjVW5MZFpWbEpIc3k3eS1WbWNncldoMU9mSXVIUmZrSnpwaU11eVNhOUFXQk5FU09MOXBlbnY1VXlqNE9UX09Oc1Btbmltc29JM2U0aEVGWWUyc3BLS2plWks3Uzh1b2dXaEp0aFVJcDFfN0NnRFJPV0xONlpLTGpxdWwtd2VtUXRrbUdWY1pHYlBa0gFXQVVfeXFMTWxCdVVsQW9xa0xDUmxPNXBjSktwbXpJbDA2dWJPY2lWVDd5Vzl4Z2JVY2Y5VDVSYktlcXllYlpHVTZIOHpES2ZGaDVBdDhCeVhFWTdLSl9n?oc=5",
+     "baslik": "Samsun'da Kar Yağışı Nedeniyle Eğitime Ara Verildi",
+     "tarih": "2026-12-08T10:14+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdmNpM3hWNHA0N3RXSW55RjBRQkRWSFJtTnNMZzlIZzJ6TzFtS2ZqTm9wSl95ZEUxUnJiSmN6aEdna25nbEU2MEJhLTh0Y0xfV1FzWnRGR3MwejVFM2VsWTdtdUxHS25FMlBSaWRqQUJjc1N5UUZnLVRNdm5GVnRrMFQxZnRmQWFzaFBYQWlxbmI2cEFlMS1WVmYtRmN3MTQ4a1EwSjVXM0pzMWt3MmxNSGY4S1lDY29sMTBFM3I4UzhkclBXUnFmbUdTbXdIOTRra3VKSGdSc21rX256?oc=5",
+     "baslik": "Samsun'da yoğun kar yağışı: Şehir beyaza büründü Kar nedeniyle eğitime ara verildi, motosikletlerin trafiğe çıkışı yasaklandı",
+     "tarih": "2026-12-08T10:16+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEZNc0hfbjcwSnB4cGNSSi1ydUdNM3hUdlJkYWpVQVNKWS01bzY4Nnc0OTFyR3VUUHF0SzlNX0FCMFg2SWFiOWdIbGVCZlRCT0NTZ25vTFVqOE9ZY3V1SG9JdGVGT090UnlSaF9CdTFhdXdrTkMyU1BFLU1MbWpTdEFYMHo2aXAtYzlHaEJxbjEwUVdUSy0tZ2JTTmtJTDR0c294M0RabkNQUW9FYm9hb19FN05YUVdYUEpvcEI0YmlaTHc?oc=5",
+     "baslik": "Samsun'da tüm ilçeler karla kaplandı! Okullar tatil edildi, çocuklar kızaklarla kaydı",
+     "tarih": "2026-12-08T17:50+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.samsungazetesi.com/samsunlular-dikkat-saat-1300e-kadar-yasaklandi",
+     "baslik": "Samsunlular dikkat! Saat 13.00'e kadar yasaklandı",
+     "tarih": "2026-12-08T03:38+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-08T17:38+03:00",
+   "guncelleme": "2026-12-08T22:06+03:00",
+   "surum": 5,
+   "bildirim": {
+    "surum": 5
+   }
+  },
+  {
    "id": "54-tatil-2026-12-08",
    "plaka": 54,
    "il": "Sakarya",
@@ -2310,6 +2321,64 @@
    "surum": 3,
    "bildirim": {
     "surum": 3
+   }
+  },
+  {
+   "id": "25-tatil-2026-12-06",
+   "plaka": 25,
+   "il": "Erzurum",
+   "gunler": [
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08"
+   ],
+   "kapsam": "belirtilmedi",
+   "dogrulandi": true,
+   "kesin": true,
+   "ozet": "KAR TATİLİ DUYURUSU 06.12.2026.",
+   "kaynaklar": [
+    {
+     "url": "https://www.erzurum.gov.tr/kar-tatili-duyurusu-06122026",
+     "baslik": "KAR TATİLİ DUYURUSU 06.12.2026",
+     "tarih": "2026-12-06T12:00+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.erzurum.gov.tr/kar-tatili-duyurusu-07122026",
+     "baslik": "KAR TATİLİ DUYURUSU 07.12.2026",
+     "tarih": "2026-12-07T12:00+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/egitim/bir%C3%A7ok-il-ve-il%C3%A7ede-e%C4%9Fitime-ara-verildi/ar-AA2j2NXC",
+     "baslik": "Birçok il ve ilçede eğitime ara verildi",
+     "tarih": "2026-12-08T02:35+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/egitim/bircok-il-ve-ilcede-egitime-ara-verildi-43405216",
+     "baslik": "Birçok il ve ilçede eğitime ara verildi",
+     "tarih": "2026-12-07T13:57+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.mersinhaber.com/haber-erzurum-merkez-ilcelerinde-egitim-faaliyetlerine-ara-verildi/871349",
+     "baslik": "Erzurum Merkez İlçelerinde Eğitim Faaliyetlerine Ara Verildi",
+     "tarih": "2026-12-08T01:34+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.erzurum.gov.tr/kar-tatili-duyurusu-08122026",
+     "baslik": "KAR TATİLİ DUYURUSU 08.12.2026",
+     "tarih": "2026-12-08T22:06+03:00",
+     "tur": "valilik"
+    }
+   ],
+   "olusturma": "2026-12-08T17:38+03:00",
+   "guncelleme": "2026-12-08T22:06+03:00",
+   "surum": 6,
+   "bildirim": {
+    "surum": 6
    }
   },
   {
@@ -2953,57 +3022,6 @@
    "surum": 1,
    "bildirim": {
     "surum": 1
-   }
-  },
-  {
-   "id": "25-tatil-2026-12-06",
-   "plaka": 25,
-   "il": "Erzurum",
-   "gunler": [
-    "2026-12-06",
-    "2026-12-07"
-   ],
-   "kapsam": "belirtilmedi",
-   "dogrulandi": true,
-   "kesin": true,
-   "ozet": "KAR TATİLİ DUYURUSU 06.12.2026.",
-   "kaynaklar": [
-    {
-     "url": "https://www.erzurum.gov.tr/kar-tatili-duyurusu-06122026",
-     "baslik": "KAR TATİLİ DUYURUSU 06.12.2026",
-     "tarih": "2026-12-06T12:00+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://www.erzurum.gov.tr/kar-tatili-duyurusu-07122026",
-     "baslik": "KAR TATİLİ DUYURUSU 07.12.2026",
-     "tarih": "2026-12-07T12:00+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://www.msn.com/tr-tr/haber/egitim/bir%C3%A7ok-il-ve-il%C3%A7ede-e%C4%9Fitime-ara-verildi/ar-AA2j2NXC",
-     "baslik": "Birçok il ve ilçede eğitime ara verildi",
-     "tarih": "2026-12-08T02:35+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.hurriyet.com.tr/egitim/bircok-il-ve-ilcede-egitime-ara-verildi-43405216",
-     "baslik": "Birçok il ve ilçede eğitime ara verildi",
-     "tarih": "2026-12-07T13:57+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.mersinhaber.com/haber-erzurum-merkez-ilcelerinde-egitim-faaliyetlerine-ara-verildi/871349",
-     "baslik": "Erzurum Merkez İlçelerinde Eğitim Faaliyetlerine Ara Verildi",
-     "tarih": "2026-12-08T01:34+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T20:57+03:00",
-   "surum": 5,
-   "bildirim": {
-    "surum": 3
    }
   },
   {
