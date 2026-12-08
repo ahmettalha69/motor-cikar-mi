@@ -1,0 +1,245 @@
+"""Veri toplama: 81 valilik sitesinin duyuru/haber sayfaları ve Google News RSS."""
+
+from __future__ import annotations
+
+import re
+import xml.etree.ElementTree as ET
+from dataclasses import dataclass, field
+from datetime import datetime, timedelta
+from email.utils import parsedate_to_datetime
+from urllib.parse import quote_plus, urljoin, urlparse
+
+import requests
+from bs4 import BeautifulSoup
+
+from .ayristir import AYLAR, TZ, analiz, ilgili_mi, normalle
+from .iller import metindeki_iller
+
+UA = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/126.0 Safari/537.36 motokurye-yasak-takip"
+)
+ZAMAN_ASIMI = 20
+LISTE_YOLLARI = ["/duyurular", "/haberler"]
+SAYFA_BASINA_LINK = 25
+ESKI_DUYURU_GUN = 10
+
+# Liste sayfasındaki başlıkta bunlardan biri yoksa detayına hiç girilmez.
+_ON_FILTRE = re.compile(
+    r"kurye|motosiklet|scooter|skuter|trafi|kar |kar$|kar yağ|fırtına|lodos|tedbir|yasa[kğ]|kısıtla|"
+    r"meteoroloji|buzlanma|olumsuz hava|uyarı|duyuru|basın açıklama|açıklama"
+)
+
+
+@dataclass
+class Duyuru:
+    il: dict
+    analiz: dict
+    ref: datetime
+    url: str
+    baslik: str
+    resmi: bool
+
+
+@dataclass
+class ValilikSonucu:
+    il: dict
+    ok: bool = False
+    hata: str | None = None
+    adres: str | None = None
+    duyurular: list = field(default_factory=list)
+    incelenen: list = field(default_factory=list)
+
+
+def oturum() -> requests.Session:
+    s = requests.Session()
+    s.headers.update({"User-Agent": UA, "Accept-Language": "tr-TR,tr;q=0.9"})
+    return s
+
+
+def _getir(s: requests.Session, url: str) -> requests.Response:
+    r = s.get(url, timeout=ZAMAN_ASIMI, allow_redirects=True)
+    r.raise_for_status()
+    if not r.encoding or r.encoding.lower() == "iso-8859-1":
+        r.encoding = r.apparent_encoding
+    return r
+
+
+def _detay_linki_mi(url: str, site: str) -> bool:
+    u = urlparse(url)
+    if not u.netloc.endswith(site.removeprefix("www.")):
+        return False
+    son = u.path.rstrip("/").rsplit("/", 1)[-1]
+    if son.lower().endswith((".jpg", ".png", ".jpeg", ".doc", ".docx", ".xls", ".xlsx", ".zip")):
+        return False
+    return son.count("-") >= 2 or bool(re.search(r"\d{3,}", son))
+
+
+_TARIH_SAYISAL = re.compile(r"(?<!\d)(\d{1,2})[./](\d{1,2})[./](20\d\d)(?:\s*[-,]?\s*(\d{1,2})[:.](\d{2}))?")
+_TARIH_YAZI = re.compile(rf"(?<!\d)(\d{{1,2}})\s+({'|'.join(AYLAR)})\s+(20\d\d)")
+
+
+def _tarih_bul(metin: str) -> datetime | None:
+    m = _TARIH_SAYISAL.search(metin)
+    if m:
+        g, a, y = int(m[1]), int(m[2]), int(m[3])
+        hh, mm = (int(m[4]), int(m[5])) if m[4] else (12, 0)
+        try:
+            return datetime(y, a, g, hh, mm, tzinfo=TZ)
+        except ValueError:
+            pass
+    m = _TARIH_YAZI.search(normalle(metin))
+    if m:
+        try:
+            return datetime(int(m[3]), AYLAR[m[2]], int(m[1]), 12, 0, tzinfo=TZ)
+        except ValueError:
+            pass
+    return None
+
+
+def _icerik_ve_tarih(html: str, simdi: datetime) -> tuple[str, str, datetime]:
+    soup = BeautifulSoup(html, "html.parser")
+    for etiket in soup(["script", "style", "nav", "header", "footer", "noscript", "form"]):
+        etiket.decompose()
+
+    baslik = ""
+    h = soup.find("h1") or soup.find("h2")
+    if h:
+        baslik = h.get_text(" ", strip=True)
+
+    # En çok paragraf metni barındıran blok = duyurunun gövdesi
+    en_iyi, puan = None, 0
+    for el in soup.find_all(["article", "main", "section", "div"]):
+        p = sum(len(x.get_text(" ", strip=True)) for x in el.find_all(["p", "li"], recursive=False))
+        if p > puan:
+            en_iyi, puan = el, p
+    if en_iyi is not None and puan >= 40:
+        govde = "\n".join(x.get_text(" ", strip=True) for x in en_iyi.find_all(["p", "li"], recursive=False))
+        cevre = (en_iyi.parent or en_iyi).get_text(" ", strip=True)
+    else:
+        govde = soup.get_text("\n", strip=True)
+        cevre = govde
+
+    tarih = None
+    for meta in ("article:published_time", "og:updated_time", "article:modified_time"):
+        m = soup.find("meta", attrs={"property": meta}) or soup.find("meta", attrs={"name": meta})
+        if m and m.get("content"):
+            try:
+                tarih = datetime.fromisoformat(m["content"].replace("Z", "+00:00")).astimezone(TZ)
+                break
+            except ValueError:
+                pass
+    tarih = tarih or _tarih_bul(cevre) or _tarih_bul(soup.get_text(" ", strip=True))
+
+    if tarih is None or tarih.date() == simdi.date() or tarih > simdi:
+        tarih = simdi  # bugün yayımlandıysa ya da tarih bulunamadıysa: şimdi
+    return baslik, govde, tarih
+
+
+def valilik_tara(il: dict, goruldu: set, simdi: datetime, tercih: str | None = None) -> ValilikSonucu:
+    sonuc = ValilikSonucu(il=il)
+    s = oturum()
+    semalar = [tercih] if tercih else []
+    semalar += [x for x in ("https", "http") if x not in semalar]
+
+    adaylar: dict[str, str] = {}
+    hata = None
+    for sema in semalar:
+        taban = f"{sema}://{il['site']}"
+        basarili = False
+        for yol in LISTE_YOLLARI:
+            try:
+                r = _getir(s, taban + yol)
+            except Exception as e:  # noqa: BLE001
+                hata = f"{yol}: {type(e).__name__}: {str(e)[:120]}"
+                continue
+            basarili = True
+            soup = BeautifulSoup(r.text, "html.parser")
+            n = 0
+            for a in soup.find_all("a", href=True):
+                metin = a.get_text(" ", strip=True)
+                url = urljoin(r.url, a["href"]).split("#")[0]
+                if len(metin) < 12 or not _detay_linki_mi(url, il["site"]):
+                    continue
+                if url not in adaylar:
+                    adaylar[url] = metin
+                    n += 1
+                if n >= SAYFA_BASINA_LINK:
+                    break
+        if basarili:
+            sonuc.ok = True
+            sonuc.adres = taban
+            break
+    if not sonuc.ok:
+        sonuc.hata = hata
+        return sonuc
+
+    for url, baslik in adaylar.items():
+        if url in goruldu:
+            continue
+        if not _ON_FILTRE.search(normalle(baslik)):
+            sonuc.incelenen.append(url)
+            continue
+        try:
+            r = _getir(s, url)
+        except Exception:  # noqa: BLE001 - bir dahaki turda tekrar denenir
+            continue
+        sonuc.incelenen.append(url)
+        if "pdf" in r.headers.get("Content-Type", ""):
+            metin, ref, sayfa_baslik = baslik, simdi, baslik
+        else:
+            sayfa_baslik, govde, ref = _icerik_ve_tarih(r.text, simdi)
+            metin = f"{sayfa_baslik or baslik}.\n{govde}"
+        if ref < simdi - timedelta(days=ESKI_DUYURU_GUN):
+            continue
+        if not ilgili_mi(metin):
+            continue
+        a = analiz(metin, ref)
+        if a:
+            sonuc.duyurular.append(Duyuru(il, a, ref, url, sayfa_baslik or baslik, resmi=True))
+    return sonuc
+
+
+HABER_SORGULARI = [
+    "motokurye yasağı",
+    "motokuryelerin trafiğe çıkışı",
+    "motosiklet trafiğe çıkış yasağı valilik",
+    "kurye yasağı valilik",
+]
+HABER_GECERLILIK_SAAT = 36
+_SORU = re.compile(r"\?|\s(?:mı|mi|mu|mü)(?:\s|$|,)|\s(?:mıydı|miydi|mısın)")
+
+
+def haber_tara(goruldu: set, simdi: datetime) -> tuple[list[Duyuru], list[str], bool]:
+    s = oturum()
+    duyurular, incelenen, ok = [], [], False
+    for q in HABER_SORGULARI:
+        url = f"https://news.google.com/rss/search?q={quote_plus(q + ' when:2d')}&hl=tr&gl=TR&ceid=TR:tr"
+        try:
+            r = _getir(s, url)
+            kok = ET.fromstring(r.content)
+        except Exception:  # noqa: BLE001
+            continue
+        ok = True
+        for item in kok.iter("item"):
+            link = (item.findtext("link") or "").strip()
+            baslik = (item.findtext("title") or "").strip()
+            if not link or link in goruldu or link in incelenen:
+                continue
+            incelenen.append(link)
+            # "Başlık - Kaynak" biçimindeki kaynak adını at
+            baslik_temiz = re.sub(r"\s+-\s+[^-]+$", "", baslik)
+            try:
+                ref = parsedate_to_datetime(item.findtext("pubDate")).astimezone(TZ)
+            except Exception:  # noqa: BLE001
+                ref = simdi
+            if ref < simdi - timedelta(hours=HABER_GECERLILIK_SAAT):
+                continue
+            if _SORU.search(normalle(baslik_temiz)) or not ilgili_mi(baslik_temiz):
+                continue
+            a = analiz(baslik_temiz, ref)
+            if not a:
+                continue
+            for il in metindeki_iller(baslik_temiz):
+                duyurular.append(Duyuru(il, a, ref, link, baslik_temiz, resmi=False))
+    return duyurular, incelenen, ok

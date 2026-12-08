@@ -1,0 +1,17 @@
+[
+ {
+  "ornek": true,
+  "not": "Bu satır örnektir, işlenmez. Kopyalayıp 'ornek' alanını silerek kullanın.",
+  "il": "İstanbul",
+  "baslangic": "2026-12-09T22:00",
+  "bitis": "2026-12-10T08:00",
+  "kapsam": ["motokurye", "motosiklet", "scooter"],
+  "kaynak": "https://x.com/valilik/status/..."
+ },
+ {
+  "ornek": true,
+  "not": "Yasağı erken kapatmak için: il + kapat saati",
+  "il": "Kocaeli",
+  "kapat": "2026-12-10T06:00"
+ }
+]

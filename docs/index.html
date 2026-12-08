@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motokurye Yasak Takibi — 81 il</title>
+<meta name="description" content="81 ilin valilik duyurularından derlenen motokurye / motosiklet trafiğe çıkış yasakları.">
+<style>
+  :root {
+    --bg: #f4f3ef; --panel: #ffffff; --ink: #1c1d1f; --muted: #6b6d72; --line: #e3e1da;
+    --red: #d6342c; --red-bg: #fde9e7; --amber: #e08a00; --amber-bg: #fff2da;
+    --yellow: #b39400; --yellow-bg: #fbf6d6; --green: #2f8a57; --green-bg: #e6f3ea;
+    --tile: #e9e7e0; --tile-ink: #45474c; --focus: #2457c5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141517; --panel: #1d1f22; --ink: #ecebe7; --muted: #9a9ca1; --line: #2e3034;
+      --red: #ff5a4f; --red-bg: #3a1c1a; --amber: #ffad33; --amber-bg: #3a2b12;
+      --yellow: #e2c63a; --yellow-bg: #35301a; --green: #5cc487; --green-bg: #18301f;
+      --tile: #2a2c30; --tile-ink: #c3c4c7; --focus: #7aa2ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--focus); }
+  header { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between;
+    padding: 18px 24px 14px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  h1 { font-size: 20px; margin: 0; letter-spacing: -.01em; }
+  header p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+  .sag { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; padding: 5px 10px;
+    border-radius: 999px; background: var(--tile); color: var(--tile-ink); }
+  .pill.kotu { background: var(--red-bg); color: var(--red); font-weight: 600; }
+  .pill .nokta { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+  .pill.kotu .nokta { background: var(--red); }
+  button { font: inherit; font-size: 13px; padding: 5px 12px; border-radius: 8px; border: 1px solid var(--line);
+    background: var(--panel); color: var(--ink); cursor: pointer; }
+  button:hover { border-color: var(--muted); }
+  button:focus-visible, .kutu:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+  main { max-width: 1320px; margin: 0 auto; padding: 18px 24px 48px; }
+  .ozet { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .stat b { display: block; font-size: 28px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--muted); font-size: 13px; }
+  .stat.aktif b { color: var(--red); } .stat.yaklasan b { color: var(--amber); } .stat.teyit b { color: var(--yellow); }
+
+  .listeler { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: start; margin-top: 18px; }
+  #secili-panel { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+  #secili-icerik { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+  .panel h2 { font-size: 15px; margin: 0 0 12px; display: flex; align-items: baseline; gap: 8px; }
+  .panel h2 small { color: var(--muted); font-weight: 400; font-size: 13px; }
+
+  .harita-kap { overflow-x: auto; }
+  .harita { display: grid; gap: 4px; min-width: 860px; }
+  .kutu { aspect-ratio: 1.25; border-radius: 6px; background: var(--tile); color: var(--tile-ink);
+    border: 0; padding: 3px; display: flex; flex-direction: column; justify-content: center; align-items: center;
+    font-size: 11.5px; line-height: 1.15; cursor: pointer; position: relative; text-align: center; overflow: hidden; }
+  .kutu .p { font-size: 9.5px; opacity: .65; font-variant-numeric: tabular-nums; }
+  .kutu.aktif { background: var(--red); color: #fff; font-weight: 600; }
+  .kutu.yaklasan { background: var(--amber); color: #1c1d1f; font-weight: 600; }
+  .kutu.dogrulanmamis { background: repeating-linear-gradient(135deg, var(--yellow-bg) 0 5px, var(--panel) 5px 10px);
+    color: var(--ink); box-shadow: inset 0 0 0 2px var(--yellow); font-weight: 600; }
+  .kutu.okunamadi::after { content: ""; position: absolute; top: 3px; right: 3px; width: 5px; height: 5px;
+    border-radius: 50%; background: var(--muted); }
+  .kutu.secili { box-shadow: 0 0 0 2px var(--ink); }
+  .lejant { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; color: var(--muted); font-size: 12.5px; }
+  .lejant i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -2px; }
+
+  .liste { display: flex; flex-direction: column; gap: 10px; }
+  .kart { border: 1px solid var(--line); border-left: 4px solid var(--muted); border-radius: 10px; padding: 10px 12px; }
+  .kart.aktif { border-left-color: var(--red); } .kart.yaklasan { border-left-color: var(--amber); }
+  .kart.dogrulanmamis { border-left-color: var(--yellow); } .kart.bitti { border-left-color: var(--green); }
+  .kart .ust { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+  .kart .il { font-weight: 650; font-size: 16px; }
+  .geri { font-variant-numeric: tabular-nums; font-weight: 600; font-size: 13px; white-space: nowrap; }
+  .aktif .geri { color: var(--red); } .yaklasan .geri { color: var(--amber); } .dogrulanmamis .geri { color: var(--yellow); }
+  .zaman { display: grid; grid-template-columns: auto 1fr; gap: 1px 10px; font-size: 13px; margin: 6px 0; }
+  .zaman dt { color: var(--muted); } .zaman dd { margin: 0; font-variant-numeric: tabular-nums; }
+  .etiketler { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0; }
+  .etiket { font-size: 11.5px; padding: 1px 7px; border-radius: 999px; background: var(--tile); color: var(--tile-ink); }
+  .ozet-metin { font-size: 12.5px; color: var(--muted); margin: 6px 0 4px; }
+  .kaynak { font-size: 12.5px; }
+  .uyari { font-size: 12.5px; background: var(--amber-bg); color: var(--ink); border-radius: 6px; padding: 5px 8px; margin-top: 6px; }
+  .bos { color: var(--muted); font-size: 13.5px; padding: 6px 0; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 500; font-size: 12px; }
+  td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  details summary { cursor: pointer; color: var(--muted); font-size: 13.5px; }
+  .alt { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr); gap: 18px; margin-top: 18px; }
+  .listeler > *, .alt > * { min-width: 0; }
+  footer { color: var(--muted); font-size: 12.5px; margin-top: 22px; line-height: 1.6; }
+  .demo { background: var(--amber-bg); padding: 8px 24px; font-size: 13px; text-align: center; }
+
+  @media (max-width: 980px) {
+    .listeler, .alt { grid-template-columns: minmax(0, 1fr); }
+    .ozet { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    header, main { padding-left: 14px; padding-right: 14px; }
+  }
+</style>
+</head>
+<body>
+<div id="demo-bant" class="demo" hidden>Örnek veri gösteriliyor (<code>?demo=1</code>). Gerçek veri için adresteki <code>?demo=1</code>'i kaldırın.</div>
+<header>
+  <div>
+    <h1>Motokurye Yasak Takibi</h1>
+    <p>81 ilin valilik duyurularından otomatik derlenir. Karar vermeden önce kaynağa bakın.</p>
+  </div>
+  <div class="sag">
+    <span id="tazelik" class="pill"><span class="nokta"></span><span>Yükleniyor…</span></span>
+    <button id="bildirim-dugme" type="button">Masaüstü bildirimi: kapalı</button>
+  </div>
+</header>
+
+<main>
+  <section class="ozet" aria-label="Özet">
+    <div class="stat aktif"><b id="s-aktif">–</b><span>ilde şu an yasak var</span></div>
+    <div class="stat yaklasan"><b id="s-yaklasan">–</b><span>ilde yasak başlayacak</span></div>
+    <div class="stat teyit"><b id="s-teyit">–</b><span>il haberde var, valilik teyidi yok</span></div>
+    <div class="stat"><b id="s-okunan">–</b><span>valilik sitesi okunabiliyor</span></div>
+  </section>
+
+    <section class="panel">
+      <h2>Türkiye <small>Bir ile tıklayınca ayrıntısı haritanın altında açılır</small></h2>
+      <div class="harita-kap"><div id="harita" class="harita" role="list"></div></div>
+      <div class="lejant">
+        <span><i style="background:var(--red)"></i>Yasak var</span>
+        <span><i style="background:var(--amber)"></i>Yasak başlayacak</span>
+        <span><i style="background:repeating-linear-gradient(135deg,var(--yellow-bg) 0 3px,var(--panel) 3px 6px);box-shadow:inset 0 0 0 2px var(--yellow)"></i>Teyit bekliyor (sadece haber)</span>
+        <span><i style="background:var(--tile)"></i>Yasak bilgisi yok</span>
+        <span><i style="background:var(--muted);border-radius:50%;width:6px;height:6px;vertical-align:1px"></i>Valilik sitesi okunamadı</span>
+      </div>
+      <div id="secili-panel" hidden>
+        <h2 id="secili-baslik"></h2>
+        <div id="secili-icerik"></div>
+      </div>
+    </section>
+
+    <div class="listeler">
+      <section class="panel">
+        <h2>Şu an yasak olan iller <small id="n-aktif"></small></h2>
+        <div id="l-aktif" class="liste"></div>
+      </section>
+      <section class="panel">
+        <h2>Başlayacak yasaklar <small id="n-yaklasan"></small></h2>
+        <div id="l-yaklasan" class="liste"></div>
+      </section>
+      <section class="panel">
+        <h2>Teyit bekleyenler <small>Sadece haberlerde görüldü</small></h2>
+        <div id="l-teyit" class="liste"></div>
+      </section>
+    </div>
+
+  <div class="alt">
+    <section class="panel">
+      <h2>Son 30 gün <small>Biten yasaklar</small></h2>
+      <div style="overflow-x:auto"><table>
+        <thead><tr><th>İl</th><th>Başlangıç</th><th>Bitiş</th><th>Süre</th><th>Kapanış</th></tr></thead>
+        <tbody id="arsiv"></tbody>
+      </table></div>
+    </section>
+    <section class="panel">
+      <h2>Okunamayan valilikler <small id="n-okunamayan"></small></h2>
+      <p class="bos" style="margin-top:0">Bu illerde yasak, sadece haberlerden ya da elle girişten yakalanır.</p>
+      <details><summary>Listeyi göster</summary><table><tbody id="okunamayan"></tbody></table></details>
+    </section>
+  </div>
+
+  <footer>
+    Kaynaklar: il valiliklerinin internet siteleri (<code>il.gov.tr</code>) ve haber akışları. Resmi bir hizmet değildir;
+    yasak kararı için her zaman ilgili valiliğin duyurusu esastır. Tarama yaklaşık 15 dakikada bir yapılır ve
+    GitHub yoğun olduğunda gecikebilir. Bir yasağın bitiş saati geldiğinde sayfa, bir sonraki taramayı beklemeden onu "bitti" sayar.
+  </footer>
+</main>
+
+<script>
+(() => {
+  const TZ = "Europe/Istanbul";
+  const DEMO = new URLSearchParams(location.search).has("demo");
+  const KAPSAM = { motokurye: "Motokurye", motosiklet: "Motosiklet", scooter: "Scooter", bisiklet: "Bisiklet", agir_vasita: "Ağır vasıta" };
+  const fmt = new Intl.DateTimeFormat("tr-TR", { timeZone: TZ, day: "numeric", month: "short", weekday: "short", hour: "2-digit", minute: "2-digit" });
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const t = (s) => (s ? fmt.format(new Date(s)) : "–");
+  const DOGRULANMAMIS_OMUR = 18 * 3600e3;
+
+  let iller = null, veri = { kayitlar: [] }, saglik = { valilik: {} }, secili = null, oncekiIdler = null;
+  let bildirimAcik = false;
+  try { bildirimAcik = localStorage.getItem("bildirim") === "1" && "Notification" in window && Notification.permission === "granted"; } catch (e) {}
+
+  function durum(k, simdi) {
+    let bitis = k.bitis ? Date.parse(k.bitis) : null;
+    if (!k.dogrulandi && !bitis && k.son_teyit) {
+      const son = Date.parse(k.son_teyit) + DOGRULANMAMIS_OMUR;
+      if (son <= simdi) return "bitti";
+    }
+    if (bitis && bitis <= simdi) return "bitti";
+    if (!k.dogrulandi) return "dogrulanmamis";
+    if (Date.parse(k.baslangic) > simdi) return "yaklasan";
+    return "aktif";
+  }
+
+  function sure(ms) {
+    const dk = Math.max(0, Math.round(ms / 60000));
+    const g = Math.floor(dk / 1440), s = Math.floor((dk % 1440) / 60), d = dk % 60;
+    if (g) return `${g} g ${s} sa`;
+    if (s) return `${s} sa ${d} dk`;
+    return `${d} dk`;
+  }
+
+  function bitisMetni(k) {
+    if (k.bitis_turu === "ikinci_aciklama") return "İkinci bir açıklamaya kadar";
+    if (k.bitis) return t(k.bitis);
+    return "Belirtilmedi";
+  }
+
+  function geriSayim(k, st, simdi) {
+    if (st === "yaklasan") return "Başlamasına " + sure(Date.parse(k.baslangic) - simdi);
+    if (st === "aktif" || st === "dogrulanmamis") {
+      if (k.bitis) return "Bitişe " + sure(Date.parse(k.bitis) - simdi);
+      return k.bitis_turu === "ikinci_aciklama" ? "Açıklama bekleniyor" : "Bitiş belirsiz";
+    }
+    return "Bitti";
+  }
+
+  function kart(k, simdi) {
+    const st = durum(k, simdi);
+    const kaynaklar = (k.kaynaklar || []).slice(-3).reverse().map((x) =>
+      x.url.startsWith("http")
+        ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${x.tur === "valilik" ? "Valilik" : x.tur === "haber" ? "Haber" : "Kaynak"}: ${esc(x.baslik.slice(0, 70))}</a>`
+        : `<span>${x.tur === "manuel" ? "Elle girildi" : "Kaynak"}: ${esc(x.baslik.slice(0, 70))}</span>`
+    ).join("<br>");
+    const uyari = k.kalkti_haberi && st !== "bitti"
+      ? `<div class="uyari">Haberlere göre yasak kalkmış olabilir, valilik teyidi bekleniyor. <a href="${esc(k.kalkti_haberi.url)}" target="_blank" rel="noopener">Haber</a></div>` : "";
+    return `<article class="kart ${st}">
+      <div class="ust"><span class="il">${esc(k.il)}</span><span class="geri">${geriSayim(k, st, simdi)}</span></div>
+      <div class="etiketler">${(k.kapsam || []).map((x) => `<span class="etiket">${esc(KAPSAM[x] || x)}</span>`).join("")}</div>
+      <dl class="zaman"><dt>Başlangıç</dt><dd>${t(k.baslangic)}</dd><dt>Bitiş</dt><dd>${esc(bitisMetni(k))}</dd>
+        ${k.kapanis && st === "bitti" ? `<dt>Kapanış</dt><dd>${esc(k.kapanis)}</dd>` : ""}</dl>
+      ${k.ozet ? `<div class="ozet-metin">“${esc(k.ozet)}”</div>` : ""}
+      <div class="kaynak">${kaynaklar}</div>${uyari}
+    </article>`;
+  }
+
+  function ciz() {
+    if (!iller) return;
+    const simdi = Date.now();
+    const kayitlar = veri.kayitlar || [];
+    const ilDurum = {};
+    const oncelik = { aktif: 3, yaklasan: 2, dogrulanmamis: 1, bitti: 0 };
+    for (const k of kayitlar) {
+      const st = durum(k, simdi);
+      if (st === "bitti") continue;
+      if (!ilDurum[k.plaka] || oncelik[st] > oncelik[ilDurum[k.plaka]]) ilDurum[k.plaka] = st;
+    }
+
+    const h = $("harita");
+    h.style.gridTemplateColumns = `repeat(${iller.sutun}, minmax(0, 1fr))`;
+    h.innerHTML = iller.iller.map((il) => {
+      const st = ilDurum[il.plaka] || "";
+      const sg = saglik.valilik?.[il.plaka];
+      const okunamadi = !DEMO && sg && sg.ok === false ? " okunamadi" : "";
+      const baslik = `${il.ad}${st ? " — " + { aktif: "yasak var", yaklasan: "yasak başlayacak", dogrulanmamis: "teyit bekliyor" }[st] : ""}${okunamadi ? " (valilik sitesi okunamadı)" : ""}`;
+      return `<button type="button" role="listitem" class="kutu ${st}${okunamadi}${secili === il.plaka ? " secili" : ""}"
+        style="grid-column:${il.x + 1};grid-row:${il.y + 1}" data-plaka="${il.plaka}" title="${esc(baslik)}" aria-label="${esc(baslik)}">
+        <span>${esc(il.kisa)}</span><span class="p">${String(il.plaka).padStart(2, "0")}</span></button>`;
+    }).join("");
+
+    const gruplar = { aktif: [], yaklasan: [], dogrulanmamis: [] };
+    for (const k of kayitlar) { const st = durum(k, simdi); if (gruplar[st]) gruplar[st].push(k); }
+    gruplar.aktif.sort((a, b) => (a.bitis || "9").localeCompare(b.bitis || "9"));
+    gruplar.yaklasan.sort((a, b) => a.baslangic.localeCompare(b.baslangic));
+    const doldur = (id, liste, bos) => { $(id).innerHTML = liste.length ? liste.map((k) => kart(k, simdi)).join("") : `<div class="bos">${bos}</div>`; };
+    doldur("l-aktif", gruplar.aktif, "Şu an yasak olan il yok.");
+    doldur("l-yaklasan", gruplar.yaklasan, "Duyurulmuş, başlamamış yasak yok.");
+    doldur("l-teyit", gruplar.dogrulanmamis, "Yok.");
+
+    const ilSay = (l) => new Set(l.map((k) => k.plaka)).size;
+    $("s-aktif").textContent = ilSay(gruplar.aktif);
+    $("s-yaklasan").textContent = ilSay(gruplar.yaklasan);
+    $("s-teyit").textContent = ilSay(gruplar.dogrulanmamis);
+    $("n-aktif").textContent = gruplar.aktif.length ? `${ilSay(gruplar.aktif)} il` : "";
+    $("n-yaklasan").textContent = gruplar.yaklasan.length ? `${ilSay(gruplar.yaklasan)} il` : "";
+
+    const sinir = simdi - 30 * 864e5;
+    const biten = kayitlar.filter((k) => durum(k, simdi) === "bitti" && k.bitis && Date.parse(k.bitis) >= sinir)
+      .sort((a, b) => b.bitis.localeCompare(a.bitis));
+    $("arsiv").innerHTML = biten.length ? biten.map((k) => `<tr><td>${esc(k.il)}</td><td class="n">${t(k.baslangic)}</td>
+      <td class="n">${t(k.bitis)}</td><td class="n">${sure(Date.parse(k.bitis) - Date.parse(k.baslangic))}</td>
+      <td>${esc(k.kapanis || "Süresi doldu")}</td></tr>`).join("")
+      : `<tr><td colspan="5" class="bos">Son 30 günde biten yasak yok.</td></tr>`;
+
+    const v = saglik.valilik || {};
+    const okunamayan = iller.iller.filter((il) => v[il.plaka] && v[il.plaka].ok === false);
+    const okunan = iller.iller.filter((il) => v[il.plaka]?.ok).length;
+    $("s-okunan").textContent = DEMO ? "81/81" : (Object.keys(v).length ? `${okunan}/81` : "–");
+    $("n-okunamayan").textContent = DEMO ? "" : `${okunamayan.length} il`;
+    $("okunamayan").innerHTML = DEMO ? "" : okunamayan.map((il) => `<tr><td>${esc(il.ad)}</td>
+      <td class="n">${v[il.plaka].son_basari ? "Son başarılı: " + t(v[il.plaka].son_basari) : "Hiç okunamadı"}</td></tr>`).join("");
+
+    const son = saglik.son_tarama ? Date.parse(saglik.son_tarama) : null;
+    const tz = $("tazelik");
+    if (DEMO) { tz.className = "pill"; tz.lastElementChild.textContent = "Örnek veri"; }
+    else if (!son) { tz.className = "pill kotu"; tz.lastElementChild.textContent = "Henüz tarama yapılmadı"; }
+    else {
+      const gecen = simdi - son;
+      tz.className = gecen > 45 * 60e3 ? "pill kotu" : "pill";
+      tz.lastElementChild.textContent = gecen > 45 * 60e3 ? `Tarama gecikti — son: ${sure(gecen)} önce` : `Son tarama: ${sure(gecen)} önce`;
+    }
+
+    if (secili) seciliCiz(simdi); else $("secili-panel").hidden = true;
+    yeniYasakBildir(gruplar);
+  }
+
+  function seciliCiz(simdi) {
+    const il = iller.iller.find((x) => x.plaka === secili);
+    const ilk = (veri.kayitlar || []).filter((k) => k.plaka === secili)
+      .sort((a, b) => b.baslangic.localeCompare(a.baslangic)).slice(0, 4);
+    const sg = saglik.valilik?.[secili];
+    $("secili-panel").hidden = false;
+    $("secili-baslik").innerHTML = `${esc(il.ad)} <small>${sg && !DEMO ? (sg.ok ? "Valilik sitesi okunuyor" : "Valilik sitesi okunamıyor") : ""}</small>`;
+    $("secili-icerik").innerHTML = (ilk.length ? ilk.map((k) => kart(k, simdi)).join("") : `<div class="bos">Son 60 günde kayıtlı yasak yok.</div>`)
+      + (sg?.adres ? `<div class="kaynak"><a href="${esc(sg.adres)}/duyurular" target="_blank" rel="noopener">Valilik duyuruları</a></div>` : "");
+  }
+
+  function yeniYasakBildir(gruplar) {
+    const ids = new Set([...gruplar.aktif, ...gruplar.yaklasan, ...gruplar.dogrulanmamis].map((k) => k.id));
+    if (oncekiIdler && bildirimAcik) {
+      for (const k of [...gruplar.aktif, ...gruplar.yaklasan, ...gruplar.dogrulanmamis]) {
+        if (!oncekiIdler.has(k.id)) {
+          try { new Notification(`${k.il}: motokurye yasağı`, { body: `Başlangıç ${t(k.baslangic)} · Bitiş ${bitisMetni(k)}` }); } catch (e) {}
+        }
+      }
+    }
+    oncekiIdler = ids;
+  }
+
+  function dugmeGuncelle() { $("bildirim-dugme").textContent = `Masaüstü bildirimi: ${bildirimAcik ? "açık" : "kapalı"}`; }
+  $("bildirim-dugme").addEventListener("click", async () => {
+    if (!("Notification" in window)) { alert("Bu tarayıcı bildirim desteklemiyor."); return; }
+    if (!bildirimAcik) bildirimAcik = (await Notification.requestPermission()) === "granted";
+    else bildirimAcik = false;
+    try { localStorage.setItem("bildirim", bildirimAcik ? "1" : "0"); } catch (e) {}
+    dugmeGuncelle();
+  });
+  dugmeGuncelle();
+
+  $("harita").addEventListener("click", (e) => {
+    const b = e.target.closest(".kutu"); if (!b) return;
+    const p = Number(b.dataset.plaka); secili = secili === p ? null : p; ciz();
+  });
+
+  function demoVeri() {
+    const s = Date.now(), H = 3600e3, iso = (ms) => new Date(Math.round(ms / 900e3) * 900e3).toISOString();
+    const k = (id, plaka, il, bas, bit, tur, dog, kapsam, ozet, kaynak, ek = {}) => ({ id, plaka, il, baslangic: iso(bas), bitis: bit == null ? null : iso(bit),
+      bitis_turu: tur, kapsam, dogrulandi: dog, son_teyit: iso(s - 0.5 * H), ozet, kaynaklar: [{ url: "https://example.org", baslik: kaynak, tur: dog ? "valilik" : "haber" }], ...ek });
+    return { kayitlar: [
+      k("34-a", 34, "İstanbul", s - 5 * H, s + 7.2 * H, "saat", true, ["motokurye", "motosiklet", "scooter"], "Kar yağışı nedeniyle motosiklet, elektrikli scooter ve motokuryelerin trafiğe çıkışına izin verilmeyecektir.", "Motokuryelerin trafiğe çıkışı hakkında basın duyurusu"),
+      k("41-a", 41, "Kocaeli", s - 2 * H, null, "ikinci_aciklama", true, ["motokurye", "motosiklet", "scooter"], "Motokuryelerin trafiğe çıkışı ikinci bir açıklamaya kadar yasaklanmıştır.", "Olumsuz hava koşulları hakkında duyuru"),
+      k("54-a", 54, "Sakarya", s - 1 * H, s + 15 * H, "saat", true, ["motokurye", "agir_vasita"], "Motokuryelerin ve ağır vasıtaların trafiğe çıkışı yasaklanmıştır.", "Basın duyurusu"),
+      k("77-a", 77, "Yalova", s - 3 * H, s + 2.5 * H, "saat", true, ["motokurye", "motosiklet"], "Skuter, motokurye ve motosikletlilerin trafiğe çıkışı yasaklandı.", "Duyuru", { kalkti_haberi: { url: "https://example.org", baslik: "Yalova'da kurye yasağı kalktı" } }),
+      k("14-a", 14, "Bolu", s + 3 * H, s + 15 * H, "saat", true, ["motokurye", "motosiklet", "scooter"], "Bu gece saat 22.00'den yarın 10.00'a kadar motokuryelerin trafiğe çıkışına izin verilmeyecektir.", "Basın duyurusu"),
+      k("81-a", 81, "Düzce", s + 5 * H, s + 29 * H, "saat", true, ["motokurye", "motosiklet"], "Motosiklet ve motokuryelerin trafiğe çıkışı 1 gün süreyle kısıtlanmıştır.", "Duyuru"),
+      k("25-a", 25, "Erzurum", s - 1 * H, null, "belirtilmemis", false, ["motokurye"], "Erzurum'da motokuryelerin trafiğe çıkışı yasaklandı", "Erzurum'da motokuryelerin trafiğe çıkışı yasaklandı"),
+      k("22-a", 22, "Edirne", s - 30 * H, s - 18 * H, "saat", true, ["motokurye", "bisiklet"], "", "Duyuru", { kapanis: "Valilik açıklaması" }),
+      k("6-a", 6, "Ankara", s - 4 * 24 * H, s - 3 * 24 * H, "saat", true, ["motokurye"], "", "Duyuru"),
+    ] };
+  }
+
+  async function getir() {
+    if (DEMO) { veri = demoVeri(); saglik = { valilik: {} }; ciz(); return; }
+    const z = "?t=" + Date.now();
+    try {
+      const [y, s] = await Promise.all([fetch("data/yasaklar.json" + z).then((r) => r.json()), fetch("data/saglik.json" + z).then((r) => r.json()).catch(() => ({ valilik: {} }))]);
+      veri = y; saglik = s;
+    } catch (e) { console.warn("Veri alınamadı", e); }
+    ciz();
+  }
+
+  (async () => {
+    if (DEMO) $("demo-bant").hidden = false;
+    iller = await fetch("data/iller.json").then((r) => r.json());
+    await getir();
+    setInterval(getir, 120e3);
+    setInterval(ciz, 30e3);
+  })();
+})();
+</script>
+</body>
+</html>

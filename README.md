@@ -1,0 +1,133 @@
+# Motokurye Yasak Takibi
+
+Valilikler kar, buzlanma ya da fırtına yüzünden motokuryelerin trafiğe çıkışını yasaklayabiliyor. Bu kararlar 81 ayrı valilik sitesinde, valilerin sosyal medya hesaplarında ve haberlerde dağınık halde yayımlanıyor.
+
+Bu proje bu duyuruları **15 dakikada bir otomatik tarar** ve tek bir sayfada gösterir:
+
+- Hangi ilde **şu an yasak var**, hangisinde **yasak başlayacak**
+- Başlangıç ve bitiş saati, bitişe kalan süre ("İkinci bir açıklamaya kadar" dahil)
+- Kapsam: motokurye, motosiklet, scooter, ağır vasıta
+- Her kaydın kaynağının linki
+- Son 30 günde biten yasaklar
+- İsteğe bağlı **Telegram bildirimi**: yasak başladı, güncellendi, bitti
+
+Sunucu, veritabanı ya da ücretli bir servis kullanmaz. Tamamen GitHub Actions ve GitHub Pages üzerinde çalışır, **maliyeti 0 TL'dir**.
+
+> ⚠️ Resmi bir hizmet değildir. Yasak kararında her zaman ilgili valiliğin duyurusu esastır.
+
+## Nasıl çalışır
+
+```
+ 15 dk'da bir (GitHub Actions)
+ ┌──────────────────────────────┐
+ │ 81 valilik sitesi            │──┐
+ │  /duyurular, /haberler       │  │   ┌───────────────┐    ┌────────────────────┐
+ ├──────────────────────────────┤  ├──▶│ ayrıştırıcı   │───▶│ docs/data/*.json   │──▶ GitHub Pages sayfası
+ │ Google News RSS              │──┤   │ (kural tabanlı)│    │ (repoya commit)    │──▶ Telegram bildirimi
+ ├──────────────────────────────┤  │   └───────────────┘    └────────────────────┘
+ │ data/manuel.json (elle giriş)│──┘
+ └──────────────────────────────┘
+```
+
+1. **Toplama:** Her valiliğin duyuru ve haber listeleri okunur. Sadece **yeni** linklerin detayına girilir (`data/goruldu.json`). Başlığı alakasız olanlar (ziyaret, tören vb.) atlanır.
+2. **Ayrıştırma** (`yasak/ayristir.py`): Türkçe metinden şunlar çıkarılır: yasak mı kaldırma mı, başlangıç, bitiş, kapsam. Tanıdığı ifadeler:
+   - "7 Aralık saat 00.00'dan 8 Aralık saat 08.00'e kadar"
+   - "bu gece saat 22.00'den", "yarın 12.00'ye kadar", "dün saat 23.00'den bugün 18.00'e kadar"
+   - "22.00 ile 06.00 saatleri arasında", "1 gün süreyle", "24 Şubat'a kadar"
+   - "ikinci bir açıklamaya kadar" (açık uçlu)
+   - "… itibarıyla kaldırılmıştır", "… sona erecektir", "… izin verilecektir" (kaldırma)
+3. **Birleştirme** (`yasak/durum.py`): Her il için tek bir açık kayıt tutulur. Yeni duyuru gelince kayıt uzatılır ya da güncellenir, kaldırma duyurusu gelince kapatılır.
+4. **Güven seviyesi:**
+   - **Valilik sitesinden** gelen kayıt resmidir.
+   - **Sadece haberde** görülen kayıt "teyit bekliyor" olarak gösterilir. 18 saat içinde valilikten teyit gelmezse kendiliğinden düşer.
+   - Resmi bir kayıt için haberlerde "yasak kalktı" çıkarsa kayıt kapatılmaz, sadece uyarı gösterilir.
+5. **Durum hesabı sayfada yapılır:** Bitiş saati gelen yasak, bir sonraki taramayı beklemeden sayfada "bitti" görünür.
+
+## Kurulum (yaklaşık 10 dakika)
+
+1. GitHub'da **public** bir repo açın (ör. `motokurye-yasak`). Public repolarda GitHub Actions ücretsizdir.
+2. Bu klasörü repoya gönderin:
+   ```bash
+   git remote add origin https://github.com/KULLANICI/motokurye-yasak.git
+   git push -u origin main
+   ```
+3. **Settings → Actions → General → Workflow permissions** bölümünde **Read and write permissions** seçin. Botun veriyi commit edebilmesi için gerekli.
+4. **Settings → Pages** bölümünde Source olarak **Deploy from a branch**, Branch olarak **main** ve **/docs** seçin.
+5. **Actions → Tara → Run workflow** ile ilk taramayı elle başlatın. İlk tur daha uzun sürer, çünkü her valiliğin son duyurularına bakılır.
+6. Sayfa `https://KULLANICI.github.io/motokurye-yasak/` adresinde açılır.
+   - Örnek veriyle görmek için adrese `?demo=1` ekleyin.
+
+### İlk turdan sonra kontrol
+
+Sayfadaki **"valilik sitesi okunabiliyor"** kutusu kaç valiliğin okunduğunu gösterir (ör. `74/81`). Okunamayan iller sayfanın altında listelenir; hata ayrıntısı `docs/data/saglik.json` dosyasındadır.
+
+- **Site adresi farklıysa:** `yasak/iller.py` içinde o ilin site alanını düzeltin.
+- **Çok sayıda il okunamıyorsa:** Bazı `gov.tr` siteleri yurt dışı IP'lerinden gelen istekleri engelleyebilir, GitHub sunucuları da yurt dışındadır. Bu durumda aşağıdaki "kendi bilgisayarında çalıştırma" bölümüne bakın.
+
+## Telegram bildirimi (isteğe bağlı)
+
+1. Telegram'da `@BotFather` ile bir bot oluşturun ve token'ı alın.
+2. Botu operasyon grubuna ekleyin. Grubun `chat_id` değerini öğrenmek için gruba bir mesaj yazıp `https://api.telegram.org/bot<TOKEN>/getUpdates` adresine bakın.
+3. Repoda **Settings → Secrets and variables → Actions** bölümüne şunları ekleyin:
+   - Secret: `TELEGRAM_BOT_TOKEN`
+   - Secret: `TELEGRAM_CHAT_ID`
+   - Variable (isteğe bağlı): `SAYFA_URL`. Mesajlara sayfa linki eklenir.
+
+Örnek mesaj:
+
+```
+🔴 İstanbul — yasak başladı
+Başlangıç: 9 Ara 22:00
+Bitiş: İkinci bir açıklamaya kadar
+Kapsam: motokurye, motosiklet, scooter
+Kaynak
+```
+
+## Elle giriş
+
+Valiliği okunamayan bir ilde yasak sadece X'te duyurulmuşsa, ya da bir kaydı düzeltmek gerekiyorsa `data/manuel.json` dosyasına GitHub'ın web editöründen giriş ekleyin. Dosya kaydedilince tarama hemen çalışır.
+
+```json
+[
+  {"il": "Kocaeli", "baslangic": "2026-12-09T22:00", "bitis": "2026-12-10T08:00",
+   "kapsam": ["motokurye", "motosiklet"], "kaynak": "https://x.com/...", "not": "Valinin X paylaşımı"},
+  {"il": "Kocaeli", "baslangic": "2026-12-09T22:00", "ikinci_aciklama": true},
+  {"il": "Kocaeli", "kapat": "2026-12-10T06:00", "not": "Yasak erken kaldırıldı"}
+]
+```
+
+Her satır bir kez işlenir. `"ornek": true` olan satırlar atlanır.
+
+## Kendi bilgisayarında çalıştırma (self-hosted runner)
+
+Valilik siteleri GitHub sunucularını engelliyorsa tarama Türkiye'deki bir bilgisayarda yapılabilir. Bu da ücretsizdir.
+
+1. Repoda **Settings → Actions → Runners → New self-hosted runner** adımlarını izleyin. Windows, Linux ve Mac desteklenir.
+2. `.github/workflows/tara.yml` içinde `runs-on: ubuntu-latest` satırını `runs-on: self-hosted` yapın.
+
+Bilgisayar açık olduğu sürece tarama orada yapılır, sayfa yine GitHub Pages'te yayında kalır.
+
+## Yerelde deneme
+
+```bash
+pip install -r requirements.txt pytest
+python -m pytest -q                 # ayrıştırıcı testleri
+python -m yasak.main --il 34 41     # sadece İstanbul ve Kocaeli
+python -m http.server -d docs       # http://localhost:8000/?demo=1
+```
+
+## Bilinen sınırlar
+
+- **Görsel duyurular okunamaz.** Bazı valilikler yasağı sadece görsel olarak paylaşıyor. Bu durumda haber akışı ya da elle giriş devreye girer.
+- **Valilerin X paylaşımları okunmaz.** X API ücretli olduğu için kullanılmıyor.
+- **Bazı yasaklar ilçe bazlıdır.** Sayfada il düzeyinde gösterilir. Ayrıntı için özet cümlesine ve kaynağa bakın.
+- **Ayrıştırıcı kural tabanlıdır.** Alışılmadık bir cümle yapısını yanlış okuyabilir. Yanlış okunan her duyuru `tests/test_ayristir.py`'ye örnek olarak eklenip düzeltilebilir. Katkılara açıktır.
+- **GitHub zamanlanmış görevleri** yoğun saatlerde birkaç dakika gecikebilir. Repoda 60 gün hiç etkinlik olmazsa GitHub zamanlamayı durdurabilir; botun commit'leri bunu genelde engeller.
+
+## Katkı
+
+En değerli katkı, gerçek duyuru örnekleri ve okunamayan valilik adresleri için düzeltmelerdir. Yeni bir ifade kalıbı eklerken önce `tests/test_ayristir.py`'ye bir test yazın.
+
+## Lisans
+
+MIT

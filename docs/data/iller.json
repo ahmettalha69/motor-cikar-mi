@@ -1,0 +1,573 @@
+{
+"sutun": 19,
+"satir": 7,
+"iller": [
+{
+"plaka": 1,
+"ad": "Adana",
+"kisa": "Adana",
+"x": 9,
+"y": 5
+},
+{
+"plaka": 2,
+"ad": "Adıyaman",
+"kisa": "Adıyaman",
+"x": 12,
+"y": 5
+},
+{
+"plaka": 3,
+"ad": "Afyonkarahisar",
+"kisa": "Afyon",
+"x": 5,
+"y": 3
+},
+{
+"plaka": 4,
+"ad": "Ağrı",
+"kisa": "Ağrı",
+"x": 17,
+"y": 3
+},
+{
+"plaka": 5,
+"ad": "Amasya",
+"kisa": "Amasya",
+"x": 9,
+"y": 1
+},
+{
+"plaka": 6,
+"ad": "Ankara",
+"kisa": "Ankara",
+"x": 7,
+"y": 2
+},
+{
+"plaka": 7,
+"ad": "Antalya",
+"kisa": "Antalya",
+"x": 5,
+"y": 5
+},
+{
+"plaka": 8,
+"ad": "Artvin",
+"kisa": "Artvin",
+"x": 16,
+"y": 1
+},
+{
+"plaka": 9,
+"ad": "Aydın",
+"kisa": "Aydın",
+"x": 2,
+"y": 4
+},
+{
+"plaka": 10,
+"ad": "Balıkesir",
+"kisa": "Balıkesir",
+"x": 2,
+"y": 3
+},
+{
+"plaka": 11,
+"ad": "Bilecik",
+"kisa": "Bilecik",
+"x": 4,
+"y": 2
+},
+{
+"plaka": 12,
+"ad": "Bingöl",
+"kisa": "Bingöl",
+"x": 14,
+"y": 3
+},
+{
+"plaka": 13,
+"ad": "Bitlis",
+"kisa": "Bitlis",
+"x": 16,
+"y": 3
+},
+{
+"plaka": 14,
+"ad": "Bolu",
+"kisa": "Bolu",
+"x": 6,
+"y": 2
+},
+{
+"plaka": 15,
+"ad": "Burdur",
+"kisa": "Burdur",
+"x": 4,
+"y": 5
+},
+{
+"plaka": 16,
+"ad": "Bursa",
+"kisa": "Bursa",
+"x": 2,
+"y": 2
+},
+{
+"plaka": 17,
+"ad": "Çanakkale",
+"kisa": "Çanakkale",
+"x": 0,
+"y": 2
+},
+{
+"plaka": 18,
+"ad": "Çankırı",
+"kisa": "Çankırı",
+"x": 7,
+"y": 1
+},
+{
+"plaka": 19,
+"ad": "Çorum",
+"kisa": "Çorum",
+"x": 9,
+"y": 2
+},
+{
+"plaka": 20,
+"ad": "Denizli",
+"kisa": "Denizli",
+"x": 3,
+"y": 4
+},
+{
+"plaka": 21,
+"ad": "Diyarbakır",
+"kisa": "Diyarbakır",
+"x": 14,
+"y": 4
+},
+{
+"plaka": 22,
+"ad": "Edirne",
+"kisa": "Edirne",
+"x": 0,
+"y": 0
+},
+{
+"plaka": 23,
+"ad": "Elazığ",
+"kisa": "Elazığ",
+"x": 13,
+"y": 4
+},
+{
+"plaka": 24,
+"ad": "Erzincan",
+"kisa": "Erzincan",
+"x": 13,
+"y": 2
+},
+{
+"plaka": 25,
+"ad": "Erzurum",
+"kisa": "Erzurum",
+"x": 15,
+"y": 2
+},
+{
+"plaka": 26,
+"ad": "Eskişehir",
+"kisa": "Eskişehir",
+"x": 5,
+"y": 2
+},
+{
+"plaka": 27,
+"ad": "Gaziantep",
+"kisa": "Antep",
+"x": 11,
+"y": 5
+},
+{
+"plaka": 28,
+"ad": "Giresun",
+"kisa": "Giresun",
+"x": 12,
+"y": 1
+},
+{
+"plaka": 29,
+"ad": "Gümüşhane",
+"kisa": "Gümüşhane",
+"x": 13,
+"y": 1
+},
+{
+"plaka": 30,
+"ad": "Hakkari",
+"kisa": "Hakkari",
+"x": 17,
+"y": 5
+},
+{
+"plaka": 31,
+"ad": "Hatay",
+"kisa": "Hatay",
+"x": 10,
+"y": 6
+},
+{
+"plaka": 32,
+"ad": "Isparta",
+"kisa": "Isparta",
+"x": 4,
+"y": 4
+},
+{
+"plaka": 33,
+"ad": "Mersin",
+"kisa": "Mersin",
+"x": 8,
+"y": 5
+},
+{
+"plaka": 34,
+"ad": "İstanbul",
+"kisa": "İstanbul",
+"x": 2,
+"y": 1
+},
+{
+"plaka": 35,
+"ad": "İzmir",
+"kisa": "İzmir",
+"x": 1,
+"y": 4
+},
+{
+"plaka": 36,
+"ad": "Kars",
+"kisa": "Kars",
+"x": 17,
+"y": 2
+},
+{
+"plaka": 37,
+"ad": "Kastamonu",
+"kisa": "Kastamonu",
+"x": 8,
+"y": 1
+},
+{
+"plaka": 38,
+"ad": "Kayseri",
+"kisa": "Kayseri",
+"x": 9,
+"y": 3
+},
+{
+"plaka": 39,
+"ad": "Kırklareli",
+"kisa": "Kırklareli",
+"x": 1,
+"y": 0
+},
+{
+"plaka": 40,
+"ad": "Kırşehir",
+"kisa": "Kırşehir",
+"x": 8,
+"y": 3
+},
+{
+"plaka": 41,
+"ad": "Kocaeli",
+"kisa": "Kocaeli",
+"x": 3,
+"y": 1
+},
+{
+"plaka": 42,
+"ad": "Konya",
+"kisa": "Konya",
+"x": 6,
+"y": 4
+},
+{
+"plaka": 43,
+"ad": "Kütahya",
+"kisa": "Kütahya",
+"x": 4,
+"y": 3
+},
+{
+"plaka": 44,
+"ad": "Malatya",
+"kisa": "Malatya",
+"x": 12,
+"y": 4
+},
+{
+"plaka": 45,
+"ad": "Manisa",
+"kisa": "Manisa",
+"x": 1,
+"y": 3
+},
+{
+"plaka": 46,
+"ad": "Kahramanmaraş",
+"kisa": "K.Maraş",
+"x": 11,
+"y": 4
+},
+{
+"plaka": 47,
+"ad": "Mardin",
+"kisa": "Mardin",
+"x": 14,
+"y": 5
+},
+{
+"plaka": 48,
+"ad": "Muğla",
+"kisa": "Muğla",
+"x": 2,
+"y": 5
+},
+{
+"plaka": 49,
+"ad": "Muş",
+"kisa": "Muş",
+"x": 15,
+"y": 3
+},
+{
+"plaka": 50,
+"ad": "Nevşehir",
+"kisa": "Nevşehir",
+"x": 9,
+"y": 4
+},
+{
+"plaka": 51,
+"ad": "Niğde",
+"kisa": "Niğde",
+"x": 8,
+"y": 4
+},
+{
+"plaka": 52,
+"ad": "Ordu",
+"kisa": "Ordu",
+"x": 11,
+"y": 1
+},
+{
+"plaka": 53,
+"ad": "Rize",
+"kisa": "Rize",
+"x": 15,
+"y": 1
+},
+{
+"plaka": 54,
+"ad": "Sakarya",
+"kisa": "Sakarya",
+"x": 4,
+"y": 1
+},
+{
+"plaka": 55,
+"ad": "Samsun",
+"kisa": "Samsun",
+"x": 10,
+"y": 1
+},
+{
+"plaka": 56,
+"ad": "Siirt",
+"kisa": "Siirt",
+"x": 16,
+"y": 4
+},
+{
+"plaka": 57,
+"ad": "Sinop",
+"kisa": "Sinop",
+"x": 9,
+"y": 0
+},
+{
+"plaka": 58,
+"ad": "Sivas",
+"kisa": "Sivas",
+"x": 11,
+"y": 2
+},
+{
+"plaka": 59,
+"ad": "Tekirdağ",
+"kisa": "Tekirdağ",
+"x": 1,
+"y": 1
+},
+{
+"plaka": 60,
+"ad": "Tokat",
+"kisa": "Tokat",
+"x": 10,
+"y": 2
+},
+{
+"plaka": 61,
+"ad": "Trabzon",
+"kisa": "Trabzon",
+"x": 14,
+"y": 1
+},
+{
+"plaka": 62,
+"ad": "Tunceli",
+"kisa": "Tunceli",
+"x": 13,
+"y": 3
+},
+{
+"plaka": 63,
+"ad": "Şanlıurfa",
+"kisa": "Ş.Urfa",
+"x": 13,
+"y": 5
+},
+{
+"plaka": 64,
+"ad": "Uşak",
+"kisa": "Uşak",
+"x": 3,
+"y": 3
+},
+{
+"plaka": 65,
+"ad": "Van",
+"kisa": "Van",
+"x": 17,
+"y": 4
+},
+{
+"plaka": 66,
+"ad": "Yozgat",
+"kisa": "Yozgat",
+"x": 8,
+"y": 2
+},
+{
+"plaka": 67,
+"ad": "Zonguldak",
+"kisa": "Zonguldak",
+"x": 5,
+"y": 0
+},
+{
+"plaka": 68,
+"ad": "Aksaray",
+"kisa": "Aksaray",
+"x": 7,
+"y": 4
+},
+{
+"plaka": 69,
+"ad": "Bayburt",
+"kisa": "Bayburt",
+"x": 14,
+"y": 2
+},
+{
+"plaka": 70,
+"ad": "Karaman",
+"kisa": "Karaman",
+"x": 7,
+"y": 5
+},
+{
+"plaka": 71,
+"ad": "Kırıkkale",
+"kisa": "Kırıkkale",
+"x": 7,
+"y": 3
+},
+{
+"plaka": 72,
+"ad": "Batman",
+"kisa": "Batman",
+"x": 15,
+"y": 4
+},
+{
+"plaka": 73,
+"ad": "Şırnak",
+"kisa": "Şırnak",
+"x": 16,
+"y": 5
+},
+{
+"plaka": 74,
+"ad": "Bartın",
+"kisa": "Bartın",
+"x": 6,
+"y": 0
+},
+{
+"plaka": 75,
+"ad": "Ardahan",
+"kisa": "Ardahan",
+"x": 17,
+"y": 1
+},
+{
+"plaka": 76,
+"ad": "Iğdır",
+"kisa": "Iğdır",
+"x": 18,
+"y": 2
+},
+{
+"plaka": 77,
+"ad": "Yalova",
+"kisa": "Yalova",
+"x": 3,
+"y": 2
+},
+{
+"plaka": 78,
+"ad": "Karabük",
+"kisa": "Karabük",
+"x": 6,
+"y": 1
+},
+{
+"plaka": 79,
+"ad": "Kilis",
+"kisa": "Kilis",
+"x": 11,
+"y": 6
+},
+{
+"plaka": 80,
+"ad": "Osmaniye",
+"kisa": "Osmaniye",
+"x": 10,
+"y": 5
+},
+{
+"plaka": 81,
+"ad": "Düzce",
+"kisa": "Düzce",
+"x": 5,
+"y": 1
+}
+]
+}

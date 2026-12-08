@@ -1,0 +1,254 @@
+"""Valilik duyurusu / haber metninden motokurye yasağı bilgisini çıkarır.
+
+Kural tabanlıdır (LLM yok, maliyet yok). Çıkardıkları:
+  tur        : "yasak" ya da "kaldirma"
+  baslangic  : yasağın başladığı an
+  bitis      : bittiği an (yoksa None)
+  bitis_turu : "saat" | "ikinci_aciklama" | "belirtilmemis"
+  kapsam     : ["motokurye", "motosiklet", "scooter", "bisiklet", "agir_vasita"]
+  ozet       : duyurudaki ilgili ilk cümle
+"""
+
+from __future__ import annotations
+
+import re
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
+
+TZ = ZoneInfo("Europe/Istanbul")
+
+AYLAR = {
+    "ocak": 1, "şubat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "haziran": 6,
+    "temmuz": 7, "ağustos": 8, "eylül": 9, "ekim": 10, "kasım": 11, "aralık": 12,
+}
+
+
+def tr_kucuk(s: str) -> str:
+    return s.replace("I", "ı").replace("İ", "i").lower()
+
+
+def normalle(s: str) -> str:
+    s = tr_kucuk(s)
+    s = re.sub(r"[’‘`´ʼ]", "'", s)
+    s = re.sub(r"\s+", " ", s)
+    return s.strip()
+
+
+# --- Kapsam ---------------------------------------------------------------
+KAPSAM = {
+    "motokurye": [r"moto\s?kurye", r"motorlu kurye", r"kurye"],
+    "motosiklet": [r"motosiklet", r"iki tekerlekli", r"motorsiklet"],
+    "scooter": [r"scooter", r"sk[uü]ter"],
+    "bisiklet": [r"bisiklet"],
+    "agir_vasita": [r"ağır (?:vasıta|taşıt)", r"kamyon", r"\btır\b", r"çekici"],
+}
+_ARAC = re.compile(r"moto\s?kurye|motorlu kurye|kurye|motosiklet|motorsiklet|scooter|sk[uü]ter|iki tekerlekli")
+
+# --- Karar kalıpları -------------------------------------------------------
+_GUCLU_YASAK = re.compile(
+    r"izin verilmeyece[kğ]|izin verilmemekte|müsaade edilmeyece[kğ]|yasakla(?:n|d|mış)|yasak getiril|"
+    r"kısıtlan|kısıtlama getiril|çıkamayaca[kğ]|çıkamaz|çıkmayaca[kğ]|"
+    r"yasağı (?:uzatıl|devam|sürmekte|sürecek|sürüyor|başla|uygulan)|yasak (?:uzatıl|devam)"
+)
+_ZAYIF_YASAK = re.compile(r"yasa[kğ]|kısıtlama")
+_KALDIRMA = re.compile(
+    r"kaldırıl|sona er|son bul|izin verilece[kğ]|izin verilmiştir|trafiğe çıkabilece[kğ]|"
+    r"yasağı (?:bitti|bitecek|bitiyor)|kalktı|kalkacak|kalkıyor|normale dön"
+)
+# "kaldırılıncaya kadar" gibi ifadeler kaldırma değil, yasağın süresini anlatır.
+_KALDIRMA_DEGIL = re.compile(r"kaldırıl(?:ıncaya|ana|ana dek) kadar|sona erene kadar|sona erinceye kadar")
+_ACIK_UCLU = re.compile(
+    r"(?:ikinci|yeni|tekrar|başka) bir (?:açıklama|duyuru|karar)|aksi (?:bir )?(?:açıklama|duyuru|karar)|"
+    r"kaldırıl(?:ıncaya|ana) kadar|ikinci bir talimat"
+)
+_SURE = re.compile(r"(\d+|bir|iki|üç|dört)\s+(gün|saat)\s+(?:süreyle|boyunca|süre ile)")
+_SAYI = {"bir": 1, "iki": 2, "üç": 3, "dört": 4}
+
+# --- Zaman noktaları -------------------------------------------------------
+_GUN_ADI = r"pazartesi|salı|çarşamba|perşembe|cumartesi|cuma|pazar"
+_AY = "|".join(AYLAR)
+_REL = r"bu gece|bu akşam|bu sabah|bugün|yarın sabah|yarın akşam|yarın gece|yarın|dün gece|dün akşam|dün"
+_SAAT = r"(?P<hh>[01]?\d|2[0-4])[.:](?P<mm>[0-5]\d)"
+_SON = r"(?:\s+(?P<son>itibaren|itibarıyla|itibariyle|itibari ile|kadar|sonra|başlayarak|dek))?"
+
+_NOKTA = re.compile(
+    rf"(?:(?:(?P<gun>\d{{1,2}})\s+(?P<ay>{_AY})(?:\s+(?P<yil>20\d\d))?|(?P<rel>{_REL}))"
+    rf"(?:\s*\(?(?:{_GUN_ADI})\)?)?(?:\s+günü)?\s*,?\s+(?:saat\s*:?\s*)?"
+    rf"|(?<![\d.:])(?:saat\s*:?\s*)?)"
+    rf"{_SAAT}(?![.:]?\d)"
+    rf"(?:'?(?P<ek>[a-zçğıöşü]{{1,4}})(?![a-zçğıöşü]))?"
+    rf"{_SON}"
+)
+_SADECE_TARIH = re.compile(
+    rf"(?<!\d)(?P<gun>\d{{1,2}})\s+(?P<ay>{_AY})(?:\s+(?P<yil>20\d\d))?(?:\s+(?:{_GUN_ADI}))?(?:\s+günü)?"
+    rf"'?(?P<ek>[a-zçğıöşü]{{0,4}})\s+(?P<son>kadar|itibaren|dek)"
+)
+_ARALIK = re.compile(
+    rf"(?<![\d.:])(?P<h1>[01]?\d|2[0-4])[.:](?P<m1>[0-5]\d)\s*(?:ile|-|–|ila)\s*(?P<h2>[01]?\d|2[0-4])[.:](?P<m2>[0-5]\d)"
+    rf"\s+(?:saatleri\s+)?arası"
+)
+
+
+def _yil_sec(ay: int, gun: int, ref: datetime) -> int:
+    yil = ref.year
+    try:
+        d = date(yil, ay, gun)
+    except ValueError:
+        return yil
+    fark = (d - ref.date()).days
+    if fark > 180:
+        return yil - 1
+    if fark < -180:
+        return yil + 1
+    return yil
+
+
+def _nokta_tipi(ek: str | None, son: str | None) -> str:
+    if son in ("kadar", "dek"):
+        return "bit"
+    if son in ("itibaren", "başlayarak", "sonra", "itibarıyla", "itibariyle", "itibari ile"):
+        return "bas"
+    if ek and re.fullmatch(r"[dt][ae]n", ek):
+        return "bas"
+    if ek and re.fullmatch(r"[dt][ae]", ek):
+        return "an"
+    return "?"
+
+
+def _zaman_noktalari(metin: str, ref: datetime):
+    """Metindeki zaman ifadelerini sırayla [(konum, tip, datetime|None, tarihli_mi)] olarak döndürür."""
+    noktalar = []
+    for m in _ARALIK.finditer(metin):
+        for h, mi, tip, kaydir in ((m["h1"], m["m1"], "bas", 0), (m["h2"], m["m2"], "bit", 0)):
+            noktalar.append((m.start() + kaydir, tip, (int(h), int(mi)), None, None, m.group(0)))
+    aralik_yerleri = [(m.start(), m.end()) for m in _ARALIK.finditer(metin)]
+
+    for m in _NOKTA.finditer(metin):
+        if any(a <= m.start("hh") < b for a, b in aralik_yerleri):
+            continue
+        tip = _nokta_tipi(m["ek"], m["son"])
+        gun = (int(m["gun"]), AYLAR[m["ay"]], int(m["yil"]) if m["yil"] else None) if m["gun"] else None
+        noktalar.append((m.start(), tip, (int(m["hh"]), int(m["mm"])), gun, m["rel"], m.group(0)))
+
+    for m in _SADECE_TARIH.finditer(metin):
+        tip = "bit" if m["son"] in ("kadar", "dek") else "bas"
+        saat = (23, 59) if tip == "bit" else (0, 0)
+        gun = (int(m["gun"]), AYLAR[m["ay"]], int(m["yil"]) if m["yil"] else None)
+        noktalar.append((m.start(), tip, saat, gun, None, m.group(0)))
+
+    noktalar.sort(key=lambda n: n[0])
+
+    sonuc = []
+    onceki = None
+    for konum, tip, (hh, mm), gun, rel, ham in noktalar:
+        ek_gun = 0
+        if hh == 24:
+            hh, ek_gun = 0, 1
+        if gun:
+            g, a, y = gun
+            y = y or _yil_sec(a, g, ref)
+            try:
+                d = date(y, a, g)
+            except ValueError:
+                continue
+            tarihli = True
+        elif rel:
+            d = ref.date()
+            if rel.startswith("yarın"):
+                d += timedelta(days=1)
+            elif rel.startswith("dün"):
+                d -= timedelta(days=1)
+            elif rel == "bu gece" and hh < 12:
+                d += timedelta(days=1)
+            tarihli = True
+        else:
+            d = onceki.date() if onceki else ref.date()
+            tarihli = False
+        dt = datetime(d.year, d.month, d.day, hh, mm, tzinfo=TZ) + timedelta(days=ek_gun)
+        if not tarihli:
+            taban = onceki or ref
+            if tip == "bit" and dt <= taban:
+                dt += timedelta(days=1)
+            elif tip == "bas" and onceki is None and dt < ref - timedelta(hours=1):
+                dt += timedelta(days=1)
+        sonuc.append((konum, tip, dt, ham))
+        onceki = dt
+    return sonuc
+
+
+def _cumleler(metin: str):
+    parcalar = re.split(r"(?<=[.!?;])\s+(?=\S)|\n+|\s+[*•]\s+", metin)
+    return [p.strip(" *•-\t") for p in parcalar if p and p.strip(" *•-\t")]
+
+
+def ilgili_mi(metin: str) -> bool:
+    n = normalle(metin)
+    return bool(_ARAC.search(n)) and bool(
+        _GUCLU_YASAK.search(n) or _KALDIRMA.search(n) or re.search(r"yasa[kğ]|kısıtla|trafiğe çık", n)
+    )
+
+
+def analiz(metin: str, ref: datetime) -> dict | None:
+    """Metin motokurye yasağıyla ilgili değilse None döner."""
+    if ref.tzinfo is None:
+        ref = ref.replace(tzinfo=TZ)
+    ham_cumleler = _cumleler(metin)
+    cumleler = [normalle(c) for c in ham_cumleler]
+    ilgili = [i for i, c in enumerate(cumleler) if _ARAC.search(c)]
+    if not ilgili:
+        return None
+
+    ilgili_metin = " ".join(cumleler[i] for i in ilgili)
+    ilgili_temiz = _KALDIRMA_DEGIL.sub(" ", ilgili_metin)
+
+    if _GUCLU_YASAK.search(ilgili_temiz):
+        tur = "yasak"
+    elif _KALDIRMA.search(ilgili_temiz):
+        tur = "kaldirma"
+    elif _ZAYIF_YASAK.search(ilgili_temiz):
+        tur = "yasak"
+    else:
+        return None
+
+    # Zaman için ilgili cümleler + bir önceki cümle (ör. "Bu kapsamda saat 22.00'den itibaren;")
+    secili = sorted({j for i in ilgili for j in (i - 1, i) if 0 <= j < len(cumleler)})
+    zaman_metni = " ".join(cumleler[j] for j in secili)
+    noktalar = _zaman_noktalari(zaman_metni, ref)
+    if not noktalar:
+        noktalar = _zaman_noktalari(" ".join(cumleler), ref)
+
+    kapsam = [k for k, desenler in KAPSAM.items() if any(re.search(d, ilgili_metin) for d in desenler)]
+    ozet = ham_cumleler[ilgili[0]][:300]
+
+    if tur == "kaldirma":
+        an = noktalar[0][2] if noktalar else ref
+        return {"tur": "kaldirma", "an": an, "kapsam": kapsam, "ozet": ozet}
+
+    bas = next((n[2] for n in noktalar if n[1] == "bas"), None)
+    bit = next((n[2] for n in noktalar if n[1] == "bit" and (bas is None or n[2] > bas)), None)
+    if bas is None:
+        bas = ref
+    if bit is not None and bit <= bas:
+        bit = None
+
+    if bit is not None:
+        bitis_turu = "saat"
+    elif _ACIK_UCLU.search(zaman_metni):
+        bitis_turu = "ikinci_aciklama"
+    else:
+        m = _SURE.search(zaman_metni)
+        if m:
+            n = int(m[1]) if m[1].isdigit() else _SAYI[m[1]]
+            bit = bas + (timedelta(days=n) if m[2] == "gün" else timedelta(hours=n))
+            bitis_turu = "saat"
+        else:
+            bitis_turu = "belirtilmemis"
+
+    return {
+        "tur": "yasak",
+        "baslangic": bas,
+        "bitis": bit,
+        "bitis_turu": bitis_turu,
+        "kapsam": kapsam,
+        "ozet": ozet,
+    }
