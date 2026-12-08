@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T02:42+03:00",
+ "guncelleme": "2026-12-09T02:56+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -610,11 +610,17 @@
      "baslik": "Düzce’de kar tatili uzatıldı, motosikletlere trafik kısıtlaması getirildi",
      "tarih": "2026-12-07T22:37+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/egitim/duzce-valiligi-kar-nedeniyle-egitime-1-gun-ara-20501688-haberi/",
+     "baslik": "Düzce Valiliği kar nedeniyle eğitime 1 gün ara verdi, motosikletlere kısıtlama koydu",
+     "tarih": "2026-12-07T16:07+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:30+03:00",
-   "guncelleme": "2026-12-08T17:59+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-09T02:56+03:00",
+   "surum": 16,
    "bildirim": {
     "yeni": true,
     "surum": 15,
@@ -1510,13 +1516,19 @@
      "baslik": "Kar nedeniyle eğitime yarın ara verilen il ve ilçeler",
      "tarih": "2026-12-08T03:13+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.mersinhaber.com/haber-orduda-15-ilcede-egitim-ve-ogretime-ara-verildi/871324",
+     "baslik": "Ordu'da 15 İlçede Eğitim ve Öğretime Ara Verildi",
+     "tarih": "2026-12-08T15:04+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T22:20+03:00",
-   "surum": 12,
+   "guncelleme": "2026-12-09T02:56+03:00",
+   "surum": 13,
    "bildirim": {
-    "surum": 12
+    "surum": 13
    }
   },
   {
@@ -1789,13 +1801,19 @@
      "baslik": "Eğitime 1 gün daha kar engeli",
      "tarih": "2026-12-08T03:57+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/egitim/duzce-valiligi-kar-nedeniyle-egitime-1-gun-ara-20501688-haberi/",
+     "baslik": "Düzce Valiliği kar nedeniyle eğitime 1 gün ara verdi, motosikletlere kısıtlama koydu",
+     "tarih": "2026-12-07T16:07+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T23:28+03:00",
-   "surum": 16,
+   "guncelleme": "2026-12-09T02:56+03:00",
+   "surum": 17,
    "bildirim": {
-    "surum": 16
+    "surum": 17
    }
   },
   {
