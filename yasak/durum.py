@@ -213,6 +213,13 @@ def tatil_birlestir(tatiller: list[dict], d, simdi: datetime) -> bool:
     k = next((k for k in tatiller if k["plaka"] == plaka and yakin(k)), None)
     kaynak = {"url": d.url, "baslik": d.baslik[:200], "tarih": iso(d.ref),
               "tur": "valilik" if d.resmi else "haber"}
+    if getattr(d, "coklu", False):
+        # Derleme haber: hangi ilin hangi gün/kapsamda olduğu karışabilir; sadece var olan kayda kaynak olur
+        if k is None or any(x["url"] == d.url for x in k["kaynaklar"]):
+            return False
+        k["kaynaklar"].append(kaynak)
+        _degisti(k, simdi)
+        return True
     if k is None:
         tatiller.append({
             "id": f"{plaka:02d}-tatil-{min(gunler)}",

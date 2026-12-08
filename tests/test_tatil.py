@@ -83,3 +83,16 @@ def test_haber_once_valilik_sonra_tek_kayit():
     k = tatiller[0]
     assert k["dogrulandi"] and k["kapsam"] == "il geneli"
     assert k["gunler"] == ["2026-12-08"]  # kesin bilgi kaba "2 gün" tahminini ezer
+
+
+def test_tasimali_egitim_kapsami():
+    r = tatil_analiz("Tunceli'de kar nedeniyle taşımalı eğitime yarın ara verildi.", t(2026, 12, 7, 9))
+    assert r["kapsam"] == "taşımalı eğitim"
+
+
+def test_derleme_haber_kayit_acmaz():
+    tatiller = []
+    d = _tatil("Bingöl", "Birçok il ve ilçede eğitime ara verildi.", t(2026, 12, 8, 2), False, "d1")
+    d.coklu = True
+    assert not tatil_birlestir(tatiller, d, t(2026, 12, 8, 3))
+    assert tatiller == []

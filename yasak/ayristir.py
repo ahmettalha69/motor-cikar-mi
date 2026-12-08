@@ -356,7 +356,9 @@ def tatil_analiz(metin: str, ref: datetime) -> dict | None:
             ilk = min(gunler)
             gunler = {ilk + timedelta(days=i) for i in range(n)}
 
-    if re.search(r"il genel|tüm il|ilimiz genel|ilimizin tamam|il sınırları", tm):
+    if re.search(r"taşımalı", tm) and not re.search(r"tüm (?:okul|eğitim)|bütün okul", tm):
+        kapsam = "taşımalı eğitim"
+    elif re.search(r"il genel|tüm il|ilimiz genel|ilimizin tamam|il sınırları", tm):
         kapsam = "il geneli"
     elif re.search(r"il merkez|merkez ilçe|merkezde|merkezindeki|kent merkez", tm):
         kapsam = "il merkezi"

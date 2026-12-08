@@ -46,6 +46,7 @@ class Duyuru:
     baslik: str
     resmi: bool
     tatil: dict | None = None
+    coklu: bool = False  # birden çok ili anlatan derleme haber
 
 
 @dataclass
@@ -386,5 +387,5 @@ def haber_tara(goruldu: set, simdi: datetime) -> tuple[list[Duyuru], list[str], 
         if not a and not tt:
             continue
         for il in iller:
-            duyurular.append(Duyuru(il, a, h.ref, h.link, h.baslik, resmi=False, tatil=tt))
+            duyurular.append(Duyuru(il, a, h.ref, h.link, h.baslik, resmi=False, tatil=tt, coklu=len(iller) > 1))
     return duyurular, incelenen, ok
