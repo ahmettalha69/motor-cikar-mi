@@ -240,7 +240,9 @@ def tatil_birlestir(tatiller: list[dict], d, simdi: datetime) -> bool:
     if d.resmi and not k["dogrulandi"]:
         k["dogrulandi"] = True
         k["ozet"] = t["ozet"]
-    if k["kapsam"] == "belirtilmedi" or (d.resmi and t["kapsam"] != "belirtilmedi"):
+    # Kapsam: birden çok duyuru varsa en genişi gösterilir (ör. bir gün taşımalı, ertesi gün il geneli)
+    sira = ["belirtilmedi", "taşımalı eğitim", "bazı ilçeler", "il merkezi", "il geneli"]
+    if (d.resmi or not k["dogrulandi"]) and sira.index(t["kapsam"]) > sira.index(k["kapsam"]):
         k["kapsam"] = t["kapsam"]
     _degisti(k, simdi)
     return True

@@ -347,8 +347,9 @@ def tatil_analiz(metin: str, ref: datetime) -> dict | None:
     gunler = {g for g in gunler if g >= ref.date() - timedelta(days=1)}
     kesin = bool(gunler)
     if not gunler:
-        # Gün yazmıyorsa: öğleden sonra yapılan duyuru ertesi gün içindir
-        gunler = {ref.date() + timedelta(days=1)} if ref.hour >= 12 else {ref.date()}
+        # Gün yazmıyorsa: akşamüstü/akşam yapılan duyuru ertesi gün içindir, sabah/öğle yapılan o gün
+        ertesi = ref.hour >= 15 and not re.search(r"bugün|öğleden sonra", tm)
+        gunler = {ref.date() + timedelta(days=1)} if ertesi else {ref.date()}
     m = _GUN_SAYISI.search(tm)
     if m:
         n = int(m[1]) if m[1].isdigit() else _SAYI.get(m[1], 1)
