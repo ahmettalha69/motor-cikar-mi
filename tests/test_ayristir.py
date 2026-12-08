@@ -208,3 +208,12 @@ def test_sayisal_tarihe_kadar():
 def test_ikinci_duyuruya_kadar():
     r = analiz("Samsun'da motosiklet ve motokuryelerin trafiğe çıkışı ikinci duyuruya kadar kısıtlandı", t(2026, 12, 8, 15))
     assert r["bitis_turu"] == "ikinci_aciklama"
+
+
+def test_gumushane_parantezli_gun():
+    r = analiz(
+        "Ayrıca trafik güvenliği nedeniyle motosiklet, motokurye ve benzeri iki tekerlekli araçların trafiğe çıkışı "
+        "bir (1) gün süreyle kısıtlandırılmıştır.",
+        t(2026, 12, 6, 12),
+    )
+    assert r["bitis"] == t(2026, 12, 7, 12)

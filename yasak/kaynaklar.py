@@ -107,6 +107,24 @@ def _tarih_bul(metin: str) -> datetime | None:
     return None
 
 
+def _bloklar(el) -> str:
+    """Paragrafları satır satır birleştirir; paragraf içindeki <strong>, <span> gibi biçimler cümleyi bölmez."""
+    for br in el.find_all("br"):
+        br.replace_with("\n")
+    bloklar = el.find_all(["p", "li", "h3", "h4", "h5"])
+    if not bloklar:
+        return el.get_text(" ", strip=True)
+    satirlar = []
+    for b in bloklar:
+        if b.find_parent(["p", "li"]) is not None:
+            continue
+        for satir in b.get_text(" ", strip=False).split("\n"):
+            satir = " ".join(satir.split())
+            if satir:
+                satirlar.append(satir)
+    return "\n".join(satirlar)
+
+
 def _icerik_ve_tarih(html: str, simdi: datetime) -> tuple[str, str, datetime]:
     # html5lib bozuk HTML'i tarayıcıyla aynı biçimde onarır; basit okuyucular iç içe etiketleri farklı kurabiliyor.
     soup = BeautifulSoup(html, "html5lib")
@@ -118,7 +136,7 @@ def _icerik_ve_tarih(html: str, simdi: datetime) -> tuple[str, str, datetime]:
     icerik = soup.select_one(".icerik")
     if icerik and len(icerik.get_text(strip=True)) > 40:
         baslik = pt.get_text(" ", strip=True) if pt else ""
-        govde = icerik.get_text("\n", strip=True)
+        govde = _bloklar(icerik)
         tarih = _tarih_bul((pt.parent.get_text(" ", strip=True) if pt and pt.parent else "")) or _tarih_bul(govde)
         if tarih is None or tarih.date() == simdi.date() or tarih > simdi:
             tarih = simdi

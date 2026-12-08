@@ -155,3 +155,37 @@ def test_bozuk_html_kapanmamis_pencere():
     assert baslik == "Trafik Tedbiri Basın Duyurusu !"
     assert "motokuryelerin 07.12.2026" in govde
     assert tarih.date().isoformat() == "2026-12-06"
+
+
+def test_kalin_yazilmis_tarihler_cumleyi_bolmez():
+    html = GERCEK_DETAY.replace(
+        "motokuryelerin 07.12.2026 Pazartesi 00.00 ile 08.12.2026 Salı 08.00 saatleri",
+        "motokuryelerin <strong>07.12.2026 Pazartesi 00.00</strong> ile <span><b>08.12.2026 Salı 08.00</b></span> saatleri",
+    )
+    _, govde, ref = kaynaklar._icerik_ve_tarih(html, datetime(2026, 12, 8, 17, tzinfo=TZ))
+    r = analiz(govde, ref)
+    assert r and r["tur"] == "yasak"
+    assert r["baslangic"] == datetime(2026, 12, 7, 0, tzinfo=TZ)
+    assert r["bitis"] == datetime(2026, 12, 8, 8, tzinfo=TZ)
+
+
+def test_sabahki_ve_aksamki_yasak_karismaz():
+    kayit = []
+    sabah = datetime(2026, 12, 8, 1, 21, tzinfo=TZ)
+    aksam = datetime(2026, 12, 8, 15, 44, tzinfo=TZ)
+    birlestir(kayit, _d("Samsun", "Motokuryelerin trafiğe çıkışı saat 13.00'e kadar yasaklandı", sabah, resmi=False, url="u1"), aksam)
+    birlestir(kayit, _d("Samsun", "Motokuryelerin trafiğe çıkışı ikinci duyuruya kadar kısıtlandı", aksam, resmi=False, url="u2"), aksam)
+    # Aynı haberler tekrar işlense bile (ör. görülen listesi sıfırlanınca) kopya oluşmaz
+    birlestir(kayit, _d("Samsun", "Motokuryelerin trafiğe çıkışı saat 13.00'e kadar yasaklandı", sabah, resmi=False, url="u3"), aksam)
+    birlestir(kayit, _d("Samsun", "Motokuryelerin trafiğe çıkışı ikinci duyuruya kadar kısıtlandı", aksam, resmi=False, url="u4"), aksam)
+    assert len(kayit) == 2
+    assert len({k["id"] for k in kayit}) == 2
+    sabahki = min(kayit, key=lambda k: k["baslangic"])
+    assert sabahki["bitis"].startswith("2026-12-08T13:00")
+
+
+def test_bitissiz_resmi_yasak_36_saatte_duser():
+    kayit = []
+    birlestir(kayit, _d("Gümüşhane", "Motokuryelerin trafiğe çıkışı yasaklanmıştır.", SIMDI), SIMDI)
+    kayit, _ = temizle(kayit, SIMDI + timedelta(hours=37))
+    assert durum(kayit[0], SIMDI + timedelta(hours=37)) == "bitti"

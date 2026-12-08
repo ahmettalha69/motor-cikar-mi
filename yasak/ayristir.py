@@ -61,7 +61,7 @@ _ACIK_UCLU = re.compile(
     r"(?:ikinci|yeni|tekrar|başka) (?:bir )?(?:açıklama|duyuru|karar|talimat)\w* (?:kadar|dek|yapılıncaya|yapılana)|"
     r"aksi (?:bir )?(?:açıklama|duyuru|karar)|kaldırıl(?:ıncaya|ana) kadar"
 )
-_SURE = re.compile(r"(\d+|bir|iki|üç|dört)\s+(gün|saat)\s+(?:süreyle|boyunca|süre ile)")
+_SURE = re.compile(r"(\d+|bir|iki|üç|dört)(?:\s*\(\d+\))?\s+(gün|saat)\s+(?:süreyle|boyunca|süre ile)")
 _SAYI = {"bir": 1, "iki": 2, "üç": 3, "dört": 4}
 
 # --- Zaman noktaları -------------------------------------------------------

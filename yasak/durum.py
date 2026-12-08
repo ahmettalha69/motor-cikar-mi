@@ -13,6 +13,7 @@ from datetime import datetime, timedelta
 from .ayristir import TZ
 
 DOGRULANMAMIS_OMUR = timedelta(hours=18)  # sadece haberde görülen yasak, teyit gelmezse bu kadar sonra düşer
+BELIRSIZ_RESMI_OMUR = timedelta(hours=36)  # valilik bitiş yazmadıysa ve yeni duyuru gelmediyse bu kadar sonra düşer
 ARSIV_GUN = 60
 
 
@@ -36,11 +37,24 @@ def durum(k: dict, simdi: datetime) -> str:
 
 
 def _acik_kayit(kayitlar, plaka, ref):
+    """Duyurunun ait olduğu kayıt: o anda süren ya da az önce biten, ve duyurudan çok sonra başlamayan."""
     adaylar = [
         k for k in kayitlar
-        if k["plaka"] == plaka and (k.get("bitis") is None or dt(k["bitis"]) >= ref - timedelta(hours=2))
+        if k["plaka"] == plaka
+        and (k.get("bitis") is None or dt(k["bitis"]) >= ref - timedelta(hours=2))
+        and dt(k["baslangic"]) <= ref + timedelta(hours=6)
     ]
     return max(adaylar, key=lambda k: k["baslangic"]) if adaylar else None
+
+
+def _yeni_id(kayitlar, taban):
+    mevcut = {k["id"] for k in kayitlar}
+    if taban not in mevcut:
+        return taban
+    i = 2
+    while f"{taban}-{i}" in mevcut:
+        i += 1
+    return f"{taban}-{i}"
 
 
 def _kaynak_ekle(k, d):
@@ -85,7 +99,7 @@ def birlestir(kayitlar: list[dict], d, simdi: datetime) -> bool:
         return True
 
     if k is None:
-        kid = f"{plaka:02d}-{a['baslangic']:%Y%m%d%H%M}"
+        kid = _yeni_id(kayitlar, f"{plaka:02d}-{a['baslangic']:%Y%m%d%H%M}")
         kayitlar.append({
             "id": kid,
             "plaka": plaka,
@@ -145,6 +159,13 @@ def temizle(kayitlar: list[dict], simdi: datetime) -> tuple[list[dict], bool]:
             if son <= simdi:
                 k["bitis"] = iso(son)
                 k["kapanis"] = "Valilikten teyit gelmedi, süre doldu"
+                _degisti(k, simdi)
+                degisti = True
+        elif k["dogrulandi"] and k.get("bitis") is None and k.get("bitis_turu") == "belirtilmemis":
+            son = dt(k["son_teyit"]) + BELIRSIZ_RESMI_OMUR
+            if son <= simdi:
+                k["bitis"] = iso(son)
+                k["kapanis"] = "Bitiş yazılmamıştı, 36 saattir yeni duyuru yok"
                 _degisti(k, simdi)
                 degisti = True
     sinir = simdi - timedelta(days=ARSIV_GUN)
