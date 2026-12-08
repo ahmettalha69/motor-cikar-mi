@@ -8,7 +8,7 @@ gelen yasak, tarayıcı bir sonraki turu beklemeden sayfada "bitti" görünür.
 from __future__ import annotations
 
 import hashlib
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 
 from .ayristir import TZ
 
@@ -196,3 +196,49 @@ def manuel_anahtar(giris: dict) -> str:
     import json
 
     return "manuel:" + hashlib.sha1(json.dumps(giris, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
+
+
+# --- Kar tatili -------------------------------------------------------------
+def tatil_birlestir(tatiller: list[dict], d, simdi: datetime) -> bool:
+    """Tatil duyurusunu işler. Aynı ilde, günleri çakışan ya da bitişik kayıt varsa ona eklenir."""
+    t = d.tatil
+    plaka = d.il["plaka"]
+    gunler = {g.isoformat() for g in t["gunler"]}
+    kesin = t["kesin"] or d.resmi
+
+    def yakin(k):
+        mevcut = {date.fromisoformat(g) for g in k["gunler"]}
+        return any(abs((date.fromisoformat(g) - m).days) <= 1 for g in gunler for m in mevcut)
+
+    k = next((k for k in tatiller if k["plaka"] == plaka and yakin(k)), None)
+    kaynak = {"url": d.url, "baslik": d.baslik[:200], "tarih": iso(d.ref),
+              "tur": "valilik" if d.resmi else "haber"}
+    if k is None:
+        tatiller.append({
+            "id": f"{plaka:02d}-tatil-{min(gunler)}",
+            "plaka": plaka, "il": d.il["ad"], "gunler": sorted(gunler), "kapsam": t["kapsam"],
+            "dogrulandi": d.resmi, "kesin": kesin, "ozet": t["ozet"], "kaynaklar": [kaynak],
+            "olusturma": iso(simdi), "guncelleme": iso(simdi), "surum": 1, "bildirim": {},
+        })
+        return True
+    if any(x["url"] == d.url for x in k["kaynaklar"]):
+        return False
+    k["kaynaklar"].append(kaynak)
+    # Kesin bilgi (gün yazan duyuru) kaba tahmini ezer; kaba bilgi kesin kaydı değiştirmez
+    if kesin and not k.get("kesin"):
+        k["gunler"] = sorted(gunler)
+        k["kesin"] = True
+    elif kesin or not k.get("kesin"):
+        k["gunler"] = sorted(set(k["gunler"]) | gunler)
+    if d.resmi and not k["dogrulandi"]:
+        k["dogrulandi"] = True
+        k["ozet"] = t["ozet"]
+    if k["kapsam"] == "belirtilmedi" or (d.resmi and t["kapsam"] != "belirtilmedi"):
+        k["kapsam"] = t["kapsam"]
+    _degisti(k, simdi)
+    return True
+
+
+def tatil_temizle(tatiller: list[dict], simdi: datetime) -> list[dict]:
+    sinir = (simdi - timedelta(days=ARSIV_GUN)).date().isoformat()
+    return [k for k in tatiller if max(k["gunler"]) >= sinir]

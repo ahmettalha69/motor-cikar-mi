@@ -15,8 +15,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from .ayristir import TZ
-from .bildirim import bildirimleri_gonder, telegram_gonderici
-from .durum import birlestir, iso, manuel_anahtar, temizle, dt
+from .bildirim import bildirimleri_gonder, tatil_bildirimleri, telegram_gonderici
+from .durum import birlestir, dt, iso, manuel_anahtar, tatil_birlestir, tatil_temizle, temizle
 from .iller import AD, ILLER, PLAKA
 from .kaynaklar import Duyuru, haber_tara, valilik_tara
 
@@ -80,6 +80,7 @@ def calistir(sadece: list[int] | None = None, haberler: bool = True) -> None:
     goruldu: dict = _oku(IC / "goruldu.json", {})
     gset = set(goruldu)
     kayitlar = yasaklar["kayitlar"]
+    tatiller = yasaklar.get("tatiller", [])
 
     iller = [il for il in ILLER if not sadece or il["plaka"] in sadece]
     duyurular: list[Duyuru] = []
@@ -120,13 +121,22 @@ def calistir(sadece: list[int] | None = None, haberler: bool = True) -> None:
         goruldu[a] = iso(simdi)
 
     # Valilik duyuruları önce işlensin ki haber kaydı açmadan önce resmi kayıt oluşsun.
-    duyurular.sort(key=lambda d: (d.analiz.get("an") or d.analiz.get("baslangic"), not d.resmi))
-    for d in duyurular:
+    yasak_d = [d for d in duyurular if d.analiz]
+    yasak_d.sort(key=lambda d: (d.analiz.get("an") or d.analiz.get("baslangic"), not d.resmi))
+    for d in yasak_d:
         birlestir(kayitlar, d, simdi)
         print(f"{'RESMİ' if d.resmi else 'haber'} {d.il['ad']}: {d.analiz['tur']} — {d.baslik[:80]}")
+    # Tatil: önce valilik ve gün yazan duyurular
+    for d in sorted((d for d in duyurular if d.tatil), key=lambda d: (not d.resmi, not d.tatil["kesin"], d.ref)):
+        tatil_birlestir(tatiller, d, simdi)
+        print(f"{'RESMİ' if d.resmi else 'haber'} {d.il['ad']}: tatil {d.tatil['gunler']} — {d.baslik[:70]}")
 
     kayitlar, _ = temizle(kayitlar, simdi)
-    bildirimleri_gonder(kayitlar, simdi, telegram_gonderici())
+    tatiller = tatil_temizle(tatiller, simdi)
+    gonder = telegram_gonderici()
+    bildirimleri_gonder(kayitlar, simdi, gonder)
+    tatil_bildirimleri(tatiller, simdi, gonder)
+    tatiller.sort(key=lambda k: (max(k["gunler"]), k["il"]), reverse=True)
     kayitlar.sort(key=lambda k: k["baslangic"], reverse=True)
 
     sinir = simdi - GORULDU_OMUR
@@ -135,7 +145,7 @@ def calistir(sadece: list[int] | None = None, haberler: bool = True) -> None:
     ok_sayi = sum(1 for v in saglik["valilik"].values() if v.get("ok"))
     saglik.update(son_tarama=iso(simdi), okunan=ok_sayi, toplam=len(ILLER))
 
-    _yaz(YAYIN / "yasaklar.json", {"guncelleme": iso(simdi), "kayitlar": kayitlar})
+    _yaz(YAYIN / "yasaklar.json", {"guncelleme": iso(simdi), "kayitlar": kayitlar, "tatiller": tatiller})
     _yaz(YAYIN / "saglik.json", saglik)
     _yaz(IC / "goruldu.json", goruldu)
     print(f"Tarama bitti: {ok_sayi}/{len(ILLER)} valilik okundu, {len(duyurular)} ilgili duyuru, {len(kayitlar)} kayıt.")

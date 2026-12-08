@@ -12,7 +12,7 @@ from urllib.parse import parse_qs, quote_plus, urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-from .ayristir import AYLAR, TZ, analiz, ilgili_mi, normalle
+from .ayristir import AYLAR, TZ, analiz, ilgili_mi, normalle, tatil_analiz
 from .iller import metindeki_iller
 
 UA = (
@@ -33,7 +33,7 @@ ESKI_DUYURU_GUN = 10
 # Liste sayfasındaki başlıkta bunlardan biri yoksa detayına hiç girilmez.
 _ON_FILTRE = re.compile(
     r"kurye|motosiklet|scooter|skuter|trafi|kar |kar$|kar yağ|fırtına|lodos|tedbir|yasa[kğ]|kısıtla|"
-    r"meteoroloji|buzlanma|olumsuz hava|uyarı|duyuru|basın açıklama|açıklama"
+    r"meteoroloji|buzlanma|olumsuz hava|uyarı|duyuru|basın açıklama|açıklama|tatil|eğitim|okul"
 )
 
 
@@ -45,6 +45,7 @@ class Duyuru:
     url: str
     baslik: str
     resmi: bool
+    tatil: dict | None = None
 
 
 @dataclass
@@ -241,11 +242,10 @@ def valilik_tara(il: dict, goruldu: set, simdi: datetime, tercih: str | None = N
             metin = f"{sayfa_baslik or baslik}.\n{govde}"
         if ref < simdi - timedelta(days=ESKI_DUYURU_GUN):
             continue
-        if not ilgili_mi(metin):
-            continue
-        a = analiz(metin, ref)
-        if a:
-            sonuc.duyurular.append(Duyuru(il, a, ref, url, sayfa_baslik or baslik, resmi=True))
+        a = analiz(metin, ref) if ilgili_mi(metin) else None
+        tt = tatil_analiz(metin, ref)
+        if a or tt:
+            sonuc.duyurular.append(Duyuru(il, a, ref, url, sayfa_baslik or baslik, resmi=True, tatil=tt))
     return sonuc
 
 
@@ -256,9 +256,12 @@ HABER_SORGULARI = [
     "iki tekerlekli araçların trafiğe çıkışı",
     "motosiklet motokurye valilik kar",
     "eğitime ara motosiklet motokurye",
+    "kar tatili valilik",
+    "eğitime ara verildi valilik",
+    "okullar tatil edildi kar",
 ]
 HABER_GECERLILIK_SAAT = 36
-HABER_METNI_SINIRI = 30  # bir turda en fazla kaç haberin metni okunur
+HABER_METNI_SINIRI = 45  # bir turda en fazla kaç haberin metni okunur
 _SORU = re.compile(r"\?|\s(?:mı|mi|mu|mü)(?:\s|$|,)|\s(?:mıydı|miydi|mısın)")
 
 
@@ -361,7 +364,9 @@ def haber_tara(goruldu: set, simdi: datetime) -> tuple[list[Duyuru], list[str], 
         if _SORU.search(normalle(h.baslik)):
             continue  # "Kuryelere yasak geldi mi?" türü derleme haberleri
         kisa = f"{h.baslik}.\n{h.ozet}" if h.ozet else h.baslik
-        if not ilgili_mi(kisa):
+        motor = ilgili_mi(kisa)
+        tatil_var = tatil_analiz(kisa, h.ref) is not None
+        if not motor and not tatil_var:
             continue
         iller = metindeki_iller(h.baslik) or metindeki_iller(h.ozet)
         if not iller:
@@ -374,11 +379,12 @@ def haber_tara(goruldu: set, simdi: datetime) -> tuple[list[Duyuru], list[str], 
                 govde = makale_metni(_getir(s, h.link).text)
             except Exception:  # noqa: BLE001
                 govde = ""
-            if govde and ilgili_mi(govde):
+            if govde and (ilgili_mi(govde) or tatil_analiz(govde, h.ref)):
                 metin = f"{h.baslik}.\n{govde}"
-        a = analiz(metin, h.ref) or analiz(kisa, h.ref)
-        if not a:
+        a = (analiz(metin, h.ref) or analiz(kisa, h.ref)) if (motor or ilgili_mi(metin)) else None
+        tt = tatil_analiz(metin, h.ref) or tatil_analiz(kisa, h.ref)
+        if not a and not tt:
             continue
         for il in iller:
-            duyurular.append(Duyuru(il, a, h.ref, h.link, h.baslik, resmi=False))
+            duyurular.append(Duyuru(il, a, h.ref, h.link, h.baslik, resmi=False, tatil=tt))
     return duyurular, incelenen, ok

@@ -105,3 +105,26 @@ def bildirimleri_gonder(kayitlar: list[dict], simdi: datetime, gonder) -> bool:
             b["surum"] = k["surum"]
             degisti = True
     return degisti
+
+
+def _gunler(gunler: list[str]) -> str:
+    from datetime import date
+
+    return ", ".join(f"{date.fromisoformat(g).day} {AYLAR_KISA[date.fromisoformat(g).month - 1]}" for g in gunler)
+
+
+def tatil_bildirimleri(tatiller: list[dict], simdi: datetime, gonder) -> None:
+    """Bugün ya da ileride olan tatil için bir kez, günler değişirse bir kez daha haber verir."""
+    bugun = simdi.date().isoformat()
+    for k in tatiller:
+        b = k.setdefault("bildirim", {})
+        if max(k["gunler"]) < bugun:
+            b.setdefault("surum", k["surum"])
+            continue
+        if b.get("surum") == k["surum"]:
+            continue
+        teyit = "" if k["dogrulandi"] else " (haberlere göre)"
+        m = (f"❄️ <b>{html.escape(k['il'])}</b> — kar tatili{teyit}: {_gunler(k['gunler'])}\n"
+             f"Kapsam: {html.escape(k['kapsam'])}{_kaynak(k)}{_sayfa()}")
+        if gonder(m):
+            b["surum"] = k["surum"]

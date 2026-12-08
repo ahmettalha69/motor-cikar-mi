@@ -112,6 +112,21 @@
   .il.okunamadi::after { content: ""; position: absolute; right: 4px; bottom: 4px; width: 5px; height: 5px; border-radius: 50%;
     background: var(--buz-soluk); opacity: .7; }
   .il.secili { outline: 3px solid var(--kar); outline-offset: 1px; z-index: 1; }
+  .il .kartane { position: absolute; left: 4px; bottom: 4px; width: 11px; height: 11px; color: var(--kar); opacity: .95; }
+  .il.yaklasan .kartane { color: #2a1a00; }
+  .kartane-lejant { width: 14px; height: 14px; vertical-align: -2px; margin-right: 7px; color: var(--kar); }
+
+  /* Kar tatili */
+  .tatil-bolum { margin-top: 44px; }
+  .tatil-liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px 16px; margin-top: 14px; }
+  .tatil { display: grid; grid-template-columns: 26px 1fr; gap: 2px 10px; align-items: start; padding: 10px 12px;
+    background: var(--gece-2); border-radius: 10px; }
+  .tatil svg { width: 22px; height: 22px; color: var(--kar); margin-top: 2px; grid-row: span 3; }
+  .tatil-il { font: 800 22px/1.1 var(--dar); color: var(--kar); }
+  .tatil-gun { font-size: 15px; color: var(--kar); }
+  .tatil-alt { font-size: 13.5px; color: var(--buz-soluk); }
+  .tatil-alt a { color: var(--buz); }
+  .tatil.teyitsiz { box-shadow: inset 0 0 0 1.5px var(--sodyum); }
   .lejant { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 14px; color: var(--buz-soluk); }
   .lejant i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 7px; vertical-align: -2px; }
 
@@ -173,6 +188,11 @@
 </head>
 <body>
 <canvas id="kar" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="kartane" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10"/>
+    <path d="M9 4l3 2 3-2M9 20l3-2 3 2M4 10.5l2.6-1.5-.2-3.5M17.6 18.5l-.2-3.5 2.6-1.5M4 13.5l2.6 1.5-.2 3.5M17.6 5.5l-.2 3.5 2.6 1.5"/>
+  </g></symbol></svg>
 <div id="demo-bant" class="demo" hidden>Bunlar örnek veriler. Gerçek durumu görmek için <a href="./">buraya tıklayın</a>.</div>
 
 <div class="sayfa">
@@ -226,6 +246,7 @@
       <li><i style="background:var(--asfalt);box-shadow:inset 0 0 0 2px var(--sodyum)"></i>Haberlerde var, valilik sitesinde yok</li>
       <li><i style="background:var(--asfalt)"></i>Bilinen yasak yok</li>
       <li><i style="background:var(--buz-soluk);width:6px;height:6px;border-radius:50%;vertical-align:1px"></i>Valilik sitesine ulaşılamadı</li>
+      <li><svg class="kartane-lejant" viewBox="0 0 24 24" aria-hidden="true"><use href="#kartane"/></svg>Bugün kar tatili</li>
     </ul>
     <div id="secili" hidden>
       <h3 id="secili-ad"></h3>
@@ -251,6 +272,14 @@
       <div id="l-teyit"></div>
     </section>
   </div>
+
+  <section class="tatil-bolum" aria-labelledby="h-tatil">
+    <div class="bolum-baslik">
+      <h2 id="h-tatil">Kar tatili</h2>
+      <p class="ipucu">Okulların kapalı olduğu iller. Sipariş yoğunluğu değişebilir.</p>
+    </div>
+    <div id="l-tatil" class="tatil-liste"></div>
+  </section>
 
   <div class="alt">
     <section aria-labelledby="h-arsiv">
@@ -368,6 +397,31 @@
     </article>`;
   }
 
+  // --- Kar tatili
+  function gunAnahtari(ms) { return gunAnahtar.format(new Date(ms)); }
+  function tatilDurumu(k, simdi) {
+    const bugun = gunAnahtari(simdi);
+    if (k.gunler.includes(bugun)) return "bugun";
+    if (k.gunler.some((g) => g > bugun)) return "ileride";
+    return "gecti";
+  }
+  function gunMetni(gunler, simdi) {
+    const bugun = gunAnahtari(simdi), yarin = gunAnahtari(simdi + 864e5);
+    const ad = (g) => g === bugun ? "bugün" : g === yarin ? "yarın"
+      : new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", weekday: "long", timeZone: "UTC" }).format(new Date(g + "T12:00:00Z"));
+    return liste(gunler.filter((g) => g >= bugun).map(ad));
+  }
+  const KAR_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#kartane"/></svg>';
+  function tatilSatiri(k, simdi) {
+    const kay = (k.kaynaklar || []).slice(-1)[0];
+    const kaynak = kay && kay.url.startsWith("http") ? `<a href="${esc(kay.url)}" target="_blank" rel="noopener">${kay.tur === "valilik" ? "Valilik duyurusu" : "Haber"}</a>` : "";
+    return `<div class="tatil${k.dogrulandi ? "" : " teyitsiz"}">${KAR_SVG}
+      <span class="tatil-il">${esc(k.il)}</span>
+      <span class="tatil-gun">${esc(gunMetni(k.gunler, simdi))}</span>
+      <span class="tatil-alt">${esc(k.kapsam === "belirtilmedi" ? "Kapsam belirtilmedi" : k.kapsam[0].toLocaleUpperCase("tr") + k.kapsam.slice(1))}${k.dogrulandi ? "" : ", haberlere göre"}${kaynak ? " · " + kaynak : ""}</span>
+    </div>`;
+  }
+
   function kahraman(g, simdi) {
     const aktifAd = [...new Set(g.aktif.map((k) => k.il))];
     const yakinAd = [...new Set(g.yaklasan.map((k) => k.il))];
@@ -403,6 +457,10 @@
       metin.push(`<strong>${esc(liste(yakinAd.map(de)))}</strong> yasak geliyor, ilki ${zaman(ilk.baslangic)}.`);
     }
     if (teyitAd.length && aktifAd.length) metin.push(`${esc(liste(teyitAd))} için de haberlerde yasak var, valilik sitesinde henüz yok.`);
+    const bugunTatil = [...new Set((veri.tatiller || []).filter((k) => tatilDurumu(k, simdi) === "bugun").map((k) => k.il))];
+    if (bugunTatil.length) metin.push(bugunTatil.length <= 3
+      ? `${esc(liste(bugunTatil.map(de)))} bugün okullar tatil.`
+      : `Bugün ${bugunTatil.length} ilde kar tatili var.`);
     $("cevap").textContent = cevap;
     $("cevap").className = "cevap" + (aktifAd.length ? " yasak" : "");
     $("aciklama").innerHTML = metin.join(" ");
@@ -492,16 +550,18 @@
     kahraman(g, simdi);
 
     const v = saglik.valilik || {};
+    const tatilBugun = new Set((veri.tatiller || []).filter((k) => tatilDurumu(k, simdi) === "bugun").map((k) => k.plaka));
     const h = $("harita");
     h.style.gridTemplateColumns = `repeat(${iller.sutun}, minmax(0, 1fr))`;
     h.innerHTML = iller.iller.map((il) => {
       const st = ilDurum[il.plaka] || "";
+      const tatil = tatilBugun.has(il.plaka);
       const okunamadi = !DEMO && v[il.plaka] && v[il.plaka].ok === false;
       const ne = { aktif: "motor yasak", yaklasan: "yasak geliyor", dogrulanmamis: "haberlerde yasak var, valilik sitesinde yok" }[st] || "bilinen yasak yok";
-      const etiket = `${il.ad}: ${ne}${okunamadi ? ", valilik sitesine ulaşılamadı" : ""}`;
+      const etiket = `${il.ad}: ${ne}${tatil ? ", bugün kar tatili" : ""}${okunamadi ? ", valilik sitesine ulaşılamadı" : ""}`;
       return `<button type="button" class="il ${st}${okunamadi ? " okunamadi" : ""}${secili === il.plaka ? " secili" : ""}"
         style="grid-column:${il.x + 1};grid-row:${il.y + 1}" data-plaka="${il.plaka}" title="${esc(etiket)}" aria-label="${esc(etiket)}"
-        aria-pressed="${secili === il.plaka}">${esc(il.kisa)}<small>${String(il.plaka).padStart(2, "0")}</small></button>`;
+        aria-pressed="${secili === il.plaka}">${tatil ? '<svg class="kartane" viewBox="0 0 24 24" aria-hidden="true"><use href="#kartane"/></svg>' : ""}${esc(il.kisa)}<small>${String(il.plaka).padStart(2, "0")}</small></button>`;
     }).join("");
 
     g.aktif.sort((a, b) => (a.bitis || "9").localeCompare(b.bitis || "9"));
@@ -510,6 +570,12 @@
     doldur("l-aktif", g.aktif, "Şu an hiçbir ilde yasak yok.");
     doldur("l-yaklasan", g.yaklasan, "Duyurulmuş yeni bir yasak yok.");
     doldur("l-teyit", g.dogrulanmamis, "Haberlerde ayrıca geçen bir yasak yok.");
+
+    const tatilGoster = (veri.tatiller || []).filter((k) => tatilDurumu(k, simdi) !== "gecti")
+      .sort((a, b) => (tatilDurumu(a, simdi) === "bugun" ? 0 : 1) - (tatilDurumu(b, simdi) === "bugun" ? 0 : 1)
+        || (b.dogrulandi - a.dogrulandi) || a.il.localeCompare(b.il, "tr"));
+    $("l-tatil").innerHTML = tatilGoster.length ? tatilGoster.map((k) => tatilSatiri(k, simdi)).join("")
+      : `<p class="bos">Bugün ve ileriki günler için duyurulmuş kar tatili yok.</p>`;
 
     const sinir = simdi - 30 * 864e5;
     const biten = g.bitti.filter((k) => k.bitis && Date.parse(k.bitis) >= sinir).sort((a, b) => b.bitis.localeCompare(a.bitis));
@@ -558,9 +624,11 @@
     if (!DEMO && sg) bilgi.push(sg.ok ? "Valilik sitesi okunuyor." : "Valilik sitesine şu an ulaşılamıyor.");
     if (sg?.adres) bilgi.push(`<a href="${esc(sg.adres)}/duyurular" target="_blank" rel="noopener">Valiliğin duyurularını aç</a>`);
     $("secili-bilgi").innerHTML = bilgi.join(" ");
-    $("secili-liste").innerHTML = kayit.length
+    const ilTatil = (veri.tatiller || []).filter((k) => k.plaka === secili && tatilDurumu(k, simdi) !== "gecti");
+    $("secili-liste").innerHTML = (ilTatil.length ? `<div class="tatil-liste" style="margin:0 0 12px">${ilTatil.map((k) => tatilSatiri(k, simdi)).join("")}</div>` : "")
+      + (kayit.length
       ? `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px">${kayit.map((k) => plaka(k, simdi)).join("")}</div>`
-      : `<p class="bos">Son 60 günde ${esc(de(il.ad))} kayıtlı bir yasak yok.</p>`;
+      : `<p class="bos">Son 60 günde ${esc(de(il.ad))} kayıtlı bir yasak yok.</p>`);
   }
 
   function yeniYasakBildir(g) {
@@ -633,6 +701,11 @@
       k("25-a", 25, "Erzurum", s - 1 * H, null, "belirtilmemis", false, ["motokurye"], "", "Erzurum'da motokuryelerin trafiğe çıkışı yasaklandı"),
       k("22-a", 22, "Edirne", s - 30 * H, s - 18 * H, "saat", true, ["motokurye", "bisiklet"], "", "Duyuru", { kapanis: "Valilik açıklaması" }),
       k("6-a", 6, "Ankara", s - 4 * 24 * H, s - 3 * 24 * H, "saat", true, ["motokurye"], "", "Duyuru"),
+    ], tatiller: [
+      { plaka: 34, il: "İstanbul", gunler: [gunAnahtari(s)], kapsam: "il geneli", dogrulandi: true, kaynaklar: [{ url: "https://example.org", tur: "valilik" }] },
+      { plaka: 41, il: "Kocaeli", gunler: [gunAnahtari(s), gunAnahtari(s + 864e5)], kapsam: "il geneli", dogrulandi: true, kaynaklar: [{ url: "https://example.org", tur: "valilik" }] },
+      { plaka: 23, il: "Elazığ", gunler: [gunAnahtari(s)], kapsam: "il merkezi", dogrulandi: false, kaynaklar: [{ url: "https://example.org", tur: "haber" }] },
+      { plaka: 38, il: "Kayseri", gunler: [gunAnahtari(s + 864e5)], kapsam: "il geneli", dogrulandi: true, kaynaklar: [{ url: "https://example.org", tur: "valilik" }] },
     ] };
   }
 

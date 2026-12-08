@@ -302,3 +302,67 @@ def analiz(metin: str, ref: datetime) -> dict | None:
         "ozet": ozet,
         "kesin": kesin,
     }
+
+
+# --- Kar tatili ------------------------------------------------------------
+_OKUL = re.compile(r"eğitim|öğretim|okul|ders(?:ler)?\b|derslere|kreş|anaokul|kar tatili")
+_TATIL = re.compile(
+    r"ara veril|tatil edil|tatil ilan|tatil olacak|tatil oldu|kar tatili|tatile|durdurul|yapılmayacak|askıya alın"
+)
+_TATIL_DEGIL = re.compile(r"uzaktan eğitim(?:le| ile)? devam|telafi|tatil değil|tatil yok|normal şekilde devam")
+_GUN_SAYISI = re.compile(r"(\d+|bir|iki|üç|dört)(?:\s*\(\d+\))?\s+gün(?:\s+süreyle|\s+boyunca|\s+tatil|\s+ara)?")
+_TARIH_GUN = re.compile(_tarih("t"))
+
+
+def tatil_analiz(metin: str, ref: datetime) -> dict | None:
+    """Okul/kar tatili duyurusu: hangi günler, il geneli mi merkez mi. İlgisizse None."""
+    if ref.tzinfo is None:
+        ref = ref.replace(tzinfo=TZ)
+    ham = _cumleler(metin)
+    cumleler = [normalle(c) for c in ham]
+    ilgili = [i for i, c in enumerate(cumleler) if _OKUL.search(c) and _TATIL.search(c) and not _TATIL_DEGIL.search(c)]
+    if not ilgili:
+        return None
+    secili = sorted({j for i in ilgili for j in (i - 1, i) if 0 <= j < len(cumleler)})
+    tm = " ".join(cumleler[j] for j in secili)
+
+    gunler: set[date] = set()
+    for m in _TARIH_GUN.finditer(tm):
+        if m["trel"]:
+            if m["trel"].startswith("yarın"):
+                gunler.add(ref.date() + timedelta(days=1))
+            elif m["trel"] in ("bugün",):
+                gunler.add(ref.date())
+            continue
+        gun = _gun(m, "t")
+        if gun is None:
+            continue
+        g, a, y = gun
+        y = y or _yil_sec(a, g, ref)
+        try:
+            gunler.add(date(y, a, g))
+        except ValueError:
+            pass
+    # Duyuru tarihi gibi geçmişte kalan günleri değil, tatil günlerini al
+    gunler = {g for g in gunler if g >= ref.date() - timedelta(days=1)}
+    kesin = bool(gunler)
+    if not gunler:
+        # Gün yazmıyorsa: öğleden sonra yapılan duyuru ertesi gün içindir
+        gunler = {ref.date() + timedelta(days=1)} if ref.hour >= 12 else {ref.date()}
+    m = _GUN_SAYISI.search(tm)
+    if m:
+        n = int(m[1]) if m[1].isdigit() else _SAYI.get(m[1], 1)
+        if 1 < n <= 7 and len(gunler) == 1:
+            ilk = min(gunler)
+            gunler = {ilk + timedelta(days=i) for i in range(n)}
+
+    if re.search(r"il genel|tüm il|ilimiz genel|ilimizin tamam|il sınırları", tm):
+        kapsam = "il geneli"
+    elif re.search(r"il merkez|merkez ilçe|merkezde|merkezindeki|kent merkez", tm):
+        kapsam = "il merkezi"
+    elif re.search(r"ilçe", tm):
+        kapsam = "bazı ilçeler"
+    else:
+        kapsam = "belirtilmedi"
+
+    return {"gunler": sorted(gunler), "kapsam": kapsam, "ozet": ham[ilgili[0]][:300], "kesin": kesin}

@@ -83,6 +83,10 @@ Kapsam: motokurye, motosiklet, scooter
 Kaynak
 ```
 
+## Kar tatili
+
+Aynı duyurulardan okul tatilleri de çıkarılır (çoğu valilik ikisini tek açıklamada verir). Sayfada her il için tatil günleri (bugün, yarın, tarih), kapsamı (il geneli / il merkezi / bazı ilçeler) ve kaynağı gösterilir; haritada bugün tatil olan illerin köşesinde kar tanesi çıkar. Telegram açıksa her yeni tatil için bir mesaj gider. Gün yazmayan haberlerde tatil, öğleden sonra yayımlandıysa ertesi gün sayılır; günü yazan bir duyuru gelince bu tahmin düzeltilir.
+
 ## Levhanın lafları
 
 Sayfadaki trafik levhası, durumla ilgili kısa bir laf söyler: "Kar yok, yasak yok, bahane yok." Laflar `docs/data/laflar.json` dosyasındadır. Kod bilmeden GitHub'ın web editöründen yeni laf eklenebilir.
