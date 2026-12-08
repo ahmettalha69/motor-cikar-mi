@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T16:56+03:00",
+ "guncelleme": "2026-12-08T17:01+03:00",
  "kayitlar": [
   {
    "id": "55-202612081544",
@@ -434,11 +434,17 @@
      "baslik": "Erzincan’da Kar ve Don Alarmı! Okullar Tatil Edildi, Motosikletlere Yasak Geldi",
      "tarih": "2026-12-07T19:44+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdXhCazFoWjJTUENvdFJvTlQ0ZE9yaUNnT0lvY0JnXzI0cWpoMDY5dHc2dm9WaHRjdjc5YnROelEwVkVjTHN6ZUFld3VXVzNGWlZyczU4MDRHNUVzVlZzQ3NiRFczRUF4X3lfVFR2TVRIRTRLRXFCbVVudzE3dUU4M0RObF9pbU1BM2hKLU1lYzVYblNRYllCOUVNZzJjQnhqTXfSAacBQVVfeXFMT2xZQkhiaFY0ZGlmcmF1aHNFeURwTkdPdkZXNnM4dF9zRF9FRHRiMnM1clNyUElHME9maWE2ZGVESF9CRjRqY1FxcFAydGh5U2Q3eTBOcDBONHd3X1pOZkpYSXg3REZ2eFJKN2QzeGRLOVA3YmpfdWNLMmk5c0FDSjlVWUhrZUpwY0d6X1laX1JxOW5oR2czTFVadnJkSG5hN1RKN2c0TFE?oc=5",
+     "baslik": "Erzincan’da Motosiklet ve Motokuryelere Trafik Kısıtlaması!",
+     "tarih": "2026-12-07T08:31+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T16:56+03:00",
-   "guncelleme": "2026-12-08T16:56+03:00",
-   "surum": 8,
+   "guncelleme": "2026-12-08T17:01+03:00",
+   "surum": 9,
    "bildirim": {
     "yeni": true,
     "bitti": true,
