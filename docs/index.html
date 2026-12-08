@@ -92,28 +92,30 @@
   .bolum-baslik { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 0 0 14px; }
   h2 { font: 800 30px/1 var(--dar); color: var(--kar); margin: 0; }
   .ipucu { color: var(--buz-soluk); font-size: 14px; margin: 0; }
-  .harita-kap { overflow-x: auto; padding: 10px 2px 4px; }
-  .harita { display: grid; gap: 5px; min-width: 880px; }
-  .il { position: relative; aspect-ratio: 1.3; border: 0; border-radius: 4px; padding: 4px 2px 2px; cursor: pointer;
-    background: var(--asfalt); color: var(--buz); font: 600 14px/1 var(--dar); display: flex; flex-direction: column;
-    align-items: center; justify-content: center; gap: 2px; text-align: center; }
-  .il small { font: 500 10.5px/1 var(--govde); color: var(--buz-soluk); font-variant-numeric: tabular-nums; }
-  .il:hover { background: #2d4d7e; }
-  .il.aktif { background: var(--tabela); color: var(--kar); }
-  .il.aktif small { color: #ffd9db; }
-  .il.yaklasan { background: var(--sodyum); color: #2a1a00; }
-  .il.yaklasan small { color: #6b4300; }
-  .il.dogrulanmamis { background: var(--asfalt); box-shadow: inset 0 0 0 2px var(--sodyum); color: var(--sodyum); }
-  /* Yasaklı ilin üstüne kar yağmış */
-  .il.aktif::before { content: ""; position: absolute; left: -2px; right: -2px; top: -5px; height: 11px;
-    background: radial-gradient(circle at 5px 6px, var(--kar) 5px, transparent 5.5px) 0 0 / 10px 11px repeat-x,
-                linear-gradient(var(--kar), var(--kar)) 0 0 / 100% 6px no-repeat;
-    border-radius: 5px 5px 0 0; filter: drop-shadow(0 1px 0 rgba(0, 0, 0, .15)); }
-  .il.okunamadi::after { content: ""; position: absolute; right: 4px; bottom: 4px; width: 5px; height: 5px; border-radius: 50%;
-    background: var(--buz-soluk); opacity: .7; }
-  .il.secili { outline: 3px solid var(--kar); outline-offset: 1px; z-index: 1; }
-  .il .kartane { position: absolute; left: 4px; bottom: 4px; width: 11px; height: 11px; color: var(--kar); opacity: .95; }
-  .il.yaklasan .kartane { color: #2a1a00; }
+  .harita-kap { overflow-x: auto; padding: 6px 2px 4px; }
+  .harita { display: block; width: 100%; min-width: 760px; height: auto; }
+  .harita .il { fill: var(--asfalt); stroke: var(--gece); stroke-width: 1.1; stroke-linejoin: round; cursor: pointer; transition: fill .15s; }
+  .harita .il:hover { fill: #31578f; }
+  .harita .il:focus { outline: none; }
+  .harita .il:focus-visible { stroke: var(--kar); stroke-width: 2.5; }
+  .harita .il.aktif { fill: var(--tabela); }
+  .harita .il.aktif:hover { fill: #f2313c; }
+  .harita .il.yaklasan { fill: var(--sodyum); }
+  .harita .il.yaklasan:hover { fill: #ffc24d; }
+  .harita .il.dogrulanmamis { fill: url(#desen-teyit); }
+  .harita .ust { pointer-events: none; }
+  .harita .kar-ustu { fill: url(#desen-kar); }
+  .harita .secim { fill: none; stroke: var(--kar); stroke-width: 3; stroke-linejoin: round; }
+  .harita text { font: 600 11.5px/1 var(--dar); fill: var(--buz); text-anchor: middle; dominant-baseline: central;
+    paint-order: stroke; stroke: var(--asfalt); stroke-width: 3px; stroke-linejoin: round; }
+  .harita text.adk { font-size: 9px; }
+  .harita text.no { font: 500 9.5px/1 var(--govde); fill: var(--buz-soluk); font-variant-numeric: tabular-nums; }
+  .harita text.aktif { fill: var(--kar); stroke: #b0070f; }
+  .harita text.yaklasan { fill: #2a1a00; stroke: var(--sodyum); }
+  .harita text.dogrulanmamis { fill: var(--kar); stroke: #6b4a12; }
+  .harita .ulasilamadi { fill: var(--buz-soluk); opacity: .8; }
+  .harita .kartane { color: var(--kar); }
+  .harita .kartane.yaklasan { color: #2a1a00; }
   .kartane-lejant { width: 14px; height: 14px; vertical-align: -2px; margin-right: 7px; color: var(--kar); }
 
   /* Kar tatili */
@@ -239,11 +241,11 @@
       <h2 id="h-harita">81 il</h2>
       <p class="ipucu">Ayrıntı için bir ile tıklayın.</p>
     </div>
-    <div class="harita-kap"><div id="harita" class="harita"></div></div>
+    <div class="harita-kap"><svg id="harita" class="harita" role="group" aria-label="Türkiye il haritası"></svg></div>
     <ul class="lejant">
       <li><i style="background:var(--tabela)"></i>Yasak sürüyor</li>
       <li><i style="background:var(--sodyum)"></i>Yasak başlayacak</li>
-      <li><i style="background:var(--asfalt);box-shadow:inset 0 0 0 2px var(--sodyum)"></i>Haberlerde var, valilik sitesinde yok</li>
+      <li><i style="background:repeating-linear-gradient(135deg,var(--sodyum) 0 3px,var(--asfalt) 3px 7px)"></i>Haberlerde var, valilik sitesinde yok</li>
       <li><i style="background:var(--asfalt)"></i>Bilinen yasak yok</li>
       <li><i style="background:var(--buz-soluk);width:6px;height:6px;border-radius:50%;vertical-align:1px"></i>Valilik sitesine ulaşılamadı</li>
       <li><svg class="kartane-lejant" viewBox="0 0 24 24" aria-hidden="true"><use href="#kartane"/></svg>Bugün kar tatili</li>
@@ -552,17 +554,33 @@
     const v = saglik.valilik || {};
     const tatilBugun = new Set((veri.tatiller || []).filter((k) => tatilDurumu(k, simdi) === "bugun").map((k) => k.plaka));
     const h = $("harita");
-    h.style.gridTemplateColumns = `repeat(${iller.sutun}, minmax(0, 1fr))`;
-    h.innerHTML = iller.iller.map((il) => {
+    h.setAttribute("viewBox", `0 0 ${iller.genislik} ${iller.yukseklik}`);
+    const yollar = [], ustler = [], yazilar = [];
+    for (const il of iller.iller) {
       const st = ilDurum[il.plaka] || "";
       const tatil = tatilBugun.has(il.plaka);
       const okunamadi = !DEMO && v[il.plaka] && v[il.plaka].ok === false;
       const ne = { aktif: "motor yasak", yaklasan: "yasak geliyor", dogrulanmamis: "haberlerde yasak var, valilik sitesinde yok" }[st] || "bilinen yasak yok";
       const etiket = `${il.ad}: ${ne}${tatil ? ", bugün kar tatili" : ""}${okunamadi ? ", valilik sitesine ulaşılamadı" : ""}`;
-      return `<button type="button" class="il ${st}${okunamadi ? " okunamadi" : ""}${secili === il.plaka ? " secili" : ""}"
-        style="grid-column:${il.x + 1};grid-row:${il.y + 1}" data-plaka="${il.plaka}" title="${esc(etiket)}" aria-label="${esc(etiket)}"
-        aria-pressed="${secili === il.plaka}">${tatil ? '<svg class="kartane" viewBox="0 0 24 24" aria-hidden="true"><use href="#kartane"/></svg>' : ""}${esc(il.kisa)}<small>${String(il.plaka).padStart(2, "0")}</small></button>`;
-    }).join("");
+      yollar.push(`<path class="il ${st}" d="${il.d}" data-plaka="${il.plaka}" tabindex="0" role="button"
+        aria-label="${esc(etiket)}" aria-pressed="${secili === il.plaka}"><title>${esc(etiket)}</title></path>`);
+      // Yasaklı ilin üstüne kar yağmış
+      if (st === "aktif") ustler.push(`<path class="kar-ustu" d="${il.d}"/>`);
+      const yazi = il.etiket !== "no" ? esc(il.kisa) : String(il.plaka).padStart(2, "0");
+      yazilar.push(`<text class="${il.etiket} ${st}" x="${il.lx}" y="${il.ly}">${yazi}</text>`);
+      // Kar tanesi adın hemen üstünde; küçük illerde komşuya kaymasın
+      if (tatil) yazilar.push(`<use href="#kartane" class="kartane ${st}" x="${il.lx - 4.5}" y="${il.ly - (il.etiket === "ad" ? 17 : 15)}" width="9" height="9"/>`);
+      if (okunamadi) yazilar.push(`<circle class="ulasilamadi" cx="${il.lx}" cy="${il.ly + 10}" r="2.2"/>`);
+    }
+    const sec = secili && iller.iller.find((x) => x.plaka === secili);
+    h.innerHTML = `<defs>
+        <pattern id="desen-kar" width="14" height="12" patternUnits="userSpaceOnUse">
+          <circle cx="3" cy="3" r="1.2" fill="#fff" opacity=".55"/><circle cx="10" cy="9" r="0.9" fill="#fff" opacity=".45"/></pattern>
+        <pattern id="desen-teyit" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <rect width="7" height="7" style="fill:var(--asfalt)"/><rect width="2.6" height="7" style="fill:var(--sodyum)"/></pattern>
+      </defs>
+      <g>${yollar.join("")}</g>
+      <g class="ust">${ustler.join("")}${sec ? `<path class="secim" d="${sec.d}"/>` : ""}${yazilar.join("")}</g>`;
 
     g.aktif.sort((a, b) => (a.bitis || "9").localeCompare(b.bitis || "9"));
     g.yaklasan.sort((a, b) => a.baslangic.localeCompare(b.baslangic));
@@ -656,11 +674,20 @@
 
   $("harita").addEventListener("click", (e) => {
     const b = e.target.closest(".il"); if (!b) return;
-    const p = Number(b.dataset.plaka);
+    ilSec(Number(b.dataset.plaka));
+  });
+  $("harita").addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    const b = e.target.closest(".il"); if (!b) return;
+    e.preventDefault();
+    ilSec(Number(b.dataset.plaka));
+    document.querySelector(`#harita .il[data-plaka="${b.dataset.plaka}"]`)?.focus({ preventScroll: true });
+  });
+  function ilSec(p) {
     secili = secili === p ? null : p;
     ciz();
     if (secili) $("secili").scrollIntoView({ behavior: AZ_HAREKET ? "auto" : "smooth", block: "nearest" });
-  });
+  }
 
   // Kar: yasaklı il sayısı arttıkça yoğunlaşır. Hareket azaltma açıksa sabit durur.
   const tuval = $("kar"), cx = tuval.getContext("2d");

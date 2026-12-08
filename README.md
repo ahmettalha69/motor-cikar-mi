@@ -94,7 +94,7 @@ Kaynak
 
 ## Kar tatili
 
-Aynı duyurulardan okul tatilleri de çıkarılır (çoğu valilik ikisini tek açıklamada verir). Sayfada her il için tatil günleri (bugün, yarın, tarih), kapsamı (il geneli / il merkezi / bazı ilçeler) ve kaynağı gösterilir; haritada bugün tatil olan illerin köşesinde kar tanesi çıkar. Telegram açıksa her yeni tatil için bir mesaj gider. Gün yazmayan haberlerde tatil, öğleden sonra yayımlandıysa ertesi gün sayılır; günü yazan bir duyuru gelince bu tahmin düzeltilir.
+Aynı duyurulardan okul tatilleri de çıkarılır (çoğu valilik ikisini tek açıklamada verir). Sayfada her il için tatil günleri (bugün, yarın, tarih), kapsamı (il geneli / il merkezi / bazı ilçeler) ve kaynağı gösterilir; haritada bugün tatil olan illerin adının üstünde kar tanesi çıkar. Telegram açıksa her yeni tatil için bir mesaj gider. Gün yazmayan haberlerde tatil, öğleden sonra yayımlandıysa ertesi gün sayılır; günü yazan bir duyuru gelince bu tahmin düzeltilir.
 
 ## Levhanın lafları
 
@@ -162,4 +162,4 @@ En değerli katkı, gerçek duyuru örnekleri ve okunamayan valilik adresleri i�
 
 ## Lisans
 
-Kod: MIT. Yazı tipi (Barlow): SIL Open Font License, `docs/fonts/OFL.txt`.
+Kod: MIT. Yazı tipi (Barlow): SIL Open Font License, `docs/fonts/OFL.txt`. İl sınırları: [Natural Earth](https://www.naturalearthdata.com) (kamu malı); haritayı `araclar/il_haritasi.py` üretir.
