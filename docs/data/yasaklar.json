@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T20:29+03:00",
+ "guncelleme": "2026-12-08T20:43+03:00",
  "kayitlar": [
   {
    "id": "55-202612081544-2",
@@ -1480,13 +1480,19 @@
      "baslik": "Kar yağışı okulları kapattı: Tatil kararları peş peşe açıklandı",
      "tarih": "2026-12-08T01:21+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haber365.com/haber/orduda-kar-nedeniyle-egitime-bir-gun-ara-verildi-501316",
+     "baslik": "Ordu'da kar nedeniyle eğitime bir gün ara verildi",
+     "tarih": "2026-12-08T01:26+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T20:29+03:00",
-   "surum": 10,
+   "guncelleme": "2026-12-08T20:43+03:00",
+   "surum": 11,
    "bildirim": {
-    "surum": 10
+    "surum": 11
    }
   },
   {
@@ -1661,13 +1667,19 @@
      "baslik": "İstanbul'da kar tatili! Arnavutköy'de öğleden sonraki dersler iptal edildi",
      "tarih": "2026-12-07T07:01+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/kar-istanbulu-terk-etti-ama-buralarda-okullari-tatil-etti-169735",
+     "baslik": "Kar İstanbul'u terk etti ama buralarda okulları tatil etti",
+     "tarih": "2026-12-08T01:30+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T18:11+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-08T20:43+03:00",
+   "surum": 4,
    "bildirim": {
-    "surum": 3
+    "surum": 4
    }
   },
   {
