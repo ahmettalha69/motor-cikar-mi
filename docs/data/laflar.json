@@ -1,0 +1,94 @@
+{
+  "_aciklama": "Levhanın konuşma balonundaki laflar. Sayfa o anki duruma göre bir kategori seçer, içinden rastgele bir laf gösterir. Değişkenler: {il} = il adı, {il_de} = İstanbul'da / Kars'ta, {n} = yasaklı il sayısı, {sure} = kalan süre. Laflar bilgi vermez, sadece süs: asıl bilgi her zaman büyük cevabın altında yazar. Yeni laf eklemek için ilgili listeye bir satır ekleyin.",
+
+  "tarama_yok": [
+    "Daha ilk turu atmadık. Kaskı tak, bekle.",
+    "Valiliklere henüz uğramadık. Az sonra buradayız.",
+    "Motoru ısıtıyoruz, birazdan yola çıkıyoruz."
+  ],
+
+  "gecikme": [
+    "Tarayıcımız da karda kaldı galiba. Valilik sitelerine bir göz atın.",
+    "Son taramadan beri epey vakit geçti. Bu bilgiler biraz bayat olabilir.",
+    "GitHub yavaşladı, biz de yavaşladık. Önemli kararlar için kaynağa bakın."
+  ],
+
+  "bitiyor": [
+    "{il} açılmak üzere. Kasklar hazır mı?",
+    "{il_de} yasağın bitmesine {sure} kaldı. Siparişleri sıraya dizin.",
+    "Kar eriyor, {il} az sonra açılıyor.",
+    "{il_de} motorlar ısınmaya başlasın, {sure} sonra yol açık."
+  ],
+
+  "tek_il": [
+    "{il_de} motorlar garajda, çaylar demlikte.",
+    "{il} valiliği bugün 'olmaz' dedi.",
+    "{il_de} kask askıda, siparişler sırada.",
+    "Tek il ama ağır: {il}.",
+    "{il_de} kar yağdı, motor kaydı, valilik durdurdu."
+  ],
+
+  "birkac": [
+    "{n} ilde motorlar dinleniyor. Siz dinlenmeyin, planlayın.",
+    "{n} valilik aynı gün 'hayır' dedi.",
+    "Kar sezonu resmen açıldı: {n} ilde yasak.",
+    "Bugün haritada kırmızı moda.",
+    "{n} il, {n} ayrı bitiş saati. Sayaçlar aşağıda."
+  ],
+
+  "cok": [
+    "Türkiye beyaza, harita kırmızıya büründü.",
+    "{n} ilde yasak var. Bugün kurye değil, kardan adam günü.",
+    "Bu kadar kırmızıyı en son derbide gördük.",
+    "Harita alarm veriyor: {n} il kapalı.",
+    "Kar küreyenlere selam, kuryelere geçmiş olsun."
+  ],
+
+  "yaklasan": [
+    "Şimdilik yol açık ama ufukta kırmızı var.",
+    "Sayaç çalışıyor: {il_de} yasak {sure} sonra başlıyor.",
+    "Son siparişleri yetiştirin, {il} kapanıyor.",
+    "Fırtına öncesi sessizlik. Tadını çıkarın.",
+    "{il} için geri sayım başladı: {sure}."
+  ],
+
+  "soylenti": [
+    "Kulağımıza bir şey geldi ama valilik henüz onaylamadı.",
+    "Haberler bir şey diyor, valilik henüz bir şey demiyor.",
+    "Söylenti var. Kesin bilgi için valilikten ses bekliyoruz.",
+    "Bir haber sitesi heyecanlandı, biz teyit bekliyoruz."
+  ],
+
+  "temiz": [
+    "Kar yok, yasak yok, bahane yok.",
+    "Valilikler sessiz. Bu sessizliği seviyoruz.",
+    "Bugün tek engel kırmızı ışıklar.",
+    "Motorlar ısındı, kasklar takıldı. Yol sizin.",
+    "81 il, sıfır yasak. Böyle günler takvime işaretlenir.",
+    "Hava ne derse desin, valilik henüz bir şey demedi.",
+    "Siparişler aksın, biz buradan izliyoruz."
+  ],
+
+  "gece": [
+    "Gece vardiyasına selam. Harita uyumaz.",
+    "Saat geç ama valilikler bazen gece yarısı yazar.",
+    "Herkes uyurken biz valilik sitelerini yeniliyoruz."
+  ],
+
+  "iller": {
+    "34": [
+      "İstanbul'da motorlar park halinde. Müşteriye haber verme vakti.",
+      "Boğaz karlı, kuryeler sıcakta.",
+      "Megakent durdu, siparişler sırada bekliyor."
+    ],
+    "6": [
+      "Ankara'da motorlar yasak. Başkent ayazı affetmez."
+    ],
+    "35": [
+      "İzmir'de motor yasağı. Bunu her gün görmüyoruz."
+    ],
+    "25": [
+      "Erzurum'da yasak var. Erzurum için bu hafif kar sayılır."
+    ]
+  }
+}

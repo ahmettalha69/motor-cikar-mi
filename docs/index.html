@@ -72,6 +72,16 @@
   .aciklama strong { color: var(--kar); font-weight: 600; }
   .tazelik { margin: 16px 0 0; font-size: 14px; color: var(--buz-soluk); }
   .tazelik.gec { color: var(--sodyum); }
+  .tabela-kap { display: flex; flex-direction: column; align-items: flex-end; gap: 14px; }
+  .balon { position: relative; max-width: 270px; background: var(--kar); color: #14213a; border: 0; border-radius: 16px;
+    padding: 12px 16px; font: 600 19px/1.2 var(--dar); text-align: left; cursor: pointer; margin-right: 18px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .25); }
+  .balon::after { content: ""; position: absolute; right: 46px; bottom: -11px; border: 12px solid transparent;
+    border-bottom: 0; border-top-color: var(--kar); }
+  .balon:hover { background: #eef5fd; } .balon:hover::after { border-top-color: #eef5fd; }
+  .balon.yeni { animation: balon .28s ease-out; }
+  @keyframes balon { from { transform: scale(.92) translateY(4px); opacity: 0; } to { transform: none; opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .balon.yeni { animation: none; } }
   .tabela { width: clamp(150px, 18vw, 230px); height: auto; filter: drop-shadow(0 14px 30px rgba(0, 0, 0, .35)); }
   .tabela .kar-ortu { transition: opacity .4s; }
   .tabela.serbest .halka { stroke: #8aa3c4; }
@@ -153,7 +163,11 @@
   @media (max-width: 640px) {
     .sayfa { padding: 0 16px 48px; }
     .kahraman { grid-template-columns: minmax(0, 1fr); padding-top: 8px; }
-    .tabela { width: 112px; order: -1; }
+    .tabela-kap { order: -1; flex-direction: row-reverse; align-items: center; justify-content: flex-end; }
+    .tabela { width: 96px; }
+    .balon { margin: 0; font-size: 17px; }
+    .balon::after { right: auto; left: -10px; bottom: 50%; transform: translateY(50%); border: 10px solid transparent; border-left: 0; border-right-color: var(--kar); }
+    .balon:hover::after { border-right-color: #eef5fd; border-top-color: transparent; }
   }
 </style>
 </head>
@@ -168,6 +182,7 @@
       Motor çıkar mı?
     </a>
     <div class="ust-sag">
+      <button id="laf-dugme" class="dugme" type="button" aria-pressed="true">Levha konuşsun</button>
       <button id="bildirim" class="dugme" type="button" aria-pressed="false">Yeni yasakta bildirim gönder</button>
     </div>
   </header>
@@ -179,6 +194,8 @@
       <p class="aciklama" id="aciklama">Valiliklerin son duyuruları yükleniyor.</p>
       <p class="tazelik" id="tazelik"></p>
     </div>
+    <div class="tabela-kap">
+    <button class="balon" id="balon" type="button" hidden title="Başka bir laf göster"><span id="laf"></span></button>
     <svg class="tabela" id="tabela" viewBox="0 -2 100 108" role="img" aria-label="Motosiklet giremez trafik işareti">
       <circle cx="50" cy="54" r="44" fill="#fff"/>
       <g fill="#14171c" stroke="#14171c" stroke-linecap="round" stroke-linejoin="round">
@@ -194,6 +211,7 @@
       <circle class="halka" cx="50" cy="54" r="44" fill="none" stroke="#E30A17" stroke-width="10"/>
       <path class="kar-ortu" fill="#fff" stroke="#b4c8e0" stroke-width="1.3" stroke-linejoin="round" d="M7 33 Q11 5 50 1 Q89 5 93 33 Q90 27 86 31 Q83 22 76 26 Q71 18 63 23 Q57 16 50 22 Q43 16 37 23 Q29 18 24 26 Q17 22 14 31 Q10 27 7 33 Z"/>
     </svg>
+    </div>
   </section>
 
   <section class="bolum" aria-labelledby="h-harita">
@@ -292,6 +310,8 @@
   }
 
   let iller = null, veri = { kayitlar: [] }, saglik = { valilik: {} }, secili = null, oncekiIdler = null;
+  let laflar = null, lafAcik = true, lafDurum = { anahtar: null, sablon: null, zaman: 0 };
+  try { lafAcik = localStorage.getItem("laf") !== "0"; } catch (e) {}
   let bildirimAcik = false;
   try { bildirimAcik = localStorage.getItem("bildirim") === "1" && "Notification" in window && Notification.permission === "granted"; } catch (e) {}
 
@@ -359,6 +379,7 @@
       $("aciklama").textContent = "İlk tarama yapılınca 81 ilin durumu burada görünecek.";
       $("tabela").classList.add("serbest");
       karYogunlugu(0);
+      lafGoster(g, simdi);
       return;
     }
     if (aktifAd.length) {
@@ -382,7 +403,74 @@
     $("aciklama").innerHTML = metin.join(" ");
     $("tabela").classList.toggle("serbest", !aktifAd.length);
     karYogunlugu(aktifAd.length);
+    lafGoster(g, simdi);
   }
+
+  // --- Laf havuzu: duruma uygun kategoriden rastgele bir laf. 10 dakika ya da durum değişene kadar aynı laf kalır.
+  function lafKategorisi(g, simdi, yenile) {
+    if (!DEMO && !saglik.son_tarama) return ["tarama_yok", {}];
+    if (!DEMO && simdi - Date.parse(saglik.son_tarama) > 45 * 60e3) return ["gecikme", {}];
+    const aktif = [...g.aktif].sort((a, b) => (a.bitis || "9").localeCompare(b.bitis || "9"));
+    const ilAdlari = [...new Set(aktif.map((k) => k.il))];
+    const bitiyor = aktif.find((k) => k.bitis && Date.parse(k.bitis) - simdi < 3600e3);
+    if (bitiyor) return ["bitiyor", { il: bitiyor.il, sure: sure(Date.parse(bitiyor.bitis) - simdi) }];
+    const ozel = aktif.find((k) => laflar.iller?.[k.plaka]?.length);
+    if (ozel && ((!yenile && lafDurum.anahtar === "iller." + ozel.plaka) || Math.random() < 0.5)) return ["iller." + ozel.plaka, { il: ozel.il }];
+    if (ilAdlari.length === 1) return ["tek_il", { il: ilAdlari[0] }];
+    if (ilAdlari.length >= 6) return ["cok", { n: ilAdlari.length }];
+    if (ilAdlari.length > 1) return ["birkac", { n: ilAdlari.length }];
+    if (g.yaklasan.length) {
+      const ilk = [...g.yaklasan].sort((a, b) => a.baslangic.localeCompare(b.baslangic))[0];
+      return ["yaklasan", { il: ilk.il, sure: sure(Date.parse(ilk.baslangic) - simdi) }];
+    }
+    if (g.dogrulanmamis.length) return ["soylenti", {}];
+    const saat = Number(new Intl.DateTimeFormat("en-GB", { timeZone: TZ, hour: "2-digit", hourCycle: "h23" }).format(simdi));
+    if (saat < 6 && ((!yenile && lafDurum.anahtar === "gece") || Math.random() < 0.4)) return ["gece", {}];
+    return ["temiz", {}];
+  }
+
+  function lafListesi(anahtar) {
+    return anahtar.startsWith("iller.") ? laflar.iller[anahtar.slice(6)] : laflar[anahtar];
+  }
+
+  function lafGoster(g, simdi, yenile = false) {
+    const balon = $("balon");
+    if (!laflar || !lafAcik) { balon.hidden = true; return; }
+    const [anahtar, d] = lafKategorisi(g, simdi, yenile);
+    const liste = lafListesi(anahtar);
+    if (!liste?.length) { balon.hidden = true; return; }
+    const degisti = yenile || anahtar !== lafDurum.anahtar || simdi - lafDurum.zaman > 10 * 60e3 || !liste.includes(lafDurum.sablon);
+    if (degisti) {
+      const adaylar = liste.length > 1 ? liste.filter((x) => x !== lafDurum.sablon) : liste;
+      lafDurum = { anahtar, sablon: adaylar[Math.floor(Math.random() * adaylar.length)], zaman: simdi };
+    }
+    const metin = lafDurum.sablon
+      .replaceAll("{il_de}", d.il ? de(d.il) : "")
+      .replaceAll("{il}", d.il ?? "")
+      .replaceAll("{n}", d.n ?? "")
+      .replaceAll("{sure}", d.sure ?? "");
+    balon.hidden = false;
+    if ($("laf").textContent !== metin) {
+      $("laf").textContent = metin;
+      balon.classList.remove("yeni"); void balon.offsetWidth; balon.classList.add("yeni");
+    }
+  }
+
+  let sonGruplar = null;
+  $("balon").addEventListener("click", () => { if (sonGruplar) lafGoster(sonGruplar, Date.now(), true); });
+
+  function lafDugmesi() {
+    const d = $("laf-dugme");
+    d.setAttribute("aria-pressed", String(lafAcik));
+    d.textContent = "Levha konuşsun";
+  }
+  $("laf-dugme").addEventListener("click", () => {
+    lafAcik = !lafAcik;
+    try { localStorage.setItem("laf", lafAcik ? "1" : "0"); } catch (e) {}
+    lafDugmesi();
+    ciz();
+  });
+  lafDugmesi();
 
   function ciz() {
     if (!iller) return;
@@ -390,6 +478,7 @@
     const kayitlar = veri.kayitlar || [];
     const g = { aktif: [], yaklasan: [], dogrulanmamis: [], bitti: [] };
     for (const k of kayitlar) g[durum(k, simdi)].push(k);
+    sonGruplar = g;
     const ilDurum = {}, oncelik = { aktif: 3, yaklasan: 2, dogrulanmamis: 1 };
     for (const st of ["dogrulanmamis", "yaklasan", "aktif"]) for (const k of g[st]) {
       if (!ilDurum[k.plaka] || oncelik[st] > oncelik[ilDurum[k.plaka]]) ilDurum[k.plaka] = st;
@@ -557,7 +646,10 @@
 
   (async () => {
     if (DEMO) $("demo-bant").hidden = false;
-    iller = await fetch("data/iller.json").then((r) => r.json());
+    [iller, laflar] = await Promise.all([
+      fetch("data/iller.json").then((r) => r.json()),
+      fetch("data/laflar.json").then((r) => r.json()).catch(() => null),
+    ]);
     await getir();
     setInterval(getir, 120e3);
     setInterval(ciz, 30e3);

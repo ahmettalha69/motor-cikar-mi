@@ -83,6 +83,18 @@ Kapsam: motokurye, motosiklet, scooter
 Kaynak
 ```
 
+## Levhanın lafları
+
+Sayfadaki trafik levhası, durumla ilgili kısa bir laf söyler: "Kar yok, yasak yok, bahane yok." Laflar `docs/data/laflar.json` dosyasındadır. Kod bilmeden GitHub'ın web editöründen yeni laf eklenebilir.
+
+- **Kategori seçimi:** Sayfa o anki duruma göre bir kategori seçer. Öncelik sırası: `tarama_yok`, `gecikme`, `bitiyor` (bir yasağın bitmesine 1 saatten az kaldıysa), il özel laflar, `tek_il` / `birkac` / `cok` (6 ve üzeri), `yaklasan`, `soylenti`, gece 00–06 arası `gece`, son olarak `temiz`.
+- **İle özel laflar:** `iller` altında plakaya göre yazılır, ör. `"34": [...]`. O ilde yasak varken yarı yarıya ihtimalle bunlardan biri seçilir.
+- **Değişkenler:** `{il}`, `{il_de}` (İstanbul'da, Kars'ta), `{n}` (yasaklı il sayısı), `{sure}` (kalan süre).
+- **Ne zaman değişir:** Laf 10 dakika boyunca ya da durum değişene kadar aynı kalır. Balona tıklayınca başka bir laf gelir.
+- **Kapatma:** Üstteki "Levha konuşsun" düğmesiyle kapatılabilir. Tercih tarayıcıda hatırlanır.
+- **Kural:** Laflar bilgi taşımaz, sadece havadır. Bir yasağı sadece lafta söyleyip asıl açıklamada söylememek olmaz.
+- **Test:** `tests/test_laflar.py` dosyayı kontrol eder: JSON geçerli mi, kategorideki değişkenler doğru mu, laflar balona sığıyor mu (en fazla 90 karakter).
+
 ## Elle giriş
 
 Valiliği okunamayan bir ilde yasak sadece X'te duyurulmuşsa, ya da bir kaydı düzeltmek gerekiyorsa `data/manuel.json` dosyasına GitHub'ın web editöründen giriş ekleyin. Dosya kaydedilince tarama hemen çalışır.
