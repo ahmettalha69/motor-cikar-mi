@@ -6,7 +6,7 @@
 <title>Motor çıkar mı? 81 ilde motokurye yasakları</title>
 <meta name="description" content="81 ilin valilik duyurularından derlenen motokurye ve motosiklet trafiğe çıkış yasakları. Hangi ilde yasak var, ne zaman bitiyor, tek sayfada.">
 <meta name="theme-color" content="#102544">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='white' stroke='%23E30A17' stroke-width='14'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 14 L92 86 L8 86 Z' fill='white' stroke='%23E30A17' stroke-width='13' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
   @font-face { font-family: "Barlow Condensed"; font-weight: 600; font-display: swap; src: url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2");
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
@@ -200,7 +200,7 @@
 <div class="sayfa">
   <header class="ust">
     <a class="marka" href="./">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="#fff" stroke="#E30A17" stroke-width="14"/></svg>
+      <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 14 L92 86 L8 86 Z" fill="#fff" stroke="#E30A17" stroke-width="13" stroke-linejoin="round"/></svg>
       Motor çıkar mı?
     </a>
     <div class="ust-sag">
@@ -218,20 +218,16 @@
     </div>
     <div class="tabela-kap">
     <button class="balon" id="balon" type="button" hidden title="Başka bir laf göster"><span id="laf"></span></button>
-    <svg class="tabela" id="tabela" viewBox="0 -2 100 108" role="img" aria-label="Motosiklet giremez trafik işareti">
-      <circle cx="50" cy="54" r="44" fill="#fff"/>
-      <g fill="#14171c" stroke="#14171c" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="30" cy="66" r="8.5" fill="none" stroke-width="4.2"/>
-        <circle cx="71" cy="66" r="8.5" fill="none" stroke-width="4.2"/>
-        <path d="M30 66 L40 56 L57 56 L62 60 L71 66" fill="none" stroke-width="4"/>
-        <path d="M43 56 L55 56 L53 63 L45 63 Z" stroke-width="2"/>
-        <path d="M38 54 Q40 47 47 47 L56 47 Q58 53 54 55 L41 55 Z" stroke-width="1.5"/>
-        <path d="M24 53 L36 51 L38 54 L26 56 Z" stroke-width="1.5"/>
-        <path d="M58 49 L65 40 L70 40" fill="none" stroke-width="3.6"/>
-        <path d="M65 40 L71 66" fill="none" stroke-width="3.6"/>
+    <svg class="tabela" id="tabela" viewBox="0 -2 100 100" role="img" aria-label="Gizli buzlanma trafik işareti">
+      <path class="halka" d="M50 12 L94 88 L6 88 Z" fill="#fff" stroke="#E30A17" stroke-width="9" stroke-linejoin="round"/>
+      <g fill="none" stroke="#14171c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M50 50v34M35.3 58.5l29.4 17M35.3 75.5l29.4-17"/>
+        <path d="M45 53l5 4 5-4M45 81l5-4 5 4"/>
+        <path d="M35.4 64.4l6-1.8-1.3-6M64.6 69.6l-6 1.8 1.3 6"/>
+        <path d="M35.4 69.6l6 1.8-1.3 6M64.6 64.4l-6-1.8 1.3-6"/>
       </g>
-      <circle class="halka" cx="50" cy="54" r="44" fill="none" stroke="#E30A17" stroke-width="10"/>
-      <path class="kar-ortu" fill="#fff" stroke="#b4c8e0" stroke-width="1.3" stroke-linejoin="round" d="M7 33 Q11 5 50 1 Q89 5 93 33 Q90 27 86 31 Q83 22 76 26 Q71 18 63 23 Q57 16 50 22 Q43 16 37 23 Q29 18 24 26 Q17 22 14 31 Q10 27 7 33 Z"/>
+      <path class="kar-ortu" fill="#fff" stroke="#b4c8e0" stroke-width="1.3" stroke-linejoin="round"
+        d="M30.5 35 L43.5 12.5 C44.5 6 47 3.5 50 3.5 C53 3.5 55.5 6 56.5 12.5 L69.5 35 C68 32.5 65.5 32.5 64.5 35 C63 31 59 31 58 34 C57 29.5 53 29.5 52 33 C50.5 29.5 46.5 29.5 45.5 33.5 C44.5 30.5 40.5 30.5 39.5 34 C38 31.5 35 31.5 34.5 34.5 C33.5 32.5 31.5 32.5 30.5 35 Z"/>
     </svg>
     </div>
   </section>
