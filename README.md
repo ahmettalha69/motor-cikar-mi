@@ -1,4 +1,4 @@
-# Motokurye Yasak Takibi
+# Motor çıkar mı?
 
 Valilikler kar, buzlanma ya da fırtına yüzünden motokuryelerin trafiğe çıkışını yasaklayabiliyor. Bu kararlar 81 ayrı valilik sitesinde, valilerin sosyal medya hesaplarında ve haberlerde dağınık halde yayımlanıyor.
 
@@ -45,16 +45,16 @@ Sunucu, veritabanı ya da ücretli bir servis kullanmaz. Tamamen GitHub Actions 
 
 ## Kurulum (yaklaşık 10 dakika)
 
-1. GitHub'da **public** bir repo açın (ör. `motokurye-yasak`). Public repolarda GitHub Actions ücretsizdir.
+1. GitHub'da **public** bir repo açın (ör. `motor-cikar-mi`). Public repolarda GitHub Actions ücretsizdir.
 2. Bu klasörü repoya gönderin:
    ```bash
-   git remote add origin https://github.com/KULLANICI/motokurye-yasak.git
+   git remote add origin https://github.com/ahmettalha69/motor-cikar-mi.git
    git push -u origin main
    ```
 3. **Settings → Actions → General → Workflow permissions** bölümünde **Read and write permissions** seçin. Botun veriyi commit edebilmesi için gerekli.
 4. **Settings → Pages** bölümünde Source olarak **Deploy from a branch**, Branch olarak **main** ve **/docs** seçin.
 5. **Actions → Tara → Run workflow** ile ilk taramayı elle başlatın. İlk tur daha uzun sürer, çünkü her valiliğin son duyurularına bakılır.
-6. Sayfa `https://KULLANICI.github.io/motokurye-yasak/` adresinde açılır.
+6. Sayfa `https://ahmettalha69.github.io/motor-cikar-mi/` adresinde açılır.
    - Örnek veriyle görmek için adrese `?demo=1` ekleyin.
 
 ### İlk turdan sonra kontrol
