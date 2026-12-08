@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T20:43+03:00",
+ "guncelleme": "2026-12-08T20:57+03:00",
  "kayitlar": [
   {
    "id": "55-202612081544-2",
@@ -1602,13 +1602,25 @@
      "baslik": "Kar yağışı okulları kapattı: Tatil kararları peş peşe açıklandı",
      "tarih": "2026-12-08T01:21+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/turkiye-de-9-aralik-2026-hangi-illerde-okullar-tatil-edildi-p387905",
+     "baslik": "Eğitime kar engeli! Tatil haberleri art arda geldi",
+     "tarih": "2026-12-08T00:14+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.milligazete.com.tr/okullara-kar-engeli-9-aralikta-okullarin-tatil-edildigi-sehirler-aciklandi",
+     "baslik": "Okullara kar engeli: 9 Aralık'ta okulların tatil edildiği şehirler açıklandı",
+     "tarih": "2026-12-08T01:53+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T19:19+03:00",
-   "guncelleme": "2026-12-08T20:29+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-08T20:57+03:00",
+   "surum": 4,
    "bildirim": {
-    "surum": 2
+    "surum": 4
    }
   },
   {
@@ -2930,11 +2942,17 @@
      "baslik": "Birçok il ve ilçede eğitime ara verildi",
      "tarih": "2026-12-07T13:57+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.mersinhaber.com/haber-erzurum-merkez-ilcelerinde-egitim-faaliyetlerine-ara-verildi/871349",
+     "baslik": "Erzurum Merkez İlçelerinde Eğitim Faaliyetlerine Ara Verildi",
+     "tarih": "2026-12-08T01:34+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T18:11+03:00",
-   "surum": 4,
+   "guncelleme": "2026-12-08T20:57+03:00",
+   "surum": 5,
    "bildirim": {
     "surum": 3
    }
