@@ -388,7 +388,9 @@
       metin.push(aktifAd.length === 1
         ? `Motorlar garajda.`
         : `<strong>${esc(liste(aktifAd.map(de)))}</strong> motorlar garajda.`);
-      if (ilk.bitis) metin.push(`İlk açılacak yer ${esc(ilk.il)}: ${sure(Date.parse(ilk.bitis) - simdi)} sonra.`);
+      if (ilk.bitis) metin.push(aktifAd.length === 1
+        ? `Yasak ${sure(Date.parse(ilk.bitis) - simdi)} sonra, ${zaman(ilk.bitis)} itibarıyla bitiyor.`
+        : `İlk açılacak yer ${esc(ilk.il)}: ${sure(Date.parse(ilk.bitis) - simdi)} sonra.`);
     } else {
       cevap = "Her yerde çıkar.";
       metin.push("81 ilde duyurulmuş bir motor yasağı yok. Yollar açık, siparişler akabilir.");
