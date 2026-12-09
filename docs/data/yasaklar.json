@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T19:46+03:00",
+ "guncelleme": "2026-12-09T20:01+03:00",
  "kayitlar": [
   {
    "id": "55-202612090813",
@@ -1512,6 +1512,32 @@
   }
  ],
  "tatiller": [
+  {
+   "id": "78-tatil-2026-12-10",
+   "plaka": 78,
+   "il": "Karabük",
+   "gunler": [
+    "2026-12-10"
+   ],
+   "kapsam": "il merkezi",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Karabük'te yoğun kar ve buzlanma nedeniyle 6 ilçede eğitime 1 gün ara verildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.haberler.com/egitim/karabuk-te-yogun-kar-ve-buzlanma-nedeniyle-6-20509379-haberi/",
+     "baslik": "Karabük'te yoğun kar ve buzlanma nedeniyle 6 ilçede eğitime 1 gün ara verildi",
+     "tarih": "2026-12-09T00:38+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-09T20:01+03:00",
+   "guncelleme": "2026-12-09T20:01+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
+   }
+  },
   {
    "id": "65-tatil-2026-12-08",
    "plaka": 65,
