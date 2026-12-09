@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T10:12+03:00",
+ "guncelleme": "2026-12-09T10:26+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -36,7 +36,7 @@
    "plaka": 55,
    "il": "Samsun",
    "baslangic": "2026-12-08T00:00+03:00",
-   "bitis": "2026-12-08T13:00+03:00",
+   "bitis": "2026-12-08T15:14+03:00",
    "bitis_turu": "saat",
    "kapsam": [
     "motokurye",
@@ -244,16 +244,53 @@
      "baslik": "Samsun'da motosiklet ve motorkuryelerin trafiğe çıkışı kısıtlandı",
      "tarih": "2026-12-08T12:42+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.mersinhaber.com/haber-samsunda-motokurye-ve-motosiklet-kisitlamasi-sona-erdi/871494",
+     "baslik": "Samsun’da motokurye ve motosiklet kısıtlaması sona erdi",
+     "tarih": "2026-12-08T14:58+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.samsungazetesi.com/samsunda-motosiklet-ve-motokurye-kisitlamasi-kaldirildi",
+     "baslik": "Samsun’da motosiklet ve motokurye kısıtlaması kaldırıldı",
+     "tarih": "2026-12-08T15:03+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberexpres.com.tr/samsun-valiligi-duyurdu-motosiklet-ve-motokurye-kisitlamasi-sona-erdi",
+     "baslik": "Samsun Valiliği duyurdu: Motosiklet ve motokurye kısıtlaması sona erdi",
+     "tarih": "2026-12-08T15:04+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haber365.com/haber/samsunda-kis-sartlari-nedeniyle-getirilen-motosiklet-kisitlamasi-kalkti-501428",
+     "baslik": "Samsun'da kış şartları nedeniyle getirilen motosiklet kısıtlaması kalktı",
+     "tarih": "2026-12-08T15:14+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/guncel/samsun-da-motosiklet-ve-motokuryelere-getirilen-20506771-haberi/",
+     "baslik": "Samsun'da motosiklet ve motokuryelere getirilen trafiğe çıkış kısıtlaması kaldırıldı",
+     "tarih": "2026-12-08T15:14+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/yerel-haberler/samsun/samsunda-motosiklete-ve-motokuryelere-yonelik-43407360",
+     "baslik": "Samsun'da motosiklete ve motokuryelere yönelik trafik kısıtlaması kaldırıldı",
+     "tarih": "2026-12-08T15:16+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:35+03:00",
-   "guncelleme": "2026-12-09T03:50+03:00",
-   "surum": 33,
+   "guncelleme": "2026-12-09T10:26+03:00",
+   "surum": 39,
    "bildirim": {
     "yeni": true,
     "surum": 2,
     "bitti": true
-   }
+   },
+   "kapanis": "Haber: yasak kalktı"
   },
   {
    "id": "24-202612070717",
