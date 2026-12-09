@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T02:03+03:00",
+ "guncelleme": "2026-12-10T02:16+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -37,7 +37,7 @@
    "plaka": 55,
    "il": "Samsun",
    "baslangic": "2026-12-09T08:13+03:00",
-   "bitis": null,
+   "bitis": "2026-12-10T02:13+03:00",
    "bitis_turu": "belirtilmemis",
    "kapsam": [
     "motokurye",
@@ -56,12 +56,14 @@
     }
    ],
    "olusturma": "2026-12-09T16:20+03:00",
-   "guncelleme": "2026-12-09T16:20+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-10T02:16+03:00",
+   "surum": 2,
    "bildirim": {
     "yeni": true,
-    "surum": 1
-   }
+    "surum": 1,
+    "bitti": true
+   },
+   "kapanis": "Valilikten teyit gelmedi, süre doldu"
   },
   {
    "id": "57-202612090002",
