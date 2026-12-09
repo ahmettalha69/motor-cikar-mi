@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T05:39+03:00",
+ "guncelleme": "2026-12-09T05:52+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -1428,13 +1428,19 @@
      "baslik": "Kar yağışı nedeniyle 20 ilde eğitime ara verildi",
      "tarih": "2026-12-08T05:57+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.mersinhaber.com/haber-vanda-egitime-1-gun-ara-verildi-ogrenciler-kar-tatili-yapacak/871407",
+     "baslik": "Van'da Eğitime 1 Gün Ara Verildi, Öğrenciler Kar Tatili Yapacak",
+     "tarih": "2026-12-08T17:34+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-09T01:31+03:00",
-   "surum": 13,
+   "guncelleme": "2026-12-09T05:52+03:00",
+   "surum": 14,
    "bildirim": {
-    "surum": 13
+    "surum": 14
    }
   },
   {
