@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T02:30+03:00",
+ "guncelleme": "2026-12-10T02:44+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1842,11 +1842,17 @@
      "baslik": "Kar yağışı ve don nedeniyle 20 ilde eğitime ara verildi",
      "tarih": "2026-12-08T13:31+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/ordunun-iki-ilcesinde-egitime-kar-arasi-p388285",
+     "baslik": "Ordu'nun iki ilçesinde eğitime kar tatili",
+     "tarih": "2026-12-09T07:07+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-09T09:58+03:00",
-   "surum": 14,
+   "guncelleme": "2026-12-10T02:44+03:00",
+   "surum": 15,
    "bildirim": {
     "surum": 14
    }
