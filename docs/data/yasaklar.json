@@ -1,6 +1,37 @@
 {
- "guncelleme": "2026-12-09T23:16+03:00",
+ "guncelleme": "2026-12-09T23:30+03:00",
  "kayitlar": [
+  {
+   "id": "57-202612092130",
+   "plaka": 57,
+   "il": "Sinop",
+   "baslangic": "2026-12-09T21:30+03:00",
+   "bitis": "2026-12-10T06:00+03:00",
+   "bitis_turu": "saat",
+   "kapsam": [
+    "motokurye",
+    "motosiklet"
+   ],
+   "dogrulandi": false,
+   "kesin": true,
+   "son_teyit": "2026-12-09T04:20+03:00",
+   "ozet": "Sinop'ta motosiklet ve motokuryelerin trafiğe çıkışı yasaklandı",
+   "kaynaklar": [
+    {
+     "url": "https://www.malatyaguncel.com/sinop-ta-motosiklet-ve-motokuryelerin-trafige-ciki-3125679h.htm",
+     "baslik": "Sinop'ta motosiklet ve motokuryelerin trafiğe çıkışı yasaklandı",
+     "tarih": "2026-12-09T04:20+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-09T23:30+03:00",
+   "guncelleme": "2026-12-09T23:30+03:00",
+   "surum": 1,
+   "bildirim": {
+    "yeni": true,
+    "surum": 1
+   }
+  },
   {
    "id": "55-202612090813",
    "plaka": 55,
