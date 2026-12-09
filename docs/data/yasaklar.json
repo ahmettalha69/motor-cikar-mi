@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T22:49+03:00",
+ "guncelleme": "2026-12-09T23:03+03:00",
  "kayitlar": [
   {
    "id": "55-202612090813",
@@ -1639,13 +1639,19 @@
      "baslik": "Van'da beklenen kar tatili kararı açıklandı! Valilik o ilçelerde eğitime ara verildiğini duyurdu!",
      "tarih": "2026-12-09T03:42+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.gazetevan.com/haber/van-haber/212244/vanda-7-ilcede-egitime-ara-verildi-6-ilcede-tasimali-egitim-durduruldu",
+     "baslik": "Van’da 7 ilçede eğitime ara verildi, 6 ilçede taşımalı eğitim durduruldu",
+     "tarih": "2026-12-09T03:39+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-09T22:49+03:00",
-   "surum": 19,
+   "guncelleme": "2026-12-09T23:03+03:00",
+   "surum": 20,
    "bildirim": {
-    "surum": 19
+    "surum": 20
    }
   },
   {
