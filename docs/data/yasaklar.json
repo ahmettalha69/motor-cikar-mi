@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T10:26+03:00",
+ "guncelleme": "2026-12-09T10:39+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -36,7 +36,7 @@
    "plaka": 55,
    "il": "Samsun",
    "baslangic": "2026-12-08T00:00+03:00",
-   "bitis": "2026-12-08T15:14+03:00",
+   "bitis": "2026-12-08T15:31+03:00",
    "bitis_turu": "saat",
    "kapsam": [
     "motokurye",
@@ -280,11 +280,29 @@
      "baslik": "Samsun'da motosiklete ve motokuryelere yönelik trafik kısıtlaması kaldırıldı",
      "tarih": "2026-12-08T15:16+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/guncel/haber-samsun-valiligi-motosiklet-ve-motokuryelere-yoneli-20506793/",
+     "baslik": "Samsun Valiliği motosiklet ve motokuryelere yönelik trafik kısıtlamasını sona erdirdi",
+     "tarih": "2026-12-08T15:17+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/3-sayfa/haber-samsun-valiligi-motosiklet-ve-motokurye-20506944/",
+     "baslik": "Samsun Valiliği motosiklet ve motokurye kısıtlamasını kaldırdı",
+     "tarih": "2026-12-08T15:29+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/3-sayfa/samsun-da-motosiklet-ve-motokurye-kisitlamasi-20506943-haberi/",
+     "baslik": "Samsun'da motosiklet ve motokurye kısıtlaması Valilik kararıyla kaldırıldı",
+     "tarih": "2026-12-08T15:31+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:35+03:00",
-   "guncelleme": "2026-12-09T10:26+03:00",
-   "surum": 39,
+   "guncelleme": "2026-12-09T10:39+03:00",
+   "surum": 42,
    "bildirim": {
     "yeni": true,
     "surum": 2,
@@ -675,8 +693,8 @@
    "plaka": 55,
    "il": "Samsun",
    "baslangic": "2026-12-07T22:39+03:00",
-   "bitis": null,
-   "bitis_turu": "ikinci_aciklama",
+   "bitis": "2026-12-09T01:58+03:00",
+   "bitis_turu": "saat",
    "kapsam": [
     "motokurye",
     "motosiklet"
@@ -727,15 +745,23 @@
      "baslik": "Samsun'da Motosiklet ve Motokuryelere Trafik Yasağı",
      "tarih": "2026-12-08T16:16+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/turkiye/samsun-da-motokurye-ve-motosiklet-k%C4%B1s%C4%B1tlamas%C4%B1-sona-erdi/ar-AA2jahMR",
+     "baslik": "Samsun’da motokurye ve motosiklet kısıtlaması sona erdi",
+     "tarih": "2026-12-09T01:58+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:59+03:00",
-   "surum": 7,
+   "guncelleme": "2026-12-09T10:39+03:00",
+   "surum": 8,
    "bildirim": {
     "yeni": true,
-    "surum": 7
-   }
+    "surum": 7,
+    "bitti": true
+   },
+   "kapanis": "Haber: yasak kalktı"
   },
   {
    "id": "55-202612081544",
