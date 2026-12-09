@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T22:36+03:00",
+ "guncelleme": "2026-12-09T22:49+03:00",
  "kayitlar": [
   {
    "id": "55-202612090813",
@@ -1513,43 +1513,13 @@
  ],
  "tatiller": [
   {
-   "id": "78-tatil-2026-12-10",
-   "plaka": 78,
-   "il": "Karabük",
-   "gunler": [
-    "2026-12-10"
-   ],
-   "kapsam": "il merkezi",
-   "dogrulandi": false,
-   "kesin": true,
-   "ozet": "Karabük'te yoğun kar ve buzlanma nedeniyle 6 ilçede eğitime 1 gün ara verildi",
-   "kaynaklar": [
-    {
-     "url": "https://www.haberler.com/egitim/karabuk-te-yogun-kar-ve-buzlanma-nedeniyle-6-20509379-haberi/",
-     "baslik": "Karabük'te yoğun kar ve buzlanma nedeniyle 6 ilçede eğitime 1 gün ara verildi",
-     "tarih": "2026-12-09T00:38+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.sozcu.com.tr/bir-ilde-egitime-kar-engeli-p388235",
-     "baslik": "Bir ilde eğitime kar engeli",
-     "tarih": "2026-12-09T01:14+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-09T20:01+03:00",
-   "guncelleme": "2026-12-09T20:30+03:00",
-   "surum": 2,
-   "bildirim": {
-    "surum": 2
-   }
-  },
-  {
    "id": "65-tatil-2026-12-08",
    "plaka": 65,
    "il": "Van",
    "gunler": [
-    "2026-12-09"
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
    ],
    "kapsam": "il geneli",
    "dogrulandi": false,
@@ -1657,13 +1627,57 @@
      "baslik": "Kar yağışı ve don nedeniyle 20 ilde eğitime ara verildi",
      "tarih": "2026-12-08T13:31+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/egitim/van-valiligi-buzlanma-riski-nedeniyle-bazi-20509773-haberi/",
+     "baslik": "Van Valiliği buzlanma riski nedeniyle bazı ilçelerde eğitime 1 gün ara verdi",
+     "tarih": "2026-12-09T03:32+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.yeniakit.com.tr/haber/vanda-beklenen-kar-tatili-karari-aciklandi-valilik-o-ilcelerde-egitime-ara-verildigini-duyurdu-2038276.html",
+     "baslik": "Van'da beklenen kar tatili kararı açıklandı! Valilik o ilçelerde eğitime ara verildiğini duyurdu!",
+     "tarih": "2026-12-09T03:42+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-09T09:58+03:00",
-   "surum": 17,
+   "guncelleme": "2026-12-09T22:49+03:00",
+   "surum": 19,
    "bildirim": {
-    "surum": 17
+    "surum": 19
+   }
+  },
+  {
+   "id": "78-tatil-2026-12-10",
+   "plaka": 78,
+   "il": "Karabük",
+   "gunler": [
+    "2026-12-10"
+   ],
+   "kapsam": "il merkezi",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Karabük'te yoğun kar ve buzlanma nedeniyle 6 ilçede eğitime 1 gün ara verildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.haberler.com/egitim/karabuk-te-yogun-kar-ve-buzlanma-nedeniyle-6-20509379-haberi/",
+     "baslik": "Karabük'te yoğun kar ve buzlanma nedeniyle 6 ilçede eğitime 1 gün ara verildi",
+     "tarih": "2026-12-09T00:38+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/bir-ilde-egitime-kar-engeli-p388235",
+     "baslik": "Bir ilde eğitime kar engeli",
+     "tarih": "2026-12-09T01:14+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-09T20:01+03:00",
+   "guncelleme": "2026-12-09T20:30+03:00",
+   "surum": 2,
+   "bildirim": {
+    "surum": 2
    }
   },
   {
