@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T10:53+03:00",
+ "guncelleme": "2026-12-09T11:07+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -36,7 +36,7 @@
    "plaka": 55,
    "il": "Samsun",
    "baslangic": "2026-12-08T00:00+03:00",
-   "bitis": "2026-12-08T15:31+03:00",
+   "bitis": "2026-12-08T14:58+03:00",
    "bitis_turu": "saat",
    "kapsam": [
     "motokurye",
@@ -298,11 +298,17 @@
      "baslik": "Samsun'da motosiklet ve motokurye kısıtlaması Valilik kararıyla kaldırıldı",
      "tarih": "2026-12-08T15:31+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.iha.com.tr/samsun-haberleri/samsunda-motokurye-ve-motosiklet-kisitlamasi-sona-erdi-528552375",
+     "baslik": "Samsun’da motokurye ve motosiklet kısıtlaması sona erdi",
+     "tarih": "2026-12-08T14:58+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:35+03:00",
-   "guncelleme": "2026-12-09T10:39+03:00",
-   "surum": 42,
+   "guncelleme": "2026-12-09T11:07+03:00",
+   "surum": 43,
    "bildirim": {
     "yeni": true,
     "surum": 2,
