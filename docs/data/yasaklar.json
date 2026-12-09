@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T09:03+03:00",
+ "guncelleme": "2026-12-09T09:17+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -1556,6 +1556,76 @@
    }
   },
   {
+   "id": "44-tatil-2026-12-08",
+   "plaka": 44,
+   "il": "Malatya",
+   "gunler": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": true,
+   "kesin": true,
+   "ozet": "8 Aralık 2026 Salı Günü İlimizde Beklenen Don ve Buzlanma Nedeniyle Eğitim ve Öğretime 1 (Bir) Gün Ara Verilmesi Duyurusu.",
+   "kaynaklar": [
+    {
+     "url": "https://www.malatya.gov.tr/8-aralik-2026-sali-gunu-ilimizde-beklenen-don-ve-buzlanma-nedeniyle-egitim-ve-ogretime-1-bir-gun-ara-verilmesi-duyurusu",
+     "baslik": "8 Aralık 2026 Salı Günü İlimizde Beklenen Don ve Buzlanma Nedeniyle Eğitim ve Öğretime 1 (Bir) Gün Ara Verilmesi Duyurusu",
+     "tarih": "2026-12-07T12:00+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.malatya.gov.tr/7-aralik-2026-pazartesi-gunu-ilimizde-beklenen-yogun-kar-yagisi-ve-buzlanma-nedeniyle-egitim-ve-ogretime-1-bir-gun-ara-verilmesi-duyurusu",
+     "baslik": "7 Aralık 2026 Pazartesi Günü İlimizde Beklenen Yoğun Kar Yağışı ve Buzlanma Nedeniyle Eğitim ve Öğretime 1 (Bir) Gün Ara Verilmesi Duyurusu",
+     "tarih": "2026-12-07T12:00+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.malatya.gov.tr/07-aralik-2026-basin-duyurusu",
+     "baslik": "07 Aralık 2026 Basın Duyurusu",
+     "tarih": "2026-12-07T12:00+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.malatya.gov.tr/08-aralik-2026-basin-duyurusu",
+     "baslik": "08 Aralık 2026 Basın Duyurusu",
+     "tarih": "2026-12-08T17:38+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://ilkha.com/guncel/malatya-da-egitime-ara-verildi-motokuryelere-trafik-yasagi-geldi-580715",
+     "baslik": "Malatya’da eğitime ara verildi, motokuryelere trafik yasağı geldi",
+     "tarih": "2026-12-07T17:34+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.kamu3.com/malatyada-egitime-1-gun-daha-ara-verildi/1412509",
+     "baslik": "Malatya’da eğitime 1 gün daha ara verildi, motosiklet trafiği yasak",
+     "tarih": "2026-12-07T18:17+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/egitim/malatya-da-e%C4%9Fitime-1-g%C3%BCn-daha-ara-verildi/ar-AA2j3G1n",
+     "baslik": "Malatya’da eğitime 1 gün daha ara verildi",
+     "tarih": "2026-12-07T15:15+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.malatya.gov.tr/09-aralik-2026-basin-duyurusu",
+     "baslik": "09 Aralık 2026 Basın Duyurusu",
+     "tarih": "2026-12-09T09:17+03:00",
+     "tur": "valilik"
+    }
+   ],
+   "olusturma": "2026-12-08T17:38+03:00",
+   "guncelleme": "2026-12-09T09:17+03:00",
+   "surum": 8,
+   "bildirim": {
+    "surum": 8
+   }
+  },
+  {
    "id": "71-tatil-2026-12-09",
    "plaka": 71,
    "il": "Kırıkkale",
@@ -2324,69 +2394,6 @@
    "surum": 1,
    "bildirim": {
     "surum": 1
-   }
-  },
-  {
-   "id": "44-tatil-2026-12-08",
-   "plaka": 44,
-   "il": "Malatya",
-   "gunler": [
-    "2026-12-07",
-    "2026-12-08"
-   ],
-   "kapsam": "il geneli",
-   "dogrulandi": true,
-   "kesin": true,
-   "ozet": "8 Aralık 2026 Salı Günü İlimizde Beklenen Don ve Buzlanma Nedeniyle Eğitim ve Öğretime 1 (Bir) Gün Ara Verilmesi Duyurusu.",
-   "kaynaklar": [
-    {
-     "url": "https://www.malatya.gov.tr/8-aralik-2026-sali-gunu-ilimizde-beklenen-don-ve-buzlanma-nedeniyle-egitim-ve-ogretime-1-bir-gun-ara-verilmesi-duyurusu",
-     "baslik": "8 Aralık 2026 Salı Günü İlimizde Beklenen Don ve Buzlanma Nedeniyle Eğitim ve Öğretime 1 (Bir) Gün Ara Verilmesi Duyurusu",
-     "tarih": "2026-12-07T12:00+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://www.malatya.gov.tr/7-aralik-2026-pazartesi-gunu-ilimizde-beklenen-yogun-kar-yagisi-ve-buzlanma-nedeniyle-egitim-ve-ogretime-1-bir-gun-ara-verilmesi-duyurusu",
-     "baslik": "7 Aralık 2026 Pazartesi Günü İlimizde Beklenen Yoğun Kar Yağışı ve Buzlanma Nedeniyle Eğitim ve Öğretime 1 (Bir) Gün Ara Verilmesi Duyurusu",
-     "tarih": "2026-12-07T12:00+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://www.malatya.gov.tr/07-aralik-2026-basin-duyurusu",
-     "baslik": "07 Aralık 2026 Basın Duyurusu",
-     "tarih": "2026-12-07T12:00+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://www.malatya.gov.tr/08-aralik-2026-basin-duyurusu",
-     "baslik": "08 Aralık 2026 Basın Duyurusu",
-     "tarih": "2026-12-08T17:38+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://ilkha.com/guncel/malatya-da-egitime-ara-verildi-motokuryelere-trafik-yasagi-geldi-580715",
-     "baslik": "Malatya’da eğitime ara verildi, motokuryelere trafik yasağı geldi",
-     "tarih": "2026-12-07T17:34+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.kamu3.com/malatyada-egitime-1-gun-daha-ara-verildi/1412509",
-     "baslik": "Malatya’da eğitime 1 gün daha ara verildi, motosiklet trafiği yasak",
-     "tarih": "2026-12-07T18:17+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.msn.com/tr-tr/haber/egitim/malatya-da-e%C4%9Fitime-1-g%C3%BCn-daha-ara-verildi/ar-AA2j3G1n",
-     "baslik": "Malatya’da eğitime 1 gün daha ara verildi",
-     "tarih": "2026-12-07T15:15+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:59+03:00",
-   "surum": 7,
-   "bildirim": {
-    "surum": 7
    }
   },
   {
