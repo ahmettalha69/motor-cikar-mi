@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T12:01+03:00",
+ "guncelleme": "2026-12-09T12:15+03:00",
  "kayitlar": [
   {
    "id": "04-202612082359",
@@ -30,6 +30,40 @@
     "yeni": true,
     "surum": 1
    }
+  },
+  {
+   "id": "67-202612081710",
+   "plaka": 67,
+   "il": "Zonguldak",
+   "baslangic": "2026-12-08T17:10+03:00",
+   "bitis": "2026-12-09T11:10+03:00",
+   "bitis_turu": "ikinci_aciklama",
+   "kapsam": [
+    "motokurye",
+    "motosiklet",
+    "bisiklet"
+   ],
+   "dogrulandi": false,
+   "kesin": false,
+   "son_teyit": "2026-12-08T17:10+03:00",
+   "ozet": "Fırtına engeli: Motosiklet ve motokuryelere yasak geldi!",
+   "kaynaklar": [
+    {
+     "url": "https://www.pusulagazetesi.com.tr/firtina-engeli-motosiklet-ve-motokuryelere-yasak-geldi",
+     "baslik": "Fırtına engeli: Motosiklet ve motokuryelere yasak geldi!",
+     "tarih": "2026-12-08T17:10+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-09T12:15+03:00",
+   "guncelleme": "2026-12-09T12:15+03:00",
+   "surum": 2,
+   "bildirim": {
+    "yeni": true,
+    "bitti": true,
+    "surum": 2
+   },
+   "kapanis": "Valilikten teyit gelmedi, süre doldu"
   },
   {
    "id": "55-202612081544-2",
