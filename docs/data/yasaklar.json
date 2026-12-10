@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T07:58+03:00",
+ "guncelleme": "2026-12-10T08:11+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -126,7 +126,8 @@
    "surum": 1,
    "bildirim": {
     "yeni": true,
-    "surum": 1
+    "surum": 1,
+    "bitti": true
    }
   },
   {
