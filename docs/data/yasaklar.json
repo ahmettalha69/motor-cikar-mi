@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T20:15+03:00",
+ "guncelleme": "2026-12-10T20:29+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1806,13 +1806,19 @@
      "baslik": "Son Dakika... Ankara Valiliği duyurdu: Okullara 1 günlük 'kar' molası geldi!",
      "tarih": "2026-12-09T23:50+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.star.com.tr/guncel/ankarada-egitime-kar-engeli-okullar-tatil-edildi-haber-2059067/",
+     "baslik": "Ankara'da eğitime kar engeli! Okullar tatil edildi",
+     "tarih": "2026-12-09T23:52+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T19:06+03:00",
-   "guncelleme": "2026-12-10T20:02+03:00",
-   "surum": 19,
+   "guncelleme": "2026-12-10T20:29+03:00",
+   "surum": 20,
    "bildirim": {
-    "surum": 19
+    "surum": 20
    }
   },
   {
