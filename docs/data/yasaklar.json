@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T01:03+03:00",
+ "guncelleme": "2026-12-11T01:17+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -2029,13 +2029,19 @@
      "baslik": "Birçok ilde eğitime kar tatili",
      "tarih": "2026-12-10T13:07+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.ntv.com.tr/turkiye/ankarada-beklenen-kar-yagisi-nedeniyle-okullar-tatil-edildi-1754900",
+     "baslik": "Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi",
+     "tarih": "2026-12-10T14:26+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T19:06+03:00",
-   "guncelleme": "2026-12-10T23:27+03:00",
-   "surum": 25,
+   "guncelleme": "2026-12-11T01:17+03:00",
+   "surum": 26,
    "bildirim": {
-    "surum": 25
+    "surum": 26
    }
   },
   {
