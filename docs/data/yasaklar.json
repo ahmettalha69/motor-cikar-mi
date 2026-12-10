@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T09:06+03:00",
+ "guncelleme": "2026-12-10T09:20+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1585,6 +1585,32 @@
    "surum": 3,
    "bildirim": {
     "surum": 3
+   }
+  },
+  {
+   "id": "34-tatil-2026-12-10",
+   "plaka": 34,
+   "il": "İstanbul",
+   "gunler": [
+    "2026-12-10"
+   ],
+   "kapsam": "belirtilmedi",
+   "dogrulandi": false,
+   "kesin": false,
+   "ozet": "İstanbul için lodos ve sağanak uyarısı! Meteoroloji ve AKOM tarih verdi: Yeni yağışlı sistem geliyor | Birçok ilde okullar tatil edildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.msn.com/tr-tr/haber/gundem/%C4%B0stanbul-i%C3%A7in-lodos-ve-sa%C4%9Fanak-uyar%C4%B1s%C4%B1-meteoroloji-ve-akom-tarih-verdi-yeni-ya%C4%9F%C4%B1%C5%9Fl%C4%B1-sistem-geliyor-bir%C3%A7ok-ilde-okullar-tatil-edildi/ar-AA2jfgEO",
+     "baslik": "İstanbul için lodos ve sağanak uyarısı! Meteoroloji ve AKOM tarih verdi: Yeni yağışlı sistem geliyor | Birçok ilde okullar tatil edildi",
+     "tarih": "2026-12-09T23:58+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-10T09:20+03:00",
+   "guncelleme": "2026-12-10T09:20+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
