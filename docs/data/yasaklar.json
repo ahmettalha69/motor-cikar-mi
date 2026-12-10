@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T00:08+03:00",
+ "guncelleme": "2026-12-11T00:22+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1588,6 +1588,155 @@
    }
   },
   {
+   "id": "65-tatil-2026-12-08",
+   "plaka": 65,
+   "il": "Van",
+   "gunler": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi",
+   "kaynaklar": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDZ0OGU4RWVveDZDNWtROXVDZkItQWVzb3daZmNsZUJ1TWp6b2hRNEhyZnY4RS1aN2ZjUzJRUDBHWXBuMjZYQk9NSWg2S1NLMjQxSl9GdTFkZkFZcHlEeG9scDdLUzlnaDFVMmFPSVJUdE5TMEJ1ZWdIOU1XSUw1ZzN6d0dheE0yMTRHeUppaVkyZnlzV0FCVUNOQ3FWMFlz?oc=5",
+     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi",
+     "tarih": "2026-12-08T09:29+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZVUwUW81cHhhREV4VXBKUnlxYVdzX2t1UHcwbk56Qmt1MVZ1dFlmWmpOM3NrS3ZpV3E5V180V295RTNMckpSLXFIdERnYUx0M3dNbklvUXMyWExMa2RpTEFqYk16NXF4N3hQaVp5VnBlTUtMWktCUVdOVHhZS0pWOUozZlNjdE5LOWlnZWdXQjB2bC1UUHlzUUNqTEpWNjdQQ2FoZnVGNFBmcFZWMF9FUDNVdzVRUE93QTVldmdIeENDTzl3ZV8xQTZyd1JONXRoY3NTVE84Z3RUQms?oc=5",
+     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi(2)",
+     "tarih": "2026-12-08T09:44+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0FxSGZWZHh5cXdfS0FhS19vRjBIMEZjNDNROVItWUhVX2dBLW5ncEcxZ0R5QXd3UFRieDhOeElKRmg4c0drb3FSQU1mb3JjZE96WkMzY09NMzVpYk50bnNITkExVVRPWFE1SWFoUmZGbEtRNll5Sm82UVE1dGRGT2JneG16YUotSjFXV05QOG9uaEttdFpEYmpkQ2RqcE40c3BzNUsycmg?oc=5",
+     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi (3)",
+     "tarih": "2026-12-08T10:42+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQjhNR2V2alRMTG1PYWZzSVdQcTAxaGk2WnJSY0xxbTQ5aG5pdDVRaktXVFFsZXJXaXNWSzBENkxpVVdJZ1RuN2JyRnE0TnNoMlgxVEtWMlV3ODhabDZBazFnUHZqSy1rNDhvV3M1RmZUNGZpR2NDZ1Y4UHI0eXVRM0hRQXRHaUR0STJoWmpWZFF4Tlp3LUtQUDJfaWg0SmF6MHc?oc=5",
+     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi (4)",
+     "tarih": "2026-12-08T13:01+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1VFR1SXowbHYzOWxQVGNvRWxWVHpaUFF2aWFqMjJ2cHhFRWZJd0xYT0hPRlRHR3FkSnV1ZWZTVnd6VzgxQkhpcmhyYWxfbVdxV2U5U1o1Slh3QlE0TmNfbHFnQ1luQQ?oc=5",
+     "baslik": "Van’da kar yağışı hayatı olumsuz etkiledi: Yollar kapandı, okullar tatil edildi",
+     "tarih": "2026-12-08T17:34+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNnZkZUlmcmNzakFpcU9aREItWVZ2WEZGcENFS2NCQjJDZ0NQWjBOdy1tWV9kU0thQ0trWnhWVk5yOXRZLWk4QTQ1YUxNdnpka2JzX3FKbnJ4Zlhrd0xTdjI3Q3ljYkVxbWhzNG9YWVlaSjlDTi03ejJkdUhXVVpoSS1XeFBVcnBMT0hvU2JtUjBoOEZoWEkyd0FpUmNPRWtCZmNHNzBhYzQtVHZxaWlXQlJ3UExXWTNtV2RzanQ1U0g0V3ZQV2fSAcYBQVVfeXFMUDZ2ZGVJZnJjc2pBaXFPWkRCLVlWdlhGRnBDRUtjQkIyQ2dDUFowTnctbVlfZFNLYUNLa1p4VlZOcjl0WS1pOEE0NWFMTXZ6ZGtic19xSm5yeGZYa3dMU3YyN0N5Y2JFcW1oczRvWFlZWko5Q04tN3oyZHVIV1VaaEktV3hQVXJwTE9Ib1NibVIwaDhGaFhJMndBaVJjT0VrQmZjRzcwYWM0LVR2cWlpV0JSd1BMV1kzbVdkc2p0NVNINFd2UFdn?oc=5",
+     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi",
+     "tarih": "2026-12-08T09:31+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODhMV3VzNHZlZkUzZlJyc0laU2FaSWFVVVc0Tjg0M1dGWUEtMzZvOC1iUXVfUW8zSUs2d0Z6cVllaDRrY0FlcDFXNExpdlhjNmJLLUJmUlpJdWJPTFNUVUFLWlI4NEdfb0s2LVN0elhxblZuV0htank1N1ZsQk5UbmF4dnhSbzJVMFpabkRhWldKLV9MNVVaYUJxbzdIRU91Qk1PbncyUktzQ3R5UXc?oc=5",
+     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi(2)",
+     "tarih": "2026-12-08T09:44+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWmljcTNiTnlzdXI1TGFlNTFZWWlDTTVUVWo2a3l5UmNCd1J4NU1IRWdMOHJwSnlaSlBJSFE0YzJGbm5qSU1VT2RFTkQ2bktwa1QtUDFXSzd1YXgxYW9weS1WMEJzYTh0ZkdNMm9ZdGNLb2lQMWFBeHZBa2VRMXl2UElSdTFDTnVpLVJCWk9oRkFobG5OM0JLWUdrbFBiVWpIdGg4UHZxOU5TRlE?oc=5",
+     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi (3)",
+     "tarih": "2026-12-08T10:42+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU0pIUWxENVBkYUpSUm0wbjRybDN1VE5yUnoydTFxVkhxVHVMc3RnOVo2aU50WlEyRmtYQlJyQTJzcFZVUzJWUFN5Qkp1enM2Y2l5ZFhJdlpFZ0V5NXJvcW1fSUc3dllzZ0s5Z19GaXJMNWNIdVo0RW03R3M2anVLcUF3Y0JoWDFSUFdURWxSU08zc2NJMmpBeUZTSnVKcUktWFVr?oc=5",
+     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi (4)",
+     "tarih": "2026-12-08T13:01+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXVYRFNWWGtXTl9ES0tweHVrVnJzUzBVX2hlaW92ZFZBblc4ZEZpUHhYMmZWX0toVndGZzhubk5NQXQ4cEVJMHJqelQ3S2VlMGliNy0zWHFTbGRJLW5rdExRN2hhOWI0SUlwVkxSejBmSTRGMFVQRUZyUTdMY01tVTJtdnVManFON0VGOFZ3S0JONkFFYm1JajNR0gGXAUFVX3lxTE1JcVFENW5QZ3p6QkhSQVBlTlhPNnd4cUFwTkxWVmQySGRPX0p1Z2VrYnF4TFVxdm9KdkFfcWpaLW5GcEpRU1lTdmZLOEdPeFVXRGpKS2JxY3lvT0FPWl93ZTRyNVFvenp1YngtWFVXcTU4NXdtclRvQnRfU1NzMHp4ZWdSOHI4Mmw1QXFmR3NOaVpFQmtkLTQ?oc=5",
+     "baslik": "Van'da kar yağışı ve tipi 514 yerleşim yerinin yolunu kapattı, okullar tatil edildi",
+     "tarih": "2026-12-08T09:13+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/guncel/van-valiligi-buzlanma-ve-don-nedeniyle-tum-egitim-20506102-haberi/",
+     "baslik": "Van Valiliği buzlanma ve don nedeniyle tüm eğitim kurumlarında eğitime ara verdi",
+     "tarih": "2026-12-08T03:33+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.vanhavadis.com/haber/29301681/vanda-egitime-1-gun-ara-verildi",
+     "baslik": "Van’da Eğitime 1 Gün Ara Verildi!",
+     "tarih": "2026-12-08T03:30+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://gazetepano.com/gundem/kar-yagisi-nedeniyle-20-ilde-egitime-ara-verildi/82626/",
+     "baslik": "Kar yağışı nedeniyle 20 ilde eğitime ara verildi",
+     "tarih": "2026-12-08T05:57+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.mersinhaber.com/haber-vanda-egitime-1-gun-ara-verildi-ogrenciler-kar-tatili-yapacak/871407",
+     "baslik": "Van'da Eğitime 1 Gün Ara Verildi, Öğrenciler Kar Tatili Yapacak",
+     "tarih": "2026-12-08T17:34+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://ilketv.com.tr/kar-tatili-20-ilde-egitime-ara-verildi/",
+     "baslik": "Kar tatili: 20 ilde eğitime ara verildi",
+     "tarih": "2026-12-08T13:04+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.gazetepencere.com/gundem/kar-yagisi-nedeniyle-20-ilde-okullar-tatil-edildi-725921h",
+     "baslik": "Kar yağışı nedeniyle 20 ilde okullar tatil edildi",
+     "tarih": "2026-12-08T13:33+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://bianet.org/haber/kar-yagisi-ve-don-nedeniyle-20-ilde-egitime-ara-verildi-326184",
+     "baslik": "Kar yağışı ve don nedeniyle 20 ilde eğitime ara verildi",
+     "tarih": "2026-12-08T13:31+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/egitim/van-valiligi-buzlanma-riski-nedeniyle-bazi-20509773-haberi/",
+     "baslik": "Van Valiliği buzlanma riski nedeniyle bazı ilçelerde eğitime 1 gün ara verdi",
+     "tarih": "2026-12-09T03:32+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.yeniakit.com.tr/haber/vanda-beklenen-kar-tatili-karari-aciklandi-valilik-o-ilcelerde-egitime-ara-verildigini-duyurdu-2038276.html",
+     "baslik": "Van'da beklenen kar tatili kararı açıklandı! Valilik o ilçelerde eğitime ara verildiğini duyurdu!",
+     "tarih": "2026-12-09T03:42+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.gazetevan.com/haber/van-haber/212244/vanda-7-ilcede-egitime-ara-verildi-6-ilcede-tasimali-egitim-durduruldu",
+     "baslik": "Van’da 7 ilçede eğitime ara verildi, 6 ilçede taşımalı eğitim durduruldu",
+     "tarih": "2026-12-09T03:39+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.turkgun.com/egitim/vanda-5-ilcede-egitime-kar-engeli-yarin-okullar-tatil-edildi/425050",
+     "baslik": "Van'da 5 ilçede eğitime kar engeli! Yarın okullar tatil edildi",
+     "tarih": "2026-12-10T04:37+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-08T17:38+03:00",
+   "guncelleme": "2026-12-11T00:22+03:00",
+   "surum": 21,
+   "bildirim": {
+    "surum": 21
+   }
+  },
+  {
    "id": "43-tatil-2026-12-11",
    "plaka": 43,
    "il": "Kütahya",
@@ -1964,148 +2113,6 @@
    "surum": 5,
    "bildirim": {
     "surum": 5
-   }
-  },
-  {
-   "id": "65-tatil-2026-12-08",
-   "plaka": 65,
-   "il": "Van",
-   "gunler": [
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10"
-   ],
-   "kapsam": "il geneli",
-   "dogrulandi": false,
-   "kesin": true,
-   "ozet": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi",
-   "kaynaklar": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDZ0OGU4RWVveDZDNWtROXVDZkItQWVzb3daZmNsZUJ1TWp6b2hRNEhyZnY4RS1aN2ZjUzJRUDBHWXBuMjZYQk9NSWg2S1NLMjQxSl9GdTFkZkFZcHlEeG9scDdLUzlnaDFVMmFPSVJUdE5TMEJ1ZWdIOU1XSUw1ZzN6d0dheE0yMTRHeUppaVkyZnlzV0FCVUNOQ3FWMFlz?oc=5",
-     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi",
-     "tarih": "2026-12-08T09:29+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZVUwUW81cHhhREV4VXBKUnlxYVdzX2t1UHcwbk56Qmt1MVZ1dFlmWmpOM3NrS3ZpV3E5V180V295RTNMckpSLXFIdERnYUx0M3dNbklvUXMyWExMa2RpTEFqYk16NXF4N3hQaVp5VnBlTUtMWktCUVdOVHhZS0pWOUozZlNjdE5LOWlnZWdXQjB2bC1UUHlzUUNqTEpWNjdQQ2FoZnVGNFBmcFZWMF9FUDNVdzVRUE93QTVldmdIeENDTzl3ZV8xQTZyd1JONXRoY3NTVE84Z3RUQms?oc=5",
-     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi(2)",
-     "tarih": "2026-12-08T09:44+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0FxSGZWZHh5cXdfS0FhS19vRjBIMEZjNDNROVItWUhVX2dBLW5ncEcxZ0R5QXd3UFRieDhOeElKRmg4c0drb3FSQU1mb3JjZE96WkMzY09NMzVpYk50bnNITkExVVRPWFE1SWFoUmZGbEtRNll5Sm82UVE1dGRGT2JneG16YUotSjFXV05QOG9uaEttdFpEYmpkQ2RqcE40c3BzNUsycmg?oc=5",
-     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi (3)",
-     "tarih": "2026-12-08T10:42+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQjhNR2V2alRMTG1PYWZzSVdQcTAxaGk2WnJSY0xxbTQ5aG5pdDVRaktXVFFsZXJXaXNWSzBENkxpVVdJZ1RuN2JyRnE0TnNoMlgxVEtWMlV3ODhabDZBazFnUHZqSy1rNDhvV3M1RmZUNGZpR2NDZ1Y4UHI0eXVRM0hRQXRHaUR0STJoWmpWZFF4Tlp3LUtQUDJfaWg0SmF6MHc?oc=5",
-     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi (4)",
-     "tarih": "2026-12-08T13:01+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1VFR1SXowbHYzOWxQVGNvRWxWVHpaUFF2aWFqMjJ2cHhFRWZJd0xYT0hPRlRHR3FkSnV1ZWZTVnd6VzgxQkhpcmhyYWxfbVdxV2U5U1o1Slh3QlE0TmNfbHFnQ1luQQ?oc=5",
-     "baslik": "Van’da kar yağışı hayatı olumsuz etkiledi: Yollar kapandı, okullar tatil edildi",
-     "tarih": "2026-12-08T17:34+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNnZkZUlmcmNzakFpcU9aREItWVZ2WEZGcENFS2NCQjJDZ0NQWjBOdy1tWV9kU0thQ0trWnhWVk5yOXRZLWk4QTQ1YUxNdnpka2JzX3FKbnJ4Zlhrd0xTdjI3Q3ljYkVxbWhzNG9YWVlaSjlDTi03ejJkdUhXVVpoSS1XeFBVcnBMT0hvU2JtUjBoOEZoWEkyd0FpUmNPRWtCZmNHNzBhYzQtVHZxaWlXQlJ3UExXWTNtV2RzanQ1U0g0V3ZQV2fSAcYBQVVfeXFMUDZ2ZGVJZnJjc2pBaXFPWkRCLVlWdlhGRnBDRUtjQkIyQ2dDUFowTnctbVlfZFNLYUNLa1p4VlZOcjl0WS1pOEE0NWFMTXZ6ZGtic19xSm5yeGZYa3dMU3YyN0N5Y2JFcW1oczRvWFlZWko5Q04tN3oyZHVIV1VaaEktV3hQVXJwTE9Ib1NibVIwaDhGaFhJMndBaVJjT0VrQmZjRzcwYWM0LVR2cWlpV0JSd1BMV1kzbVdkc2p0NVNINFd2UFdn?oc=5",
-     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi",
-     "tarih": "2026-12-08T09:31+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODhMV3VzNHZlZkUzZlJyc0laU2FaSWFVVVc0Tjg0M1dGWUEtMzZvOC1iUXVfUW8zSUs2d0Z6cVllaDRrY0FlcDFXNExpdlhjNmJLLUJmUlpJdWJPTFNUVUFLWlI4NEdfb0s2LVN0elhxblZuV0htank1N1ZsQk5UbmF4dnhSbzJVMFpabkRhWldKLV9MNVVaYUJxbzdIRU91Qk1PbncyUktzQ3R5UXc?oc=5",
-     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi(2)",
-     "tarih": "2026-12-08T09:44+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWmljcTNiTnlzdXI1TGFlNTFZWWlDTTVUVWo2a3l5UmNCd1J4NU1IRWdMOHJwSnlaSlBJSFE0YzJGbm5qSU1VT2RFTkQ2bktwa1QtUDFXSzd1YXgxYW9weS1WMEJzYTh0ZkdNMm9ZdGNLb2lQMWFBeHZBa2VRMXl2UElSdTFDTnVpLVJCWk9oRkFobG5OM0JLWUdrbFBiVWpIdGg4UHZxOU5TRlE?oc=5",
-     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi (3)",
-     "tarih": "2026-12-08T10:42+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU0pIUWxENVBkYUpSUm0wbjRybDN1VE5yUnoydTFxVkhxVHVMc3RnOVo2aU50WlEyRmtYQlJyQTJzcFZVUzJWUFN5Qkp1enM2Y2l5ZFhJdlpFZ0V5NXJvcW1fSUc3dllzZ0s5Z19GaXJMNWNIdVo0RW03R3M2anVLcUF3Y0JoWDFSUFdURWxSU08zc2NJMmpBeUZTSnVKcUktWFVr?oc=5",
-     "baslik": "Van'da kar yağışı nedeniyle 514 yerleşim yeri ulaşıma kapandı, okullar tatil edildi (4)",
-     "tarih": "2026-12-08T13:01+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXVYRFNWWGtXTl9ES0tweHVrVnJzUzBVX2hlaW92ZFZBblc4ZEZpUHhYMmZWX0toVndGZzhubk5NQXQ4cEVJMHJqelQ3S2VlMGliNy0zWHFTbGRJLW5rdExRN2hhOWI0SUlwVkxSejBmSTRGMFVQRUZyUTdMY01tVTJtdnVManFON0VGOFZ3S0JONkFFYm1JajNR0gGXAUFVX3lxTE1JcVFENW5QZ3p6QkhSQVBlTlhPNnd4cUFwTkxWVmQySGRPX0p1Z2VrYnF4TFVxdm9KdkFfcWpaLW5GcEpRU1lTdmZLOEdPeFVXRGpKS2JxY3lvT0FPWl93ZTRyNVFvenp1YngtWFVXcTU4NXdtclRvQnRfU1NzMHp4ZWdSOHI4Mmw1QXFmR3NOaVpFQmtkLTQ?oc=5",
-     "baslik": "Van'da kar yağışı ve tipi 514 yerleşim yerinin yolunu kapattı, okullar tatil edildi",
-     "tarih": "2026-12-08T09:13+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.haberler.com/guncel/van-valiligi-buzlanma-ve-don-nedeniyle-tum-egitim-20506102-haberi/",
-     "baslik": "Van Valiliği buzlanma ve don nedeniyle tüm eğitim kurumlarında eğitime ara verdi",
-     "tarih": "2026-12-08T03:33+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.vanhavadis.com/haber/29301681/vanda-egitime-1-gun-ara-verildi",
-     "baslik": "Van’da Eğitime 1 Gün Ara Verildi!",
-     "tarih": "2026-12-08T03:30+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://gazetepano.com/gundem/kar-yagisi-nedeniyle-20-ilde-egitime-ara-verildi/82626/",
-     "baslik": "Kar yağışı nedeniyle 20 ilde eğitime ara verildi",
-     "tarih": "2026-12-08T05:57+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.mersinhaber.com/haber-vanda-egitime-1-gun-ara-verildi-ogrenciler-kar-tatili-yapacak/871407",
-     "baslik": "Van'da Eğitime 1 Gün Ara Verildi, Öğrenciler Kar Tatili Yapacak",
-     "tarih": "2026-12-08T17:34+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://ilketv.com.tr/kar-tatili-20-ilde-egitime-ara-verildi/",
-     "baslik": "Kar tatili: 20 ilde eğitime ara verildi",
-     "tarih": "2026-12-08T13:04+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.gazetepencere.com/gundem/kar-yagisi-nedeniyle-20-ilde-okullar-tatil-edildi-725921h",
-     "baslik": "Kar yağışı nedeniyle 20 ilde okullar tatil edildi",
-     "tarih": "2026-12-08T13:33+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://bianet.org/haber/kar-yagisi-ve-don-nedeniyle-20-ilde-egitime-ara-verildi-326184",
-     "baslik": "Kar yağışı ve don nedeniyle 20 ilde eğitime ara verildi",
-     "tarih": "2026-12-08T13:31+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.haberler.com/egitim/van-valiligi-buzlanma-riski-nedeniyle-bazi-20509773-haberi/",
-     "baslik": "Van Valiliği buzlanma riski nedeniyle bazı ilçelerde eğitime 1 gün ara verdi",
-     "tarih": "2026-12-09T03:32+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.yeniakit.com.tr/haber/vanda-beklenen-kar-tatili-karari-aciklandi-valilik-o-ilcelerde-egitime-ara-verildigini-duyurdu-2038276.html",
-     "baslik": "Van'da beklenen kar tatili kararı açıklandı! Valilik o ilçelerde eğitime ara verildiğini duyurdu!",
-     "tarih": "2026-12-09T03:42+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.gazetevan.com/haber/van-haber/212244/vanda-7-ilcede-egitime-ara-verildi-6-ilcede-tasimali-egitim-durduruldu",
-     "baslik": "Van’da 7 ilçede eğitime ara verildi, 6 ilçede taşımalı eğitim durduruldu",
-     "tarih": "2026-12-09T03:39+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-09T23:03+03:00",
-   "surum": 20,
-   "bildirim": {
-    "surum": 20
    }
   },
   {
