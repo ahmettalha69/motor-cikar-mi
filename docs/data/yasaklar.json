@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T01:58+03:00",
+ "guncelleme": "2026-12-11T02:11+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -2035,13 +2035,19 @@
      "baslik": "Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi",
      "tarih": "2026-12-10T14:26+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberege.com.tr/ankarada-11-aralik-2026-cuma-egitime-bir-gun-ara-verildi-7979025",
+     "baslik": "Ankara'da 11 Aralık 2026 Cuma eğitime bir gün ara verildi",
+     "tarih": "2026-12-10T06:19+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T19:06+03:00",
-   "guncelleme": "2026-12-11T01:17+03:00",
-   "surum": 26,
+   "guncelleme": "2026-12-11T02:11+03:00",
+   "surum": 27,
    "bildirim": {
-    "surum": 26
+    "surum": 27
    }
   },
   {
