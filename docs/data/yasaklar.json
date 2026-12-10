@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T21:37+03:00",
+ "guncelleme": "2026-12-10T21:51+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1585,6 +1585,32 @@
    "surum": 3,
    "bildirim": {
     "surum": 3
+   }
+  },
+  {
+   "id": "43-tatil-2026-12-11",
+   "plaka": 43,
+   "il": "Kütahya",
+   "gunler": [
+    "2026-12-11"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": true,
+   "kesin": true,
+   "ozet": "KAR YAĞIŞI NEDENİYLE İL GENELİNDE EĞİTİME 1 GÜN ARA VERİLMİŞTİR!.",
+   "kaynaklar": [
+    {
+     "url": "https://www.kutahya.gov.tr/kar-yagisi-nedeniyle-il-genelinde-egitime-1-gun-ara-verilmistir",
+     "baslik": "KAR YAĞIŞI NEDENİYLE İL GENELİNDE EĞİTİME 1 GÜN ARA VERİLMİŞTİR!",
+     "tarih": "2026-12-10T21:51+03:00",
+     "tur": "valilik"
+    }
+   ],
+   "olusturma": "2026-12-10T21:51+03:00",
+   "guncelleme": "2026-12-10T21:51+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
