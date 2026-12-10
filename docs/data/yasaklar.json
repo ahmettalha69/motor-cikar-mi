@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T18:10+03:00",
+ "guncelleme": "2026-12-10T18:24+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1596,9 +1596,9 @@
     "2026-12-11"
    ],
    "kapsam": "il geneli",
-   "dogrulandi": false,
+   "dogrulandi": true,
    "kesin": true,
-   "ozet": "Eskişehir'de eğitime 1 gün ara verildi",
+   "ozet": "11 Aralık Cuma günü il merkezimizde ve tüm ilçelerimizde eğitim-öğretime 1 (bir) gün ara verilmiştir..",
    "kaynaklar": [
     {
      "url": "https://www.hurriyet.com.tr/yerel-haberler/eskisehir/eskisehirde-egitime-1-gun-ara-verildi-43409538",
@@ -1611,13 +1611,31 @@
      "baslik": "Vali: Bu sürpriz tatilin tadını çıkarın! Eskişehir'de eğitime 1 gün ara verildi",
      "tarih": "2026-12-09T22:58+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.eskisehir.gov.tr/11-aralik-cuma-gunu-il-merkezimizde-ve-tum-ilcelerimizde-egitim-ogretime-1-bir-gun-ara-verilmistir",
+     "baslik": "11 Aralık Cuma günü il merkezimizde ve tüm ilçelerimizde eğitim-öğretime 1 (bir) gün ara verilmiştir.",
+     "tarih": "2026-12-10T18:24+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.trthaber.com/haber/turkiye/eskisehirde-egitime-1-gun-ara-verildi-966135.html",
+     "baslik": "Eskişehir'de eğitime 1 gün ara verildi",
+     "tarih": "2026-12-09T23:08+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.turkgun.com/egitim/eskisehirde-okullar-tatil-edildi-valilikten-kar-ve-buzlanma-uyarisi/424946",
+     "baslik": "Eskişehir’de okullar tatil edildi! Valilikten kar ve buzlanma uyarısı",
+     "tarih": "2026-12-09T23:15+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T17:56+03:00",
-   "guncelleme": "2026-12-10T18:10+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-10T18:24+03:00",
+   "surum": 5,
    "bildirim": {
-    "surum": 2
+    "surum": 5
    }
   },
   {
