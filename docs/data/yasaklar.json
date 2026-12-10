@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T08:52+03:00",
+ "guncelleme": "2026-12-10T09:06+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1839,13 +1839,19 @@
      "baslik": "Basın Duyurusu (2026-44)",
      "tarih": "2026-12-10T06:49+03:00",
      "tur": "valilik"
+    },
+    {
+     "url": "https://www.mersinhaber.com/haber-ordu-aybasti-ve-mesudiye-ilcelerinde-egitime-1-gun-ara-verildi/872449",
+     "baslik": "Ordu Aybastı ve Mesudiye İlçelerinde Eğitime 1 Gün Ara Verildi",
+     "tarih": "2026-12-09T13:02+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-10T06:49+03:00",
-   "surum": 16,
+   "guncelleme": "2026-12-10T09:06+03:00",
+   "surum": 17,
    "bildirim": {
-    "surum": 16
+    "surum": 17
    }
   },
   {
