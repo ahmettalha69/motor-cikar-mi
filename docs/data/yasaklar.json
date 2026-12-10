@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T19:48+03:00",
+ "guncelleme": "2026-12-10T20:02+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1689,9 +1689,9 @@
     "2026-12-11"
    ],
    "kapsam": "il geneli",
-   "dogrulandi": false,
+   "dogrulandi": true,
    "kesin": true,
-   "ozet": "Ankara'da yarın okullar tatil edildi",
+   "ozet": "Kar Yağışı Nedeniyle Eğitime 1 Gün Ara Verilmesine İlişkin Basın Açıklaması.",
    "kaynaklar": [
     {
      "url": "https://www.ensonhaber.com/ankarada-yarin-okullar-tatil-edildi-h1590073",
@@ -1788,13 +1788,31 @@
      "baslik": "Ankara ve Eskişehir'de eğitim-öğretime kar engeli",
      "tarih": "2026-12-09T23:36+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.ankara.gov.tr/kar-yagisi-nedeniyle-egitime-1-gun-ara-verilmesine-iliskin-basin-aciklamasi",
+     "baslik": "Kar Yağışı Nedeniyle Eğitime 1 Gün Ara Verilmesine İlişkin Basın Açıklaması",
+     "tarih": "2026-12-10T20:02+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://www.dunya.com/gundem/son-dakika-ankarada-yarin-okullar-tatil-edildi-haberi-850582",
+     "baslik": "Son dakika: Ankara'da yarın okullar tatil edildi",
+     "tarih": "2026-12-09T23:48+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-ankara-valiligi-duyurdu-okullara-1-gunluk-kar-molasi-geldi-2563838",
+     "baslik": "Son Dakika... Ankara Valiliği duyurdu: Okullara 1 günlük 'kar' molası geldi!",
+     "tarih": "2026-12-09T23:50+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T19:06+03:00",
-   "guncelleme": "2026-12-10T19:48+03:00",
-   "surum": 16,
+   "guncelleme": "2026-12-10T20:02+03:00",
+   "surum": 19,
    "bildirim": {
-    "surum": 16
+    "surum": 19
    }
   },
   {
