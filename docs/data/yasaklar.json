@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T19:35+03:00",
+ "guncelleme": "2026-12-10T19:48+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1665,13 +1665,19 @@
      "baslik": "Ankara ve Eskişehir’de eğitime ara",
      "tarih": "2026-12-10T10:54+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/ankara-ve-eskisehir-de-egitim-ogretime-kar-engeli-p388544",
+     "baslik": "Ankara ve Eskişehir'de eğitim-öğretime kar engeli",
+     "tarih": "2026-12-09T23:36+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T17:56+03:00",
-   "guncelleme": "2026-12-10T19:21+03:00",
-   "surum": 11,
+   "guncelleme": "2026-12-10T19:48+03:00",
+   "surum": 12,
    "bildirim": {
-    "surum": 11
+    "surum": 12
    }
   },
   {
@@ -1776,13 +1782,19 @@
      "baslik": "Ankara Valiliği'nden kar tatili açıklaması: Eğitime 1 gün ara verildi",
      "tarih": "2026-12-10T00:18+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/ankara-ve-eskisehir-de-egitim-ogretime-kar-engeli-p388544",
+     "baslik": "Ankara ve Eskişehir'de eğitim-öğretime kar engeli",
+     "tarih": "2026-12-09T23:36+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T19:06+03:00",
-   "guncelleme": "2026-12-10T19:35+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-10T19:48+03:00",
+   "surum": 16,
    "bildirim": {
-    "surum": 15
+    "surum": 16
    }
   },
   {
