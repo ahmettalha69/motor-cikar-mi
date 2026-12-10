@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T20:43+03:00",
+ "guncelleme": "2026-12-10T20:56+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1671,13 +1671,19 @@
      "baslik": "Ankara ve Eskişehir'de eğitim-öğretime kar engeli",
      "tarih": "2026-12-09T23:36+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.karar.com/sehir-haberleri/eskisehirde-kar-yagisi-nedeniyle-egitime-bir-gun-ara-verildi-2089397",
+     "baslik": "Eskişehir’de kar yağışı nedeniyle eğitime bir gün ara verildi",
+     "tarih": "2026-12-10T12:50+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T17:56+03:00",
-   "guncelleme": "2026-12-10T19:48+03:00",
-   "surum": 12,
+   "guncelleme": "2026-12-10T20:56+03:00",
+   "surum": 13,
    "bildirim": {
-    "surum": 12
+    "surum": 13
    }
   },
   {
