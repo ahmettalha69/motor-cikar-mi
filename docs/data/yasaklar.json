@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T17:43+03:00",
+ "guncelleme": "2026-12-10T17:56+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1585,6 +1585,33 @@
    "surum": 3,
    "bildirim": {
     "surum": 3
+   }
+  },
+  {
+   "id": "26-tatil-2026-12-10",
+   "plaka": 26,
+   "il": "Eskişehir",
+   "gunler": [
+    "2026-12-10",
+    "2026-12-11"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Eskişehir'de eğitime 1 gün ara verildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.hurriyet.com.tr/yerel-haberler/eskisehir/eskisehirde-egitime-1-gun-ara-verildi-43409538",
+     "baslik": "Eskişehir'de eğitime 1 gün ara verildi",
+     "tarih": "2026-12-09T22:52+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-10T17:56+03:00",
+   "guncelleme": "2026-12-10T17:56+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
