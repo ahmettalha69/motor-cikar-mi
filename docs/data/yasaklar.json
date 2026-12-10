@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T21:10+03:00",
+ "guncelleme": "2026-12-10T21:24+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1824,13 +1824,19 @@
      "baslik": "Ankara'da kar alarmı! Yarın okullar tatil edildi",
      "tarih": "2026-12-10T00:00+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.takvim.com.tr/video/guncel/ankara-valiliginden-kar-tatili-karari-11-aralik-cuma-gunu-egitime-1-gun-ara-verildi",
+     "baslik": "Ankara Valiliği'nden kar tatili kararı: 11 Aralık Cuma günü eğitime 1 gün ara verildi",
+     "tarih": "2026-12-09T21:24+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T19:06+03:00",
-   "guncelleme": "2026-12-10T21:10+03:00",
-   "surum": 21,
+   "guncelleme": "2026-12-10T21:24+03:00",
+   "surum": 22,
    "bildirim": {
-    "surum": 21
+    "surum": 22
    }
   },
   {
