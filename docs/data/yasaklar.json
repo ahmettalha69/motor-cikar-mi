@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T06:35+03:00",
+ "guncelleme": "2026-12-10T06:49+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1729,39 +1729,14 @@
    }
   },
   {
-   "id": "14-tatil-2026-12-10",
-   "plaka": 14,
-   "il": "Bolu",
-   "gunler": [
-    "2026-12-10"
-   ],
-   "kapsam": "taşımalı eğitim",
-   "dogrulandi": false,
-   "kesin": true,
-   "ozet": "Bolu’nun 8 ilçesinde okullar tatil edildi, merkezde taşımalı eğitime ara verildi",
-   "kaynaklar": [
-    {
-     "url": "https://www.msn.com/tr-tr/haber/other/bolu-nun-8-il%C3%A7esinde-okullar-tatil-edildi-merkezde-ta%C5%9F%C4%B1mal%C4%B1-e%C4%9Fitime-ara-verildi/ar-AA2jd6kh",
-     "baslik": "Bolu’nun 8 ilçesinde okullar tatil edildi, merkezde taşımalı eğitime ara verildi",
-     "tarih": "2026-12-09T14:58+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-09T23:16+03:00",
-   "guncelleme": "2026-12-09T23:16+03:00",
-   "surum": 1,
-   "bildirim": {
-    "surum": 1
-   }
-  },
-  {
    "id": "52-tatil-2026-12-07",
    "plaka": 52,
    "il": "Ordu",
    "gunler": [
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
    ],
    "kapsam": "bazı ilçeler",
    "dogrulandi": true,
@@ -1857,13 +1832,45 @@
      "baslik": "Ordu'nun iki ilçesinde eğitime kar tatili",
      "tarih": "2026-12-09T07:07+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.ordu.gov.tr/basin-duyurusu-2026-44",
+     "baslik": "Basın Duyurusu (2026-44)",
+     "tarih": "2026-12-10T06:49+03:00",
+     "tur": "valilik"
     }
    ],
    "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-10T02:44+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-10T06:49+03:00",
+   "surum": 16,
    "bildirim": {
-    "surum": 14
+    "surum": 16
+   }
+  },
+  {
+   "id": "14-tatil-2026-12-10",
+   "plaka": 14,
+   "il": "Bolu",
+   "gunler": [
+    "2026-12-10"
+   ],
+   "kapsam": "taşımalı eğitim",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Bolu’nun 8 ilçesinde okullar tatil edildi, merkezde taşımalı eğitime ara verildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/bolu-nun-8-il%C3%A7esinde-okullar-tatil-edildi-merkezde-ta%C5%9F%C4%B1mal%C4%B1-e%C4%9Fitime-ara-verildi/ar-AA2jd6kh",
+     "baslik": "Bolu’nun 8 ilçesinde okullar tatil edildi, merkezde taşımalı eğitime ara verildi",
+     "tarih": "2026-12-09T14:58+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-09T23:16+03:00",
+   "guncelleme": "2026-12-09T23:16+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
