@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T09:20+03:00",
+ "guncelleme": "2026-12-10T09:33+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1614,6 +1614,57 @@
    }
   },
   {
+   "id": "67-tatil-2026-12-08",
+   "plaka": 67,
+   "il": "Zonguldak",
+   "gunler": [
+    "2026-12-08",
+    "2026-12-10"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": true,
+   "kesin": true,
+   "ozet": "Zonguldak İl Genelinde Eğitim Öğretime Bir Gün Süreyle Ara Verildi.",
+   "kaynaklar": [
+    {
+     "url": "https://www.zonguldak.gov.tr/zonguldakkj-il-genelinde-egitim-ogretime-bir-gun-sureyle-ara-verildi",
+     "baslik": "Zonguldak İl Genelinde Eğitim Öğretime Bir Gün Süreyle Ara Verildi",
+     "tarih": "2026-12-08T17:38+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05QTFhdXJJeFJWTVFBc0QyNldoV2gzM08zUk1kaWVHWnlyUVdHanJROGVXYVg1OWJOcmRNOEdmbmNWVkNJZllzV0hvdS0xc2ZFQ2hBOVUyRG90a1FvSFVqdlVPOGpTQllBR1NWaTVjLTVUY1VEV1E?oc=5",
+     "baslik": "Düzce'de Eğitime 8 Aralık'ta Ara Verildi - Zonguldak Haber - Son Dakika",
+     "tarih": "2026-12-07T22:31+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/zonguldak-ta-valilik-karar%C4%B1yla-e%C4%9Fitime-ara-verildi-%C3%A7ocuklar-kar%C4%B1n-tad%C4%B1n%C4%B1-%C3%A7%C4%B1kard%C4%B1/vi-AA2j6yrb",
+     "baslik": "Zonguldak'ta valilik kararıyla eğitime ara verildi, çocuklar karın tadını çıkardı",
+     "tarih": "2026-12-08T08:26+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/yerel/haber-zonguldak-ta-valilik-karariyla-egitime-ara-verildi-20505012/",
+     "baslik": "Zonguldak'ta Valilik kararıyla eğitime ara verildi, çocuklar karın tadını çıkardı",
+     "tarih": "2026-12-07T21:25+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/haberler/zonguldakta-tasimali-egitime-1-gun-ara-verildi-20510299-haberi/",
+     "baslik": "Zonguldak'ta taşımalı eğitime 1 gün ara verildi",
+     "tarih": "2026-12-09T14:18+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-08T17:38+03:00",
+   "guncelleme": "2026-12-10T09:33+03:00",
+   "surum": 5,
+   "bildirim": {
+    "surum": 5
+   }
+  },
+  {
    "id": "65-tatil-2026-12-08",
    "plaka": 65,
    "il": "Van",
@@ -2501,50 +2552,6 @@
    ],
    "olusturma": "2026-12-08T17:38+03:00",
    "guncelleme": "2026-12-08T20:43+03:00",
-   "surum": 4,
-   "bildirim": {
-    "surum": 4
-   }
-  },
-  {
-   "id": "67-tatil-2026-12-08",
-   "plaka": 67,
-   "il": "Zonguldak",
-   "gunler": [
-    "2026-12-08"
-   ],
-   "kapsam": "il geneli",
-   "dogrulandi": true,
-   "kesin": true,
-   "ozet": "Zonguldak İl Genelinde Eğitim Öğretime Bir Gün Süreyle Ara Verildi.",
-   "kaynaklar": [
-    {
-     "url": "https://www.zonguldak.gov.tr/zonguldakkj-il-genelinde-egitim-ogretime-bir-gun-sureyle-ara-verildi",
-     "baslik": "Zonguldak İl Genelinde Eğitim Öğretime Bir Gün Süreyle Ara Verildi",
-     "tarih": "2026-12-08T17:38+03:00",
-     "tur": "valilik"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05QTFhdXJJeFJWTVFBc0QyNldoV2gzM08zUk1kaWVHWnlyUVdHanJROGVXYVg1OWJOcmRNOEdmbmNWVkNJZllzV0hvdS0xc2ZFQ2hBOVUyRG90a1FvSFVqdlVPOGpTQllBR1NWaTVjLTVUY1VEV1E?oc=5",
-     "baslik": "Düzce'de Eğitime 8 Aralık'ta Ara Verildi - Zonguldak Haber - Son Dakika",
-     "tarih": "2026-12-07T22:31+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.msn.com/tr-tr/haber/other/zonguldak-ta-valilik-karar%C4%B1yla-e%C4%9Fitime-ara-verildi-%C3%A7ocuklar-kar%C4%B1n-tad%C4%B1n%C4%B1-%C3%A7%C4%B1kard%C4%B1/vi-AA2j6yrb",
-     "baslik": "Zonguldak'ta valilik kararıyla eğitime ara verildi, çocuklar karın tadını çıkardı",
-     "tarih": "2026-12-08T08:26+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.sondakika.com/yerel/haber-zonguldak-ta-valilik-karariyla-egitime-ara-verildi-20505012/",
-     "baslik": "Zonguldak'ta Valilik kararıyla eğitime ara verildi, çocuklar karın tadını çıkardı",
-     "tarih": "2026-12-07T21:25+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-08T17:38+03:00",
-   "guncelleme": "2026-12-08T17:46+03:00",
    "surum": 4,
    "bildirim": {
     "surum": 4
