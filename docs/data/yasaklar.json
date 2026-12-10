@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T19:06+03:00",
+ "guncelleme": "2026-12-10T19:21+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1653,13 +1653,25 @@
      "baslik": "İki ilde eğitim-öğretime kar engeli",
      "tarih": "2026-12-09T23:36+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.aydinlik.com.tr/haber/ankara-ve-eskisehirde-egitime-1-gun-ara-verildi-603040",
+     "baslik": "Ankara ve Eskişehir'de eğitime 1 gün ara verildi",
+     "tarih": "2026-12-09T23:56+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/egitim/ankara-ve-eski%C5%9Fehirde-e%C4%9Fitime-1-g%C3%BCn-ara-verildi/ar-AA2jh8eD",
+     "baslik": "Ankara ve Eskişehir’de eğitime ara",
+     "tarih": "2026-12-10T10:54+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T17:56+03:00",
-   "guncelleme": "2026-12-10T19:06+03:00",
-   "surum": 9,
+   "guncelleme": "2026-12-10T19:21+03:00",
+   "surum": 11,
    "bildirim": {
-    "surum": 9
+    "surum": 11
    }
   },
   {
@@ -1716,13 +1728,49 @@
      "baslik": "İki ilde eğitim-öğretime kar engeli",
      "tarih": "2026-12-09T23:36+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.yeniankara.com.tr/ankara/ankarada-egitime-kar-engeli-valilik-duyurdu-193441",
+     "baslik": "Ankara'da eğitime kar engeli! Valilik duyurdu!",
+     "tarih": "2026-12-09T23:49+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.karar.com/guncel-haberler/ankarada-yarin-okullar-tatil-edildi-2089410",
+     "baslik": "Valilik açıkladı: Ankara'da okullara kar tatili",
+     "tarih": "2026-12-09T23:52+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.aydinlik.com.tr/haber/ankara-ve-eskisehirde-egitime-1-gun-ara-verildi-603040",
+     "baslik": "Ankara ve Eskişehir'de eğitime 1 gün ara verildi",
+     "tarih": "2026-12-09T23:56+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.cnbce.com/haberler/valilik-kar-tatilini-duyurdu-baskent-ankarada-okullar-tatil-edildi-h43764",
+     "baslik": "Valilik kar tatilini duyurdu: Başkent Ankara'da okullar tatil edildi",
+     "tarih": "2026-12-10T00:00+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/egitim/ankara-ve-eski%C5%9Fehirde-e%C4%9Fitime-1-g%C3%BCn-ara-verildi/ar-AA2jh8eD",
+     "baslik": "Ankara ve Eskişehir’de eğitime ara",
+     "tarih": "2026-12-10T10:54+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/havadurumu/a%C5%9F%C4%B1r%C4%B1-hava-olaylar%C4%B1/ankara-valili%C4%9Fi-duyurdu-okullar-yar%C4%B1n-tatil-edildi/ar-AA2jhYO3",
+     "baslik": "Ankara Valiliği duyurdu: Okullar yarın tatil edildi",
+     "tarih": "2026-12-10T11:04+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T19:06+03:00",
-   "guncelleme": "2026-12-10T19:06+03:00",
-   "surum": 7,
+   "guncelleme": "2026-12-10T19:21+03:00",
+   "surum": 13,
    "bildirim": {
-    "surum": 7
+    "surum": 13
    }
   },
   {
