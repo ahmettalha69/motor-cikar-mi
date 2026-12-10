@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T22:32+03:00",
+ "guncelleme": "2026-12-10T22:45+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -1868,13 +1868,19 @@
      "baslik": "Ankara dahil 3 ilde eğitime ara verildi",
      "tarih": "2026-12-10T13:51+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/gundem/ankarada-e%C4%9Fitime-kar-engeli/ar-AA2jhaRx",
+     "baslik": "Ankara'da eğitime kar engeli",
+     "tarih": "2026-12-10T14:05+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T19:06+03:00",
-   "guncelleme": "2026-12-10T22:04+03:00",
-   "surum": 23,
+   "guncelleme": "2026-12-10T22:45+03:00",
+   "surum": 24,
    "bildirim": {
-    "surum": 23
+    "surum": 24
    }
   },
   {
