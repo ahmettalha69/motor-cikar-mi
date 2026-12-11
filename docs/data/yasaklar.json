@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T09:40+03:00",
+ "guncelleme": "2026-12-11T09:54+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -2293,11 +2293,17 @@
      "baslik": "Bolu'da kar ve buzlanma eğitimi durdurdu! Seben'de okullar tatil edildi",
      "tarih": "2026-12-10T14:16+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/bolu-seben-ve-kastamonu-tosyada-okullar-tatil-mi-kaymakamliktan-aciklama-170296",
+     "baslik": "Kar yağışı eğitimi vurdu. İki ilçede okullar tatil edildi",
+     "tarih": "2026-12-10T14:50+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-09T23:16+03:00",
-   "guncelleme": "2026-12-11T09:27+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-11T09:54+03:00",
+   "surum": 3,
    "bildirim": {
     "surum": 1
    }
