@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T11:56+03:00",
+ "guncelleme": "2026-12-11T12:10+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -46,14 +46,26 @@
      "baslik": "Elazığ'da Kar Yağışı Nedeniyle Okullarda Öğleden Sonra Eğitime Ara Verildi",
      "tarih": "2026-12-11T03:40+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.mersinhaber.com/haber-elazig-merkezde-kar-yagisi-nedeniyle-egitim-ara-verildi/873671",
+     "baslik": "Elazığ Merkez'de Kar Yağışı Nedeniyle Eğitim Ara Verildi",
+     "tarih": "2026-12-10T16:31+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/cevre/elazig-da-kar-nedeniyle-il-merkezinde-egitime-cuma-20515111-haberi/",
+     "baslik": "Elazığ'da kar nedeniyle il merkezinde eğitime Cuma öğleden sonra ara verildi",
+     "tarih": "2026-12-10T16:33+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T11:56+03:00",
-   "surum": 5,
+   "guncelleme": "2026-12-11T12:10+03:00",
+   "surum": 7,
    "bildirim": {
     "yeni": true,
-    "surum": 5
+    "surum": 7
    }
   },
   {
@@ -1994,13 +2006,31 @@
      "baslik": "Elazığ'da Kar Yağışı Nedeniyle Okullarda Öğleden Sonra Eğitime Ara Verildi",
      "tarih": "2026-12-11T03:40+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.mersinhaber.com/haber-elazig-merkezde-kar-yagisi-nedeniyle-egitim-ara-verildi/873671",
+     "baslik": "Elazığ Merkez'de Kar Yağışı Nedeniyle Eğitim Ara Verildi",
+     "tarih": "2026-12-10T16:31+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/cevre/elazig-da-kar-nedeniyle-il-merkezinde-egitime-cuma-20515111-haberi/",
+     "baslik": "Elazığ'da kar nedeniyle il merkezinde eğitime Cuma öğleden sonra ara verildi",
+     "tarih": "2026-12-10T16:33+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/gundem/elaz%C4%B1%C4%9Fda-okullara-kar-tatili-valilik-duyurdu/ar-AA2jkht7",
+     "baslik": "Elazığ'da okullara kar tatili! Valilik duyurdu",
+     "tarih": "2026-12-11T03:57+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T11:56+03:00",
-   "surum": 8,
+   "guncelleme": "2026-12-11T12:10+03:00",
+   "surum": 11,
    "bildirim": {
-    "surum": 8
+    "surum": 11
    }
   },
   {
