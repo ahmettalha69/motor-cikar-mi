@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T11:02+03:00",
+ "guncelleme": "2026-12-11T11:15+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -2143,6 +2143,32 @@
    "surum": 5,
    "bildirim": {
     "surum": 5
+   }
+  },
+  {
+   "id": "62-tatil-2026-12-10",
+   "plaka": 62,
+   "il": "Tunceli",
+   "gunler": [
+    "2026-12-10"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": false,
+   "kesin": false,
+   "ozet": "Tunceli’de yoğun kar: Okullar tatil edildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.ekonomim.com/gundem/tuncelide-yogun-kar-okullar-tatil-edildi-haberi-936891",
+     "baslik": "Tunceli’de yoğun kar: Okullar tatil edildi",
+     "tarih": "2026-12-10T16:03+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-11T11:15+03:00",
+   "guncelleme": "2026-12-11T11:15+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
