@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T15:07+03:00",
+ "guncelleme": "2026-12-11T15:21+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -14,7 +14,7 @@
    ],
    "dogrulandi": false,
    "kesin": true,
-   "son_teyit": "2026-12-11T03:40+03:00",
+   "son_teyit": "2026-12-11T06:57+03:00",
    "ozet": "Elazığ’da eğitime ara verildi",
    "kaynaklar": [
     {
@@ -70,14 +70,20 @@
      "baslik": "Elazığ'da etkili olan kar, öğleden sonra eğitime ara verdirdi",
      "tarih": "2026-12-10T17:45+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.milliyet.com.tr/gundem/elazigda-okullara-kar-tatili-valilik-duyurdu-7719574",
+     "baslik": "Elazığ'da okullara kar tatili! Valilik duyurdu",
+     "tarih": "2026-12-11T06:57+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T13:05+03:00",
-   "surum": 9,
+   "guncelleme": "2026-12-11T15:21+03:00",
+   "surum": 10,
    "bildirim": {
     "yeni": true,
-    "surum": 9
+    "surum": 10
    }
   },
   {
@@ -2152,13 +2158,19 @@
      "baslik": "Elazığ'da kar yağışı yeniden başladı, öğleden sonra eğitime ara verildi",
      "tarih": "2026-12-11T04:42+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.milliyet.com.tr/gundem/elazigda-okullara-kar-tatili-valilik-duyurdu-7719574",
+     "baslik": "Elazığ'da okullara kar tatili! Valilik duyurdu",
+     "tarih": "2026-12-11T06:57+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T13:59+03:00",
-   "surum": 21,
+   "guncelleme": "2026-12-11T15:21+03:00",
+   "surum": 22,
    "bildirim": {
-    "surum": 21
+    "surum": 22
    }
   },
   {
