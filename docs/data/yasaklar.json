@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T12:38+03:00",
+ "guncelleme": "2026-12-11T12:51+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -58,14 +58,20 @@
      "baslik": "Elazığ'da kar nedeniyle il merkezinde eğitime Cuma öğleden sonra ara verildi",
      "tarih": "2026-12-10T16:33+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberport.com/haber/elazigda-kar-yeniden-etkili-oldu-egitim-ve-iki-tekerlekliye-kisitlama/86637",
+     "baslik": "Elazığ’da kar yeniden etkili oldu, eğitim ve iki tekerlekliye kısıtlama",
+     "tarih": "2026-12-10T17:38+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T12:10+03:00",
-   "surum": 7,
+   "guncelleme": "2026-12-11T12:51+03:00",
+   "surum": 8,
    "bildirim": {
     "yeni": true,
-    "surum": 7
+    "surum": 8
    }
   },
   {
@@ -2030,13 +2036,19 @@
      "baslik": "Elazığ'da okullara kar tatili! Valilik duyurdu",
      "tarih": "2026-12-11T03:57+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberport.com/haber/elazigda-kar-yeniden-etkili-oldu-egitim-ve-iki-tekerlekliye-kisitlama/86637",
+     "baslik": "Elazığ’da kar yeniden etkili oldu, eğitim ve iki tekerlekliye kısıtlama",
+     "tarih": "2026-12-10T17:38+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T12:38+03:00",
-   "surum": 12,
+   "guncelleme": "2026-12-11T12:51+03:00",
+   "surum": 13,
    "bildirim": {
-    "surum": 12
+    "surum": 13
    }
   },
   {
