@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T19:00+03:00",
+ "guncelleme": "2026-12-11T19:14+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -82,14 +82,20 @@
      "baslik": "Elazığ’da kar yağışı nedeniyle öğleden sonra eğitime ara verildi",
      "tarih": "2026-12-11T04:10+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sabah.com.tr/elazig/2026/12/11/elazigda-olumsuz-hava-kosullari-nedeniyle-egitime-ogleden-sonra-ara-verildi",
+     "baslik": "Elazığ'da olumsuz hava koşulları nedeniyle eğitime öğleden sonra ara verildi",
+     "tarih": "2026-12-10T21:28+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T15:48+03:00",
-   "surum": 11,
+   "guncelleme": "2026-12-11T19:14+03:00",
+   "surum": 12,
    "bildirim": {
     "yeni": true,
-    "surum": 11
+    "surum": 12
    }
   },
   {
@@ -2188,13 +2194,19 @@
      "baslik": "Elazığ’da kent genelinde kar yağışı yeniden etkili oldu",
      "tarih": "2026-12-11T07:35+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sabah.com.tr/elazig/2026/12/11/elazigda-olumsuz-hava-kosullari-nedeniyle-egitime-ogleden-sonra-ara-verildi",
+     "baslik": "Elazığ'da olumsuz hava koşulları nedeniyle eğitime öğleden sonra ara verildi",
+     "tarih": "2026-12-10T21:28+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T16:57+03:00",
-   "surum": 25,
+   "guncelleme": "2026-12-11T19:14+03:00",
+   "surum": 26,
    "bildirim": {
-    "surum": 25
+    "surum": 26
    }
   },
   {
