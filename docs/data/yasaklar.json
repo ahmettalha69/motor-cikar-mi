@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T20:37+03:00",
+ "guncelleme": "2026-12-11T20:50+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -14,7 +14,7 @@
    ],
    "dogrulandi": false,
    "kesin": true,
-   "son_teyit": "2026-12-11T06:57+03:00",
+   "son_teyit": "2026-12-11T07:52+03:00",
    "ozet": "Elazığ’da eğitime ara verildi",
    "kaynaklar": [
     {
@@ -88,14 +88,20 @@
      "baslik": "Elazığ'da olumsuz hava koşulları nedeniyle eğitime öğleden sonra ara verildi",
      "tarih": "2026-12-10T21:28+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/cevre/elazig-da-kar-yagisi-yeniden-basladi-ogleden-sonra-20515431-haberi/",
+     "baslik": "Elazığ'da kar yağışı yeniden başladı, öğleden sonra eğitime ara verildi",
+     "tarih": "2026-12-11T07:52+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T19:14+03:00",
-   "surum": 12,
+   "guncelleme": "2026-12-11T20:50+03:00",
+   "surum": 13,
    "bildirim": {
     "yeni": true,
-    "surum": 12
+    "surum": 13
    }
   },
   {
@@ -2200,13 +2206,19 @@
      "baslik": "Elazığ'da olumsuz hava koşulları nedeniyle eğitime öğleden sonra ara verildi",
      "tarih": "2026-12-10T21:28+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/cevre/elazig-da-kar-yagisi-yeniden-basladi-ogleden-sonra-20515431-haberi/",
+     "baslik": "Elazığ'da kar yağışı yeniden başladı, öğleden sonra eğitime ara verildi",
+     "tarih": "2026-12-11T07:52+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T19:14+03:00",
-   "surum": 26,
+   "guncelleme": "2026-12-11T20:50+03:00",
+   "surum": 27,
    "bildirim": {
-    "surum": 26
+    "surum": 27
    }
   },
   {
