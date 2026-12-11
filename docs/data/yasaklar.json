@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T09:13+03:00",
+ "guncelleme": "2026-12-11T09:27+03:00",
  "kayitlar": [
   {
    "id": "57-202612092130",
@@ -2271,7 +2271,7 @@
    "gunler": [
     "2026-12-10"
    ],
-   "kapsam": "taşımalı eğitim",
+   "kapsam": "bazı ilçeler",
    "dogrulandi": false,
    "kesin": true,
    "ozet": "Bolu’nun 8 ilçesinde okullar tatil edildi, merkezde taşımalı eğitime ara verildi",
@@ -2281,11 +2281,17 @@
      "baslik": "Bolu’nun 8 ilçesinde okullar tatil edildi, merkezde taşımalı eğitime ara verildi",
      "tarih": "2026-12-09T14:58+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.turkgun.com/egitim/boluda-kar-ve-buzlanma-egitimi-durdurdu-sebende-okullar-tatil-edildi/425097",
+     "baslik": "Bolu'da kar ve buzlanma eğitimi durdurdu! Seben'de okullar tatil edildi",
+     "tarih": "2026-12-10T14:16+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-09T23:16+03:00",
-   "guncelleme": "2026-12-09T23:16+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-11T09:27+03:00",
+   "surum": 2,
    "bildirim": {
     "surum": 1
    }
