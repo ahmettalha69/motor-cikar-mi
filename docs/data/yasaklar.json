@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T12:51+03:00",
+ "guncelleme": "2026-12-11T13:05+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -64,14 +64,20 @@
      "baslik": "Elazığ’da kar yeniden etkili oldu, eğitim ve iki tekerlekliye kısıtlama",
      "tarih": "2026-12-10T17:38+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/cevre/haber-elazig-da-etkili-olan-kar-ogleden-sonra-egitime-20515432/",
+     "baslik": "Elazığ'da etkili olan kar, öğleden sonra eğitime ara verdirdi",
+     "tarih": "2026-12-10T17:45+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T12:51+03:00",
-   "surum": 8,
+   "guncelleme": "2026-12-11T13:05+03:00",
+   "surum": 9,
    "bildirim": {
     "yeni": true,
-    "surum": 8
+    "surum": 9
    }
   },
   {
@@ -1810,6 +1816,62 @@
    }
   },
   {
+   "id": "62-tatil-2026-12-10",
+   "plaka": 62,
+   "il": "Tunceli",
+   "gunler": [
+    "2026-12-11"
+   ],
+   "kapsam": "il geneli",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Tunceli’de yoğun kar: Okullar tatil edildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.ekonomim.com/gundem/tuncelide-yogun-kar-okullar-tatil-edildi-haberi-936891",
+     "baslik": "Tunceli’de yoğun kar: Okullar tatil edildi",
+     "tarih": "2026-12-10T16:03+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.memurlar.net/haber/1186874/kar-nedeniyle-2-il-ve-iki-ilcede-egitime-ara-verildi.html",
+     "baslik": "Kar nedeniyle 2 il ve iki ilçede eğitime ara verildi",
+     "tarih": "2026-12-10T16:48+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/kar-yagisi-artinca-tunceli-ve-elazig-da-egitime-ogleden-sonra-ara-verildi-p388741",
+     "baslik": "Kar yağışı artınca Tunceli ve Elazığ'da okullar öğleden sonra tatil edildi",
+     "tarih": "2026-12-10T16:44+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/tunceli-de-yo%C4%9Fun-kar-nedeniyle-t%C3%BCm-okullarda-%C3%B6%C4%9Fleden-sonra-e%C4%9Fitime-ara-verildi/vi-AA2jkm8o",
+     "baslik": "Tunceli'de yoğun kar nedeniyle tüm okullarda öğleden sonra eğitime ara verildi",
+     "tarih": "2026-12-11T02:59+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.gazetepusula.net/doguda-iki-ilimizde-egitime-1-gun-ara/401028/",
+     "baslik": "Doğuda iki ilimizde eğitime 1 gün ara!",
+     "tarih": "2026-12-10T17:34+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://halktv.com.tr/turkiye/valilikler-art-arda-acikladi-iki-ilde-ogleden-sonra-okullar-tatil-edildi-1063951h",
+     "baslik": "Valilikler art arda açıkladı: İki ilde öğleden sonra okullar tatil edildi",
+     "tarih": "2026-12-10T17:53+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-11T11:15+03:00",
+   "guncelleme": "2026-12-11T13:05+03:00",
+   "surum": 6,
+   "bildirim": {
+    "surum": 6
+   }
+  },
+  {
    "id": "43-tatil-2026-12-11",
    "plaka": 43,
    "il": "Kütahya",
@@ -2042,13 +2104,43 @@
      "baslik": "Elazığ’da kar yeniden etkili oldu, eğitim ve iki tekerlekliye kısıtlama",
      "tarih": "2026-12-10T17:38+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.habererk.com/haber/elazig-da-yogun-kar-ogleden-sonra-egitime-ara-verildi_366063/",
+     "baslik": "Elazığ'da yoğun kar: Öğleden sonra eğitime ara verildi",
+     "tarih": "2026-12-10T17:54+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.gazetepusula.net/doguda-iki-ilimizde-egitime-1-gun-ara/401028/",
+     "baslik": "Doğuda iki ilimizde eğitime 1 gün ara!",
+     "tarih": "2026-12-10T17:34+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/cevre/haber-elazig-da-etkili-olan-kar-ogleden-sonra-egitime-20515432/",
+     "baslik": "Elazığ'da etkili olan kar, öğleden sonra eğitime ara verdirdi",
+     "tarih": "2026-12-10T17:45+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://halktv.com.tr/turkiye/valilikler-art-arda-acikladi-iki-ilde-ogleden-sonra-okullar-tatil-edildi-1063951h",
+     "baslik": "Valilikler art arda açıkladı: İki ilde öğleden sonra okullar tatil edildi",
+     "tarih": "2026-12-10T17:53+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/video/populer/elaz%C4%B1%C4%9Fda-kar-ya%C4%9F%C4%B1%C5%9F%C4%B1-yeniden-ba%C5%9Flad%C4%B1-%C3%B6%C4%9Fleden-sonra-e%C4%9Fitime-ara-verildi/vi-AA2jlfQp",
+     "baslik": "Elazığ'da kar yağışı yeniden başladı, öğleden sonra eğitime ara verildi",
+     "tarih": "2026-12-11T05:07+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T12:51+03:00",
-   "surum": 13,
+   "guncelleme": "2026-12-11T13:05+03:00",
+   "surum": 18,
    "bildirim": {
-    "surum": 13
+    "surum": 18
    }
   },
   {
@@ -2327,44 +2419,6 @@
    "surum": 5,
    "bildirim": {
     "surum": 5
-   }
-  },
-  {
-   "id": "62-tatil-2026-12-10",
-   "plaka": 62,
-   "il": "Tunceli",
-   "gunler": [
-    "2026-12-10"
-   ],
-   "kapsam": "il geneli",
-   "dogrulandi": false,
-   "kesin": false,
-   "ozet": "Tunceli’de yoğun kar: Okullar tatil edildi",
-   "kaynaklar": [
-    {
-     "url": "https://www.ekonomim.com/gundem/tuncelide-yogun-kar-okullar-tatil-edildi-haberi-936891",
-     "baslik": "Tunceli’de yoğun kar: Okullar tatil edildi",
-     "tarih": "2026-12-10T16:03+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.memurlar.net/haber/1186874/kar-nedeniyle-2-il-ve-iki-ilcede-egitime-ara-verildi.html",
-     "baslik": "Kar nedeniyle 2 il ve iki ilçede eğitime ara verildi",
-     "tarih": "2026-12-10T16:48+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.sozcu.com.tr/kar-yagisi-artinca-tunceli-ve-elazig-da-egitime-ogleden-sonra-ara-verildi-p388741",
-     "baslik": "Kar yağışı artınca Tunceli ve Elazığ'da okullar öğleden sonra tatil edildi",
-     "tarih": "2026-12-10T16:44+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-11T11:15+03:00",
-   "guncelleme": "2026-12-11T11:56+03:00",
-   "surum": 3,
-   "bildirim": {
-    "surum": 1
    }
   },
   {
