@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T11:42+03:00",
+ "guncelleme": "2026-12-11T11:56+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -14,7 +14,7 @@
    ],
    "dogrulandi": false,
    "kesin": true,
-   "son_teyit": "2026-12-10T16:29+03:00",
+   "son_teyit": "2026-12-11T03:40+03:00",
    "ozet": "Elazığ’da eğitime ara verildi",
    "kaynaklar": [
     {
@@ -22,14 +22,38 @@
      "baslik": "Elazığ’da eğitime ara verildi",
      "tarih": "2026-12-10T16:29+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberport.com/haber/elazigda-kar-alarmi-ogleden-sonra-egitim-durdu-iki-tekerli-trafige-kisitlama-getirildi/86545",
+     "baslik": "Elazığ'da kar alarmı: öğleden sonra eğitim durdu, iki tekerli trafiğe kısıtlama getirildi",
+     "tarih": "2026-12-10T16:33+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/cevre/haber-elazig-da-yogun-kar-nedeniyle-cuma-ogleden-sonra-20515112/",
+     "baslik": "Elazığ'da yoğun kar nedeniyle Cuma öğleden sonra okullar tatil edildi",
+     "tarih": "2026-12-10T16:31+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haber365.com/haber/elazigda-kar-yagisi-nedeniyle-okullara-ara-verildi-503296",
+     "baslik": "Elazığ'da kar yağışı nedeniyle okullara ara verildi",
+     "tarih": "2026-12-10T16:33+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://vanpostasigazetesi.com/haber/elazigda-kar-yagisi-nedeniyle-okullarda-ogleden-sonra-egitime-ara-verildi-405108",
+     "baslik": "Elazığ'da Kar Yağışı Nedeniyle Okullarda Öğleden Sonra Eğitime Ara Verildi",
+     "tarih": "2026-12-11T03:40+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T11:42+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-11T11:56+03:00",
+   "surum": 5,
    "bildirim": {
     "yeni": true,
-    "surum": 1
+    "surum": 5
    }
   },
   {
@@ -1895,13 +1919,19 @@
      "baslik": "Eskişehir’de eğitime 1 gün ara verildi",
      "tarih": "2026-12-10T16:04+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/egitim/ankara-ve-eskisehirde-egitime-1-gun-ara-verildi-43409552",
+     "baslik": "Ankara ve Eskişehir’de eğitime ara",
+     "tarih": "2026-12-10T13:03+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T17:56+03:00",
-   "guncelleme": "2026-12-11T02:25+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-11T11:56+03:00",
+   "surum": 16,
    "bildirim": {
-    "surum": 15
+    "surum": 16
    }
   },
   {
@@ -1909,6 +1939,7 @@
    "plaka": 23,
    "il": "Elazığ",
    "gunler": [
+    "2026-12-10",
     "2026-12-11"
    ],
    "kapsam": "il geneli",
@@ -1921,13 +1952,55 @@
      "baslik": "Elazığ’da eğitime ara verildi",
      "tarih": "2026-12-10T16:29+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.elazighakimiyethaber.com/elazig-da-egitime-kar-engeli-okullarda-bugun-ogleden-sonra-tatil/141301/",
+     "baslik": "Elazığ'da eğitime kar engeli: Okullarda bugün öğleden sonra tatil",
+     "tarih": "2026-12-10T16:26+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/cevre/haber-elazig-da-yogun-kar-nedeniyle-cuma-ogleden-sonra-20515112/",
+     "baslik": "Elazığ'da yoğun kar nedeniyle Cuma öğleden sonra okullar tatil edildi",
+     "tarih": "2026-12-10T16:31+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberport.com/haber/elazigda-kar-alarmi-ogleden-sonra-egitim-durdu-iki-tekerli-trafige-kisitlama-getirildi/86545",
+     "baslik": "Elazığ'da kar alarmı: öğleden sonra eğitim durdu, iki tekerli trafiğe kısıtlama getirildi",
+     "tarih": "2026-12-10T16:33+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haber365.com/haber/elazigda-kar-yagisi-nedeniyle-okullara-ara-verildi-503296",
+     "baslik": "Elazığ'da kar yağışı nedeniyle okullara ara verildi",
+     "tarih": "2026-12-10T16:33+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/kar-yagisi-artinca-tunceli-ve-elazig-da-egitime-ogleden-sonra-ara-verildi-p388741",
+     "baslik": "Kar yağışı artınca Tunceli ve Elazığ'da okullar öğleden sonra tatil edildi",
+     "tarih": "2026-12-10T16:44+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/elaz%C4%B1%C4%9F-da-e%C4%9Fitime-ara-verildi/ar-AA2jkXNO",
+     "baslik": "Elazığ’da eğitime ara verildi",
+     "tarih": "2026-12-11T03:29+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://vanpostasigazetesi.com/haber/elazigda-kar-yagisi-nedeniyle-okullarda-ogleden-sonra-egitime-ara-verildi-405108",
+     "baslik": "Elazığ'da Kar Yağışı Nedeniyle Okullarda Öğleden Sonra Eğitime Ara Verildi",
+     "tarih": "2026-12-11T03:40+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T11:42+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-11T11:56+03:00",
+   "surum": 8,
    "bildirim": {
-    "surum": 1
+    "surum": 8
    }
   },
   {
@@ -2116,13 +2189,19 @@
      "baslik": "Ankara'da kar etkisini sürdürüyor! Eğitime ara verildi",
      "tarih": "2026-12-11T01:27+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/egitim/ankara-ve-eskisehirde-egitime-1-gun-ara-verildi-43409552",
+     "baslik": "Ankara ve Eskişehir’de eğitime ara",
+     "tarih": "2026-12-10T13:03+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-10T19:06+03:00",
-   "guncelleme": "2026-12-11T09:40+03:00",
-   "surum": 29,
+   "guncelleme": "2026-12-11T11:56+03:00",
+   "surum": 30,
    "bildirim": {
-    "surum": 29
+    "surum": 30
    }
   },
   {
@@ -2219,11 +2298,23 @@
      "baslik": "Tunceli’de yoğun kar: Okullar tatil edildi",
      "tarih": "2026-12-10T16:03+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.memurlar.net/haber/1186874/kar-nedeniyle-2-il-ve-iki-ilcede-egitime-ara-verildi.html",
+     "baslik": "Kar nedeniyle 2 il ve iki ilçede eğitime ara verildi",
+     "tarih": "2026-12-10T16:48+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/kar-yagisi-artinca-tunceli-ve-elazig-da-egitime-ogleden-sonra-ara-verildi-p388741",
+     "baslik": "Kar yağışı artınca Tunceli ve Elazığ'da okullar öğleden sonra tatil edildi",
+     "tarih": "2026-12-10T16:44+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:15+03:00",
-   "guncelleme": "2026-12-11T11:15+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-11T11:56+03:00",
+   "surum": 3,
    "bildirim": {
     "surum": 1
    }
@@ -2382,11 +2473,17 @@
      "baslik": "Kar yağışı eğitimi vurdu. İki ilçede okullar tatil edildi",
      "tarih": "2026-12-10T14:50+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.memurlar.net/haber/1186874/kar-nedeniyle-2-il-ve-iki-ilcede-egitime-ara-verildi.html",
+     "baslik": "Kar nedeniyle 2 il ve iki ilçede eğitime ara verildi",
+     "tarih": "2026-12-10T16:48+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-09T23:16+03:00",
-   "guncelleme": "2026-12-11T09:54+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-11T11:56+03:00",
+   "surum": 4,
    "bildirim": {
     "surum": 1
    }
