@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T15:35+03:00",
+ "guncelleme": "2026-12-11T15:48+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -76,14 +76,20 @@
      "baslik": "Elazığ'da okullara kar tatili! Valilik duyurdu",
      "tarih": "2026-12-11T06:57+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.milliyet.com.tr/yerel-haberler/elazig/elazigda-kar-yagisi-nedeniyle-ogleden-sonra-eg-7719616",
+     "baslik": "Elazığ’da kar yağışı nedeniyle öğleden sonra eğitime ara verildi",
+     "tarih": "2026-12-11T04:10+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T15:21+03:00",
-   "surum": 10,
+   "guncelleme": "2026-12-11T15:48+03:00",
+   "surum": 11,
    "bildirim": {
     "yeni": true,
-    "surum": 10
+    "surum": 11
    }
   },
   {
@@ -2164,13 +2170,25 @@
      "baslik": "Elazığ'da okullara kar tatili! Valilik duyurdu",
      "tarih": "2026-12-11T06:57+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.milliyet.com.tr/yerel-haberler/elazig/elazigda-kar-yagisi-nedeniyle-ogleden-sonra-eg-7719616",
+     "baslik": "Elazığ’da kar yağışı nedeniyle öğleden sonra eğitime ara verildi",
+     "tarih": "2026-12-11T04:10+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/elaz%C4%B1%C4%9F-da-kar-nedeniyle-okullarda-%C3%B6%C4%9Fleden-sonra-e%C4%9Fitime-ara-verildi/vi-AA2jlVf7",
+     "baslik": "Elazığ'da kar nedeniyle okullarda öğleden sonra eğitime ara verildi",
+     "tarih": "2026-12-11T06:59+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T15:21+03:00",
-   "surum": 22,
+   "guncelleme": "2026-12-11T15:48+03:00",
+   "surum": 24,
    "bildirim": {
-    "surum": 22
+    "surum": 24
    }
   },
   {
