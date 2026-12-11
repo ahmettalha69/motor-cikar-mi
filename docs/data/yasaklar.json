@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T13:46+03:00",
+ "guncelleme": "2026-12-11T13:59+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -2146,13 +2146,19 @@
      "baslik": "Elazığ'da etkili olan kar, öğleden sonra eğitime ara verdirdi",
      "tarih": "2026-12-11T04:45+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/elaz%C4%B1%C4%9F-da-kar-ya%C4%9F%C4%B1%C5%9F%C4%B1-yeniden-ba%C5%9Flad%C4%B1-%C3%B6%C4%9Fleden-sonra-e%C4%9Fitime-ara-verildi/vi-AA2jlfQp",
+     "baslik": "Elazığ'da kar yağışı yeniden başladı, öğleden sonra eğitime ara verildi",
+     "tarih": "2026-12-11T04:42+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-11T11:42+03:00",
-   "guncelleme": "2026-12-11T13:19+03:00",
-   "surum": 20,
+   "guncelleme": "2026-12-11T13:59+03:00",
+   "surum": 21,
    "bildirim": {
-    "surum": 20
+    "surum": 21
    }
   },
   {
