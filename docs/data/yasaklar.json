@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T13:55+03:00",
+ "guncelleme": "2026-12-14T14:09+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1746,6 +1746,7 @@
    "plaka": 55,
    "il": "Samsun",
    "gunler": [
+    "2026-12-13",
     "2026-12-14"
    ],
    "kapsam": "il merkezi",
@@ -1794,13 +1795,19 @@
      "baslik": "Kar tatili kararları peş peşe geldi! İşte o ilçe ve okullar",
      "tarih": "2026-12-13T13:17+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.aydinlik.com.tr/haber/samsunda-7-ilcede-okullarda-egitime-ara-603567",
+     "baslik": "Samsun’da kar yağışı nedeniyle 7 ilçede eğitime ara verildi",
+     "tarih": "2026-12-13T19:02+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-13T22:47+03:00",
-   "guncelleme": "2026-12-14T10:30+03:00",
-   "surum": 7,
+   "guncelleme": "2026-12-14T14:09+03:00",
+   "surum": 8,
    "bildirim": {
-    "surum": 7
+    "surum": 8
    }
   },
   {
