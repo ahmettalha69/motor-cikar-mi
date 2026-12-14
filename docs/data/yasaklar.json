@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T09:36+03:00",
+ "guncelleme": "2026-12-14T09:49+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1720,13 +1720,19 @@
      "baslik": "Beş ilde eğitime kar engeli",
      "tarih": "2026-12-13T12:55+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/valilikler-gece-yarisi-duyurdu-5-ilde-egitime-kar-engeli-170946",
+     "baslik": "5 ilde okullar tatil edildi",
+     "tarih": "2026-12-13T14:39+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-14T00:59+03:00",
-   "guncelleme": "2026-12-14T07:59+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-14T09:49+03:00",
+   "surum": 4,
    "bildirim": {
-    "surum": 3
+    "surum": 4
    }
   },
   {
@@ -1770,13 +1776,19 @@
      "baslik": "Kar yağışı nedeniyle eğitime ara verildi: İşte okulların tatil edildiği il ve ilçeler",
      "tarih": "2026-12-13T12:30+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/valilikler-gece-yarisi-duyurdu-5-ilde-egitime-kar-engeli-170946",
+     "baslik": "5 ilde okullar tatil edildi",
+     "tarih": "2026-12-13T14:39+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-13T22:47+03:00",
-   "guncelleme": "2026-12-14T07:46+03:00",
-   "surum": 5,
+   "guncelleme": "2026-12-14T09:49+03:00",
+   "surum": 6,
    "bildirim": {
-    "surum": 5
+    "surum": 6
    }
   },
   {
@@ -1802,13 +1814,19 @@
      "baslik": "Kar yağışı nedeniyle eğitime ara verildi: İşte okulların tatil edildiği il ve ilçeler",
      "tarih": "2026-12-13T12:30+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/valilikler-gece-yarisi-duyurdu-5-ilde-egitime-kar-engeli-170946",
+     "baslik": "5 ilde okullar tatil edildi",
+     "tarih": "2026-12-13T14:39+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-13T23:18+03:00",
-   "guncelleme": "2026-12-14T07:46+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-14T09:49+03:00",
+   "surum": 3,
    "bildirim": {
-    "surum": 2
+    "surum": 3
    }
   },
   {
