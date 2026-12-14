@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T10:17+03:00",
+ "guncelleme": "2026-12-14T10:30+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1726,13 +1726,19 @@
      "baslik": "5 ilde okullar tatil edildi",
      "tarih": "2026-12-13T14:39+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/egitim/kar-tatili-kararlari-pes-pese-geldi-iste-o-ilce-ve-okullar",
+     "baslik": "Kar tatili kararları peş peşe geldi! İşte o ilçe ve okullar",
+     "tarih": "2026-12-13T13:17+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-14T00:59+03:00",
-   "guncelleme": "2026-12-14T09:49+03:00",
-   "surum": 4,
+   "guncelleme": "2026-12-14T10:30+03:00",
+   "surum": 5,
    "bildirim": {
-    "surum": 4
+    "surum": 5
    }
   },
   {
@@ -1782,13 +1788,19 @@
      "baslik": "5 ilde okullar tatil edildi",
      "tarih": "2026-12-13T14:39+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/egitim/kar-tatili-kararlari-pes-pese-geldi-iste-o-ilce-ve-okullar",
+     "baslik": "Kar tatili kararları peş peşe geldi! İşte o ilçe ve okullar",
+     "tarih": "2026-12-13T13:17+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-13T22:47+03:00",
-   "guncelleme": "2026-12-14T09:49+03:00",
-   "surum": 6,
+   "guncelleme": "2026-12-14T10:30+03:00",
+   "surum": 7,
    "bildirim": {
-    "surum": 6
+    "surum": 7
    }
   },
   {
@@ -1820,13 +1832,19 @@
      "baslik": "5 ilde okullar tatil edildi",
      "tarih": "2026-12-13T14:39+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/egitim/kar-tatili-kararlari-pes-pese-geldi-iste-o-ilce-ve-okullar",
+     "baslik": "Kar tatili kararları peş peşe geldi! İşte o ilçe ve okullar",
+     "tarih": "2026-12-13T13:17+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-13T23:18+03:00",
-   "guncelleme": "2026-12-14T09:49+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-14T10:30+03:00",
+   "surum": 4,
    "bildirim": {
-    "surum": 3
+    "surum": 4
    }
   },
   {
