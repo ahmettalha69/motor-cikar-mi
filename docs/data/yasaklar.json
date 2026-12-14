@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T07:05+03:00",
+ "guncelleme": "2026-12-14T07:18+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1724,7 +1724,7 @@
    "gunler": [
     "2026-12-14"
    ],
-   "kapsam": "taşımalı eğitim",
+   "kapsam": "il merkezi",
    "dogrulandi": false,
    "kesin": true,
    "ozet": "Samsun'da 4 ilçede okullar tatil edildi!",
@@ -1746,13 +1746,19 @@
      "baslik": "İki ilde eğitime kar engeli: Okullar tatil edildi",
      "tarih": "2026-12-13T04:01+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/son-dakika-egitime-kar-tatili-p389354",
+     "baslik": "Son Dakika... Eğitime kar tatili",
+     "tarih": "2026-12-13T20:26+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-13T22:47+03:00",
-   "guncelleme": "2026-12-13T23:04+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-14T07:18+03:00",
+   "surum": 4,
    "bildirim": {
-    "surum": 3
+    "surum": 4
    }
   },
   {
