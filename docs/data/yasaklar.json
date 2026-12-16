@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T06:41+03:00",
+ "guncelleme": "2026-12-16T06:55+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1714,13 +1714,19 @@
      "baslik": "Son Dakika... İki ilde eğitime kar tatili",
      "tarih": "2026-12-15T22:15+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.tgrthaber.com/gundem/konya-ve-kirsehirde-kar-alarmi-6-ilcede-okullar-tatil-edildi-3377373",
+     "baslik": "Konya ve Kırşehir'de kar alarmı: 10 ilçede okullar tatil edildi",
+     "tarih": "2026-12-15T19:18+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T06:41+03:00",
-   "guncelleme": "2026-12-16T06:41+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-16T06:55+03:00",
+   "surum": 3,
    "bildirim": {
-    "surum": 2
+    "surum": 3
    }
   },
   {
