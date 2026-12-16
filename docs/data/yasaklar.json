@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T02:25+03:00",
+ "guncelleme": "2026-12-17T02:39+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1738,13 +1738,19 @@
      "baslik": "Son Dakika... Birçok ilde eğitime kar tatili",
      "tarih": "2026-12-16T05:59+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/son-dakika-bircok-ilde-egitime-kar-tatili-p390272",
+     "baslik": "Son Dakika... Birçok ilde eğitime kar tatili",
+     "tarih": "2026-12-16T07:36+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T22:44+03:00",
-   "guncelleme": "2026-12-17T01:02+03:00",
-   "surum": 6,
+   "guncelleme": "2026-12-17T02:39+03:00",
+   "surum": 7,
    "bildirim": {
-    "surum": 6
+    "surum": 7
    }
   },
   {
@@ -1801,13 +1807,19 @@
      "baslik": "Valilikler açıkladı: Çok sayıda ilde eğitime 1 gün ara verildi",
      "tarih": "2026-12-15T20:16+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/son-dakika-bircok-ilde-egitime-kar-tatili-p390272",
+     "baslik": "Son Dakika... Birçok ilde eğitime kar tatili",
+     "tarih": "2026-12-16T07:36+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T21:49+03:00",
-   "guncelleme": "2026-12-17T01:57+03:00",
-   "surum": 7,
+   "guncelleme": "2026-12-17T02:39+03:00",
+   "surum": 8,
    "bildirim": {
-    "surum": 7
+    "surum": 8
    }
   },
   {
@@ -1869,13 +1881,25 @@
      "baslik": "Son Dakika... Birçok ilde eğitime kar tatili",
      "tarih": "2026-12-16T05:59+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.karar.com/guncel-haberler/iki-ilde-egitime-kar-engeli-valiliklerden-17-aralik-icin-tatil-karari-2090791",
+     "baslik": "İki ilde eğitime kar engeli! Valiliklerden 17 Aralık için tatil kararı",
+     "tarih": "2026-12-16T07:21+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/son-dakika-bircok-ilde-egitime-kar-tatili-p390272",
+     "baslik": "Son Dakika... Birçok ilde eğitime kar tatili",
+     "tarih": "2026-12-16T07:36+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T22:44+03:00",
-   "guncelleme": "2026-12-17T01:02+03:00",
-   "surum": 8,
+   "guncelleme": "2026-12-17T02:39+03:00",
+   "surum": 10,
    "bildirim": {
-    "surum": 8
+    "surum": 10
    }
   },
   {
@@ -1895,13 +1919,25 @@
      "baslik": "Elazığ’da okullar tatil edildi",
      "tarih": "2026-12-16T17:01+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.karar.com/guncel-haberler/iki-ilde-egitime-kar-engeli-valiliklerden-17-aralik-icin-tatil-karari-2090791",
+     "baslik": "İki ilde eğitime kar engeli! Valiliklerden 17 Aralık için tatil kararı",
+     "tarih": "2026-12-16T07:21+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/son-dakika-bircok-ilde-egitime-kar-tatili-p390272",
+     "baslik": "Son Dakika... Birçok ilde eğitime kar tatili",
+     "tarih": "2026-12-16T07:36+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-17T01:43+03:00",
-   "guncelleme": "2026-12-17T01:43+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-17T02:39+03:00",
+   "surum": 3,
    "bildirim": {
-    "surum": 1
+    "surum": 3
    }
   },
   {
