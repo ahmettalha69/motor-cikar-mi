@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T21:35+03:00",
+ "guncelleme": "2026-12-16T21:49+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1689,6 +1689,32 @@
    "surum": 3,
    "bildirim": {
     "surum": 3
+   }
+  },
+  {
+   "id": "52-tatil-2026-12-17",
+   "plaka": 52,
+   "il": "Ordu",
+   "gunler": [
+    "2026-12-17"
+   ],
+   "kapsam": "taşımalı eğitim",
+   "dogrulandi": true,
+   "kesin": true,
+   "ozet": "Kırlı İlkokulu/Ortaokulunun tamamı ile servis güzergahları kapalı olan öğrenciler için, 17 Aralık 2026 Perşembe günü 1 (bir) gün süreyle eğitim ve öğretime ara verilmiştir.",
+   "kaynaklar": [
+    {
+     "url": "https://www.ordu.gov.tr/basin-duyurusu-2026-46",
+     "baslik": "Basın Duyurusu (2026-46)",
+     "tarih": "2026-12-16T21:49+03:00",
+     "tur": "valilik"
+    }
+   ],
+   "olusturma": "2026-12-16T21:49+03:00",
+   "guncelleme": "2026-12-16T21:49+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
