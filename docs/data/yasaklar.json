@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T09:37+03:00",
+ "guncelleme": "2026-12-16T09:51+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1720,13 +1720,25 @@
      "baslik": "Konya ve Kırşehir'de kar alarmı: 10 ilçede okullar tatil edildi",
      "tarih": "2026-12-15T19:18+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/16-aralik-2026-konya-ve-kirsehir-kar-tatili-iste-tdatil-olan-ilceler-171411",
+     "baslik": "2 İlde 10 İlçede okullar tatil edildi",
+     "tarih": "2026-12-15T13:58+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.karar.com/guncel-haberler/konya-ve-kirsehirde-egitime-kar-engeli-bazi-ilcelerde-okullar-tatil-2090567",
+     "baslik": "Konya ve Kırşehir'de eğitime kar engeli: Bazı ilçelerde okullar tatil edildi",
+     "tarih": "2026-12-15T14:27+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T06:41+03:00",
-   "guncelleme": "2026-12-16T06:55+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-16T09:51+03:00",
+   "surum": 5,
    "bildirim": {
-    "surum": 3
+    "surum": 5
    }
   },
   {
