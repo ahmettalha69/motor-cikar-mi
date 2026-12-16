@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T22:30+03:00",
+ "guncelleme": "2026-12-16T22:44+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1692,6 +1692,32 @@
    }
   },
   {
+   "id": "58-tatil-2026-12-17",
+   "plaka": 58,
+   "il": "Sivas",
+   "gunler": [
+    "2026-12-17"
+   ],
+   "kapsam": "taşımalı eğitim",
+   "dogrulandi": true,
+   "kesin": true,
+   "ozet": "Merkez İlçede Taşımalı Eğitim Alan Öğrenciler İçin Eğitime Bir Gün Ara Verildi.",
+   "kaynaklar": [
+    {
+     "url": "https://www.sivas.gov.tr/tasimali--egitime-bir-gun-ara",
+     "baslik": "Merkez İlçede Taşımalı Eğitim Alan Öğrenciler İçin Eğitime Bir Gün Ara Verildi",
+     "tarih": "2026-12-16T22:44+03:00",
+     "tur": "valilik"
+    }
+   ],
+   "olusturma": "2026-12-16T22:44+03:00",
+   "guncelleme": "2026-12-16T22:44+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
+   }
+  },
+  {
    "id": "52-tatil-2026-12-17",
    "plaka": 52,
    "il": "Ordu",
@@ -1715,6 +1741,38 @@
    "surum": 1,
    "bildirim": {
     "surum": 1
+   }
+  },
+  {
+   "id": "30-tatil-2026-12-17",
+   "plaka": 30,
+   "il": "Hakkari",
+   "gunler": [
+    "2026-12-17"
+   ],
+   "kapsam": "il merkezi",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Hakkari'de beklenen karar geldi: Merkezde tüm okullar tatil",
+   "kaynaklar": [
+    {
+     "url": "https://www.turkiyegazetesi.com.tr/yasam/hakkaride-beklenen-karar-geldi-merkezde-tum-okullar-tatil-1836313",
+     "baslik": "Hakkari'de beklenen karar geldi: Merkezde tüm okullar tatil",
+     "tarih": "2026-12-16T03:30+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.posta.com.tr/gundem/hakkaride-okullar-tatil-edildi-3076565",
+     "baslik": "Hakkari'de okullar tatil edildi",
+     "tarih": "2026-12-16T03:38+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-16T22:44+03:00",
+   "guncelleme": "2026-12-16T22:44+03:00",
+   "surum": 2,
+   "bildirim": {
+    "surum": 2
    }
   },
   {
