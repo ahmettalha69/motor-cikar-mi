@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T09:59+03:00",
+ "guncelleme": "2026-12-17T10:14+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1971,13 +1971,19 @@
      "baslik": "Eğitime kar engeli! İşte okulların tatil edildiği iller",
      "tarih": "2026-12-16T14:26+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/okullar-tatil-edildi-koy-yollari-kapandi-iki-ilde-kar-mesaisi-171649",
+     "baslik": "Okullar tatil edildi, köy yolları kapandı. İki ilde kar mesaisi",
+     "tarih": "2026-12-16T15:07+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T22:44+03:00",
-   "guncelleme": "2026-12-17T09:32+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-17T10:14+03:00",
+   "surum": 16,
    "bildirim": {
-    "surum": 15
+    "surum": 16
    }
   },
   {
