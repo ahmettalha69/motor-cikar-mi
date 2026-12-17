@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T07:14+03:00",
+ "guncelleme": "2026-12-17T07:28+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1813,13 +1813,19 @@
      "baslik": "Son Dakika... Birçok ilde eğitime kar tatili",
      "tarih": "2026-12-16T07:36+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.mynet.com/egitim/17-aralik-2026-bugun-5-ilde-kar-tatili-valilikler-duyurdu-170100316740",
+     "baslik": "17 Aralık 2026 bugün 5 ilde kar tatili! Valilikler duyurdu",
+     "tarih": "2026-12-16T12:15+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T21:49+03:00",
-   "guncelleme": "2026-12-17T02:39+03:00",
-   "surum": 8,
+   "guncelleme": "2026-12-17T07:28+03:00",
+   "surum": 9,
    "bildirim": {
-    "surum": 8
+    "surum": 9
    }
   },
   {
@@ -1893,13 +1899,19 @@
      "baslik": "Son Dakika... Birçok ilde eğitime kar tatili",
      "tarih": "2026-12-16T07:36+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.mynet.com/egitim/17-aralik-2026-bugun-5-ilde-kar-tatili-valilikler-duyurdu-170100316740",
+     "baslik": "17 Aralık 2026 bugün 5 ilde kar tatili! Valilikler duyurdu",
+     "tarih": "2026-12-16T12:15+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T22:44+03:00",
-   "guncelleme": "2026-12-17T02:39+03:00",
-   "surum": 10,
+   "guncelleme": "2026-12-17T07:28+03:00",
+   "surum": 11,
    "bildirim": {
-    "surum": 10
+    "surum": 11
    }
   },
   {
@@ -2013,11 +2025,17 @@
      "baslik": "Elazığ’da kar yağışı nedeniyle eğitime ara verildi",
      "tarih": "2026-12-16T09:46+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.mynet.com/egitim/17-aralik-2026-bugun-5-ilde-kar-tatili-valilikler-duyurdu-170100316740",
+     "baslik": "17 Aralık 2026 bugün 5 ilde kar tatili! Valilikler duyurdu",
+     "tarih": "2026-12-16T12:15+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-17T01:43+03:00",
-   "guncelleme": "2026-12-17T05:11+03:00",
-   "surum": 4,
+   "guncelleme": "2026-12-17T07:28+03:00",
+   "surum": 5,
    "bildirim": {
     "surum": 3
    }
