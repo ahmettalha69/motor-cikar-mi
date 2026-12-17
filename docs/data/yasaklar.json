@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T22:46+03:00",
+ "guncelleme": "2026-12-17T23:00+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1775,13 +1775,19 @@
      "baslik": "Merkez İlçede Taşımalı Eğitim Alan Öğrenciler ve Köy Okulları İçin Eğitime Bir Gün Ara Verildi",
      "tarih": "2026-12-17T21:51+03:00",
      "tur": "valilik"
+    },
+    {
+     "url": "https://www.tgrthaber.com/gundem/sivasta-egitime-ara-valilik-acikladi-cuma-gunu-tasimali-egitim-veren-okullar-tatil-e-3377831",
+     "baslik": "Sivas'ta eğitime ara! Valilik açıkladı: Cuma günü taşımalı eğitim veren okullar tatil edildi",
+     "tarih": "2026-12-17T03:21+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T22:44+03:00",
-   "guncelleme": "2026-12-17T21:51+03:00",
-   "surum": 12,
+   "guncelleme": "2026-12-17T23:00+03:00",
+   "surum": 13,
    "bildirim": {
-    "surum": 12
+    "surum": 13
    }
   },
   {
