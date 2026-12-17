@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T14:12+03:00",
+ "guncelleme": "2026-12-17T14:27+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1762,13 +1762,19 @@
      "baslik": "Valiliklerden peş peşe kar tatili kararı! 6 ilde okullar tatil edildi",
      "tarih": "2026-12-16T13:47+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/5-ilde-kar-ya%C4%9F%C4%B1%C5%9F%C4%B1-ve-buzlanma-nedeniyle-e%C4%9Fitime-ara-verildi/ar-AA2jIqJn",
+     "baslik": "5 ilde kar yağışı ve buzlanma nedeniyle eğitime ara verildi",
+     "tarih": "2026-12-16T19:55+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T22:44+03:00",
-   "guncelleme": "2026-12-17T09:04+03:00",
-   "surum": 10,
+   "guncelleme": "2026-12-17T14:27+03:00",
+   "surum": 11,
    "bildirim": {
-    "surum": 10
+    "surum": 11
    }
   },
   {
@@ -1861,13 +1867,19 @@
      "baslik": "Eğitime kar engeli! İşte okulların tatil edildiği iller",
      "tarih": "2026-12-16T14:26+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/5-ilde-kar-ya%C4%9F%C4%B1%C5%9F%C4%B1-ve-buzlanma-nedeniyle-e%C4%9Fitime-ara-verildi/ar-AA2jIqJn",
+     "baslik": "5 ilde kar yağışı ve buzlanma nedeniyle eğitime ara verildi",
+     "tarih": "2026-12-16T19:55+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T21:49+03:00",
-   "guncelleme": "2026-12-17T09:32+03:00",
-   "surum": 13,
+   "guncelleme": "2026-12-17T14:27+03:00",
+   "surum": 14,
    "bildirim": {
-    "surum": 13
+    "surum": 14
    }
   },
   {
@@ -1977,13 +1989,19 @@
      "baslik": "Okullar tatil edildi, köy yolları kapandı. İki ilde kar mesaisi",
      "tarih": "2026-12-16T15:07+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/5-ilde-kar-ya%C4%9F%C4%B1%C5%9F%C4%B1-ve-buzlanma-nedeniyle-e%C4%9Fitime-ara-verildi/ar-AA2jIqJn",
+     "baslik": "5 ilde kar yağışı ve buzlanma nedeniyle eğitime ara verildi",
+     "tarih": "2026-12-16T19:55+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T22:44+03:00",
-   "guncelleme": "2026-12-17T10:14+03:00",
-   "surum": 16,
+   "guncelleme": "2026-12-17T14:27+03:00",
+   "surum": 17,
    "bildirim": {
-    "surum": 16
+    "surum": 17
    }
   },
   {
