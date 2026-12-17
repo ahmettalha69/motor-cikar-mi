@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T08:51+03:00",
+ "guncelleme": "2026-12-17T09:04+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1756,13 +1756,19 @@
      "baslik": "Beş ilde eğitime kar engeli",
      "tarih": "2026-12-16T13:32+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/gundem/valiliklerden-pes-pese-kar-tatili-karari-6-ilde-okullar-tatil-edildi",
+     "baslik": "Valiliklerden peş peşe kar tatili kararı! 6 ilde okullar tatil edildi",
+     "tarih": "2026-12-16T13:47+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T22:44+03:00",
-   "guncelleme": "2026-12-17T08:37+03:00",
-   "surum": 9,
+   "guncelleme": "2026-12-17T09:04+03:00",
+   "surum": 10,
    "bildirim": {
-    "surum": 9
+    "surum": 10
    }
   },
   {
@@ -1843,13 +1849,19 @@
      "baslik": "Beş ilde eğitime kar engeli",
      "tarih": "2026-12-16T13:32+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/gundem/valiliklerden-pes-pese-kar-tatili-karari-6-ilde-okullar-tatil-edildi",
+     "baslik": "Valiliklerden peş peşe kar tatili kararı! 6 ilde okullar tatil edildi",
+     "tarih": "2026-12-16T13:47+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T21:49+03:00",
-   "guncelleme": "2026-12-17T08:37+03:00",
-   "surum": 11,
+   "guncelleme": "2026-12-17T09:04+03:00",
+   "surum": 12,
    "bildirim": {
-    "surum": 11
+    "surum": 12
    }
   },
   {
@@ -1941,13 +1953,19 @@
      "baslik": "Beş ilde eğitime kar engeli",
      "tarih": "2026-12-16T13:32+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/gundem/valiliklerden-pes-pese-kar-tatili-karari-6-ilde-okullar-tatil-edildi",
+     "baslik": "Valiliklerden peş peşe kar tatili kararı! 6 ilde okullar tatil edildi",
+     "tarih": "2026-12-16T13:47+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T22:44+03:00",
-   "guncelleme": "2026-12-17T08:37+03:00",
-   "surum": 13,
+   "guncelleme": "2026-12-17T09:04+03:00",
+   "surum": 14,
    "bildirim": {
-    "surum": 13
+    "surum": 14
    }
   },
   {
@@ -2073,11 +2091,17 @@
      "baslik": "Kar eğitimi vurdu: 6 ilde okullar tatil edildi!",
      "tarih": "2026-12-16T12:20+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/gundem/valiliklerden-pes-pese-kar-tatili-karari-6-ilde-okullar-tatil-edildi",
+     "baslik": "Valiliklerden peş peşe kar tatili kararı! 6 ilde okullar tatil edildi",
+     "tarih": "2026-12-16T13:47+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-17T01:43+03:00",
-   "guncelleme": "2026-12-17T08:10+03:00",
-   "surum": 6,
+   "guncelleme": "2026-12-17T09:04+03:00",
+   "surum": 7,
    "bildirim": {
     "surum": 3
    }
