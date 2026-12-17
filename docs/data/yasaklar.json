@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T23:00+03:00",
+ "guncelleme": "2026-12-17T23:13+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1781,13 +1781,19 @@
      "baslik": "Sivas'ta eğitime ara! Valilik açıkladı: Cuma günü taşımalı eğitim veren okullar tatil edildi",
      "tarih": "2026-12-17T03:21+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/sivas-ta-kar-nedeniyle-okullar-tatil-edildi-p390551",
+     "baslik": "Sivas’ta kar nedeniyle okullar tatil edildi",
+     "tarih": "2026-12-17T04:08+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T22:44+03:00",
-   "guncelleme": "2026-12-17T23:00+03:00",
-   "surum": 13,
+   "guncelleme": "2026-12-17T23:13+03:00",
+   "surum": 14,
    "bildirim": {
-    "surum": 13
+    "surum": 14
    }
   },
   {
