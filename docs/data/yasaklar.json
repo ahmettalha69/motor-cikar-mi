@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T13:03+03:00",
+ "guncelleme": "2026-12-18T13:17+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1793,13 +1793,19 @@
      "baslik": "Acil kodlu uyarı geldi. İki ilde okullar tatil edildi",
      "tarih": "2026-12-17T06:37+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.cumhuriyet.com.tr/turkiye/sivas-ta-tasimali-egitime-ve-koy-okullarinda-egitime-bir-gun-ara-verildi-2565868",
+     "baslik": "Sivas'ta taşımalı eğitime ve köy okullarında eğitime bir gün ara verildi",
+     "tarih": "2026-12-17T18:00+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-16T22:44+03:00",
-   "guncelleme": "2026-12-18T01:47+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-18T13:17+03:00",
+   "surum": 16,
    "bildirim": {
-    "surum": 15
+    "surum": 16
    }
   },
   {
