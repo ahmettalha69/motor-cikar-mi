@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T02:44+03:00",
+ "guncelleme": "2026-12-18T02:58+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1825,13 +1825,19 @@
      "baslik": "Valilik duyurdu! Elazığ’da taşımalı eğitime 1 gün ara",
      "tarih": "2026-12-17T17:54+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/valilik-duyurdu-elaz%C4%B1%C4%9F-da-ta%C5%9F%C4%B1mal%C4%B1-e%C4%9Fitime-1-g%C3%BCn-ara/ar-AA2jO3Xb",
+     "baslik": "Valilik duyurdu! Elazığ’da taşımalı eğitime 1 gün ara",
+     "tarih": "2026-12-17T17:54+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-18T02:02+03:00",
-   "guncelleme": "2026-12-18T02:16+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-18T02:58+03:00",
+   "surum": 3,
    "bildirim": {
-    "surum": 2
+    "surum": 3
    }
   },
   {
