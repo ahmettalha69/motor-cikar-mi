@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T08:44+03:00",
+ "guncelleme": "2026-12-18T08:58+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1811,7 +1811,7 @@
    ],
    "kapsam": "taşımalı eğitim",
    "dogrulandi": false,
-   "kesin": false,
+   "kesin": true,
    "ozet": "Valilik duyurdu! Elazığ’da taşımalı eğitime 1 gün ara",
    "kaynaklar": [
     {
@@ -1831,13 +1831,19 @@
      "baslik": "Valilik duyurdu! Elazığ’da taşımalı eğitime 1 gün ara",
      "tarih": "2026-12-17T17:54+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/elazig-da-tasimali-egitime-buzlanma-ve-don-engeli-p390613",
+     "baslik": "Elazığ’da taşımalı eğitime buzlanma ve don engeli",
+     "tarih": "2026-12-17T13:40+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-18T02:02+03:00",
-   "guncelleme": "2026-12-18T02:58+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-18T08:58+03:00",
+   "surum": 4,
    "bildirim": {
-    "surum": 3
+    "surum": 4
    }
   },
   {
