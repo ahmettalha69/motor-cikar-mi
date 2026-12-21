@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T22:36+03:00",
+ "guncelleme": "2026-12-21T22:50+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1696,11 +1696,11 @@
    "plaka": 65,
    "il": "Van",
    "gunler": [
-    "2026-12-21"
+    "2026-12-22"
    ],
-   "kapsam": "belirtilmedi",
+   "kapsam": "bazı ilçeler",
    "dogrulandi": false,
-   "kesin": false,
+   "kesin": true,
    "ozet": "Depremle sarsılan kentimizde bir ilçede daha okullar tatil",
    "kaynaklar": [
     {
@@ -1708,13 +1708,19 @@
      "baslik": "Depremle sarsılan kentimizde bir ilçede daha okullar tatil",
      "tarih": "2026-12-21T11:24+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.yenialanya.com/van-erciste-deprem-sonrasi-egitime-1-gun-ara-verildi",
+     "baslik": "Van Erciş'te deprem sonrası eğitime 1 gün ara verildi",
+     "tarih": "2026-12-21T03:09+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-21T20:44+03:00",
-   "guncelleme": "2026-12-21T20:44+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-21T22:50+03:00",
+   "surum": 2,
    "bildirim": {
-    "surum": 1
+    "surum": 2
    }
   },
   {
