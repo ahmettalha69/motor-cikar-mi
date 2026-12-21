@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T20:30+03:00",
+ "guncelleme": "2026-12-21T20:44+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1689,6 +1689,32 @@
    "surum": 3,
    "bildirim": {
     "surum": 3
+   }
+  },
+  {
+   "id": "65-tatil-2026-12-21",
+   "plaka": 65,
+   "il": "Van",
+   "gunler": [
+    "2026-12-21"
+   ],
+   "kapsam": "belirtilmedi",
+   "dogrulandi": false,
+   "kesin": false,
+   "ozet": "Depremle sarsılan kentimizde bir ilçede daha okullar tatil",
+   "kaynaklar": [
+    {
+     "url": "https://www.msn.com/tr-tr/news/other/depremle-sarsılan-kentimizde-bir-ilçede-daha-okullar-tatil/ar-AA2k3vvf",
+     "baslik": "Depremle sarsılan kentimizde bir ilçede daha okullar tatil",
+     "tarih": "2026-12-21T11:24+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-21T20:44+03:00",
+   "guncelleme": "2026-12-21T20:44+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
