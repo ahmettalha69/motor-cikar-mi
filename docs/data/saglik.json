@@ -2,234 +2,234 @@
  "valilik": {
   "6": {
    "il": "Ankara",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.ankara.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.ankara.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "2": {
    "il": "Adıyaman",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.adiyaman.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.adiyaman.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError("
   },
   "1": {
    "il": "Adana",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.adana.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.adana.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "5": {
    "il": "Amasya",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.amasya.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.amasya.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "4": {
    "il": "Ağrı",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.agri.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.agri.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSLE"
   },
   "3": {
    "il": "Afyonkarahisar",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.afyonkarahisar.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.afyonkarahisar.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSL"
   },
   "7": {
    "il": "Antalya",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.antalya.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.antalya.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "12": {
    "il": "Bingöl",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.bingol.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.bingol.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "11": {
    "il": "Bilecik",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.bilecik.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.bilecik.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "10": {
    "il": "Balıkesir",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.balikesir.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.balikesir.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError"
   },
   "9": {
    "il": "Aydın",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.aydin.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.aydin.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "16": {
    "il": "Bursa",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.bursa.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.bursa.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "13": {
    "il": "Bitlis",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.bitlis.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.bitlis.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "8": {
    "il": "Artvin",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.artvin.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.artvin.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "18": {
    "il": "Çankırı",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.cankiri.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.cankiri.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "14": {
    "il": "Bolu",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.bolu.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.bolu.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSLE"
   },
   "20": {
    "il": "Denizli",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.denizli.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.denizli.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "23": {
    "il": "Elazığ",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.elazig.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.elazig.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "22": {
    "il": "Edirne",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.edirne.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.edirne.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "17": {
    "il": "Çanakkale",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.canakkale.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.canakkale.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError"
   },
   "15": {
    "il": "Burdur",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.burdur.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.burdur.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "25": {
    "il": "Erzurum",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.erzurum.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.erzurum.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "26": {
    "il": "Eskişehir",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.eskisehir.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.eskisehir.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError"
   },
   "19": {
    "il": "Çorum",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.corum.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.corum.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "21": {
    "il": "Diyarbakır",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.diyarbakir.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.diyarbakir.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLErro"
   },
   "28": {
    "il": "Giresun",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.giresun.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.giresun.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "27": {
    "il": "Gaziantep",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.gaziantep.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.gaziantep.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError"
   },
   "24": {
    "il": "Erzincan",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.erzincan.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.erzincan.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError("
   },
   "31": {
    "il": "Hatay",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.hatay.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.hatay.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "33": {
    "il": "Mersin",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.mersin.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.mersin.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "36": {
    "il": "Kars",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.kars.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.kars.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSLE"
   },
   "32": {
    "il": "Isparta",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.isparta.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.isparta.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "35": {
    "il": "İzmir",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.izmir.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.izmir.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "34": {
    "il": "İstanbul",
@@ -238,339 +238,339 @@
   },
   "30": {
    "il": "Hakkari",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.hakkari.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.hakkari.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "29": {
    "il": "Gümüşhane",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.gumushane.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.gumushane.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError"
   },
   "37": {
    "il": "Kastamonu",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.kastamonu.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.kastamonu.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError"
   },
   "42": {
    "il": "Konya",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.konya.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.konya.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "43": {
    "il": "Kütahya",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.kutahya.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.kutahya.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "48": {
    "il": "Muğla",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.mugla.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.mugla.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "45": {
    "il": "Manisa",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.manisa.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.manisa.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "38": {
    "il": "Kayseri",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.kayseri.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.kayseri.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "47": {
    "il": "Mardin",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.mardin.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.mardin.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "39": {
    "il": "Kırklareli",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.kirklareli.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.kirklareli.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLErro"
   },
   "46": {
    "il": "Kahramanmaraş",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.kahramanmaras.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.kahramanmaras.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLE"
   },
   "40": {
    "il": "Kırşehir",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.kirsehir.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.kirsehir.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError("
   },
   "49": {
    "il": "Muş",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.mus.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.mus.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSLEr"
   },
   "41": {
    "il": "Kocaeli",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.kocaeli.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.kocaeli.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "52": {
    "il": "Ordu",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.ordu.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.ordu.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSLE"
   },
   "50": {
    "il": "Nevşehir",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.nevsehir.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.nevsehir.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError("
   },
   "51": {
    "il": "Niğde",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.nigde.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.nigde.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "54": {
    "il": "Sakarya",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.sakarya.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.sakarya.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "56": {
    "il": "Siirt",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.siirt.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.siirt.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "44": {
    "il": "Malatya",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.malatya.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.malatya.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "59": {
    "il": "Tekirdağ",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.tekirdag.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.tekirdag.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError("
   },
   "58": {
    "il": "Sivas",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.sivas.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.sivas.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "57": {
    "il": "Sinop",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.sinop.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.sinop.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "60": {
    "il": "Tokat",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.tokat.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.tokat.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "62": {
    "il": "Tunceli",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.tunceli.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.tunceli.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "55": {
    "il": "Samsun",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.samsun.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.samsun.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "64": {
    "il": "Uşak",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.usak.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.usak.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSLE"
   },
   "65": {
    "il": "Van",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.van.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.van.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSLEr"
   },
   "61": {
    "il": "Trabzon",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.trabzon.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.trabzon.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "67": {
    "il": "Zonguldak",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.zonguldak.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.zonguldak.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError"
   },
   "68": {
    "il": "Aksaray",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.aksaray.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.aksaray.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "53": {
    "il": "Rize",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.rize.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.rize.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSLE"
   },
   "63": {
    "il": "Şanlıurfa",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.sanliurfa.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.sanliurfa.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError"
   },
   "71": {
    "il": "Kırıkkale",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.kirikkale.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.kirikkale.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError"
   },
   "70": {
    "il": "Karaman",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.karaman.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.karaman.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "72": {
    "il": "Batman",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.batman.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.batman.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "78": {
    "il": "Karabük",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.karabuk.gov.tr",
-   "hata": null
+   "hata": "/haberler: ConnectTimeout: HTTPSConnectionPool(host='www.karabuk.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by ConnectTim"
   },
   "69": {
    "il": "Bayburt",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.bayburt.gov.tr",
-   "hata": null
+   "hata": "/haberler: ConnectTimeout: HTTPSConnectionPool(host='www.bayburt.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by ConnectTim"
   },
   "74": {
    "il": "Bartın",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.bartin.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.bartin.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "73": {
    "il": "Şırnak",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.sirnak.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.sirnak.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "66": {
    "il": "Yozgat",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.yozgat.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.yozgat.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SS"
   },
   "80": {
    "il": "Osmaniye",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.osmaniye.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.osmaniye.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError("
   },
   "75": {
    "il": "Ardahan",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.ardahan.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.ardahan.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(S"
   },
   "76": {
    "il": "Iğdır",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.igdir.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.igdir.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "81": {
    "il": "Düzce",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.duzce.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.duzce.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   },
   "77": {
    "il": "Yalova",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.yalova.gov.tr",
-   "hata": null
+   "hata": "/haberler: ConnectTimeout: HTTPSConnectionPool(host='www.yalova.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by ConnectTime"
   },
   "79": {
    "il": "Kilis",
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-21T15:12+03:00",
    "adres": "https://www.kilis.gov.tr",
-   "hata": null
+   "hata": "/haberler: SSLError: HTTPSConnectionPool(host='www.kilis.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by SSLError(SSL"
   }
  },
  "haber": {
   "ok": true,
-  "son": "2026-12-21T15:12+03:00"
+  "son": "2026-12-21T15:26+03:00"
  },
- "son_tarama": "2026-12-21T15:12+03:00",
- "okunan": 80,
+ "son_tarama": "2026-12-21T15:26+03:00",
+ "okunan": 0,
  "toplam": 81
 }
