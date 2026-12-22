@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T20:49+03:00",
+ "guncelleme": "2026-12-22T21:03+03:00",
  "kayitlar": [
   {
    "id": "23-202612110000",
@@ -1714,13 +1714,19 @@
      "baslik": "Van Erciş'te deprem sonrası eğitime 1 gün ara verildi",
      "tarih": "2026-12-21T03:09+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/bakan-%C3%A7ift%C3%A7i-valili%C4%9Fe-van-daki-deprem-sonras%C4%B1-10-milyon-tl-acil-yard%C4%B1m-%C3%B6dene%C4%9Fi-aktar%C4%B1ld%C4%B1-iki-il%C3%A7ede-e%C4%9Fitime-ara-verildi/ar-AA2k8J8P",
+     "baslik": "Bakan Çiftçi: Valiliğe, Van'daki deprem sonrası 10 milyon TL acil yardım ödeneği aktarıldı; iki ilçede eğitime ara verildi",
+     "tarih": "2026-12-22T00:08+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-21T20:44+03:00",
-   "guncelleme": "2026-12-21T22:50+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-22T21:03+03:00",
+   "surum": 3,
    "bildirim": {
-    "surum": 2
+    "surum": 3
    }
   },
   {
