@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T13:54+03:00",
+ "guncelleme": "2026-12-25T14:08+03:00",
  "kayitlar": [
   {
    "id": "57-202612251330",
@@ -29,6 +29,38 @@
    "surum": 1,
    "bildirim": {
     "yeni": true,
+    "surum": 1
+   }
+  },
+  {
+   "id": "57-202612241839",
+   "plaka": 57,
+   "il": "Sinop",
+   "baslangic": "2026-12-24T18:39+03:00",
+   "bitis": "2026-12-24T20:00+03:00",
+   "bitis_turu": "saat",
+   "kapsam": [
+    "motokurye",
+    "motosiklet"
+   ],
+   "dogrulandi": false,
+   "kesin": true,
+   "son_teyit": "2026-12-24T18:39+03:00",
+   "ozet": "Sinop'ta motosiklet ve motokuryelere trafik yasağı",
+   "kaynaklar": [
+    {
+     "url": "https://www.hedefhalk.com/sinopta-motosiklet-ve-motokuryelere-trafik-yasagi",
+     "baslik": "Sinop'ta motosiklet ve motokuryelere trafik yasağı",
+     "tarih": "2026-12-24T18:39+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-25T14:08+03:00",
+   "guncelleme": "2026-12-25T14:08+03:00",
+   "surum": 1,
+   "bildirim": {
+    "yeni": true,
+    "bitti": true,
     "surum": 1
    }
   },
