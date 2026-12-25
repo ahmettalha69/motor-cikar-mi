@@ -1,6 +1,37 @@
 {
- "guncelleme": "2026-12-25T12:42+03:00",
+ "guncelleme": "2026-12-25T12:57+03:00",
  "kayitlar": [
+  {
+   "id": "57-202612251330",
+   "plaka": 57,
+   "il": "Sinop",
+   "baslangic": "2026-12-25T13:30+03:00",
+   "bitis": "2026-12-25T20:00+03:00",
+   "bitis_turu": "saat",
+   "kapsam": [
+    "motokurye",
+    "motosiklet"
+   ],
+   "dogrulandi": false,
+   "kesin": true,
+   "son_teyit": "2026-12-24T17:31+03:00",
+   "ozet": "Sinop’ta motosikletlerin trafiğe çıkışına kısıtlama getirildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.vitrinhaber.com/sinopta-motosikletlerin-trafige-cikisina-kisitlama-getirildi",
+     "baslik": "Sinop’ta motosikletlerin trafiğe çıkışına kısıtlama getirildi",
+     "tarih": "2026-12-24T17:31+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-25T12:57+03:00",
+   "guncelleme": "2026-12-25T12:57+03:00",
+   "surum": 1,
+   "bildirim": {
+    "yeni": true,
+    "surum": 1
+   }
+  },
   {
    "id": "23-202612110000",
    "plaka": 23,
