@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T21:27+03:00",
+ "guncelleme": "2026-12-26T21:40+03:00",
  "kayitlar": [
   {
    "id": "57-202612251330",
@@ -1760,7 +1760,10 @@
    "plaka": 65,
    "il": "Van",
    "gunler": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "kapsam": "bazı ilçeler",
    "dogrulandi": false,
@@ -1772,13 +1775,25 @@
      "baslik": "Van'da deprem sonrası eğitime 4 gün ara! Hasarlı yapı sayısı açıklandı",
      "tarih": "2026-12-26T01:28+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://ilketv.com.tr/iki-deprem-yasanmisti-vanin-muradiye-ilcesinde-egitime-4-gun-ara-verildi/",
+     "baslik": "İki deprem yaşanmıştı: Van’ın Muradiye ilçesinde eğitime 4 gün ara verildi",
+     "tarih": "2026-12-26T02:09+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.mavikocaeli.com.tr/egitime-4-gun-ara-verildi/262494/",
+     "baslik": "Eğitime 4 gün ara verildi",
+     "tarih": "2026-12-26T02:33+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-26T20:44+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-26T21:40+03:00",
+   "surum": 3,
    "bildirim": {
-    "surum": 1
+    "surum": 3
    }
   },
   {
