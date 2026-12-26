@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T20:30+03:00",
+ "guncelleme": "2026-12-26T20:44+03:00",
  "kayitlar": [
   {
    "id": "57-202612251330",
@@ -1753,6 +1753,32 @@
    "surum": 3,
    "bildirim": {
     "surum": 3
+   }
+  },
+  {
+   "id": "65-tatil-2026-12-31",
+   "plaka": 65,
+   "il": "Van",
+   "gunler": [
+    "2026-12-31"
+   ],
+   "kapsam": "bazı ilçeler",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Van'da deprem sonrası eğitime 4 gün ara! Hasarlı yapı sayısı açıklandı",
+   "kaynaklar": [
+    {
+     "url": "https://www.turkiyegazetesi.com.tr/gundem/vanda-deprem-sonrasi-egitime-4-gun-ara-hasarli-yapi-sayisi-aciklandi-1838580",
+     "baslik": "Van'da deprem sonrası eğitime 4 gün ara! Hasarlı yapı sayısı açıklandı",
+     "tarih": "2026-12-26T01:28+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-26T20:44+03:00",
+   "guncelleme": "2026-12-26T20:44+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
