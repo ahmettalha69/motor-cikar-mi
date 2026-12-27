@@ -1,39 +1,50 @@
 {
- "guncelleme": "2026-12-27T16:58+03:00",
+ "guncelleme": "2026-12-27T17:11+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
    "plaka": 32,
    "il": "Isparta",
-   "baslangic": "2026-12-26T21:54+03:00",
-   "bitis": "2026-12-27T15:54+03:00",
-   "bitis_turu": "belirtilmemis",
+   "baslangic": "2026-12-27T17:00+03:00",
+   "bitis": "2026-12-28T08:00+03:00",
+   "bitis_turu": "saat",
    "kapsam": [
     "motokurye",
     "motosiklet",
     "scooter"
    ],
    "dogrulandi": false,
-   "kesin": false,
-   "son_teyit": "2026-12-26T21:54+03:00",
-   "ozet": "Valilik açıkladı: Motosiklet ve motokuryeler trafiğe çıkamayacak",
+   "kesin": true,
+   "son_teyit": "2026-12-26T21:58+03:00",
+   "ozet": "Isparta’da kuryelere yağış yasağı!",
    "kaynaklar": [
     {
      "url": "https://halktv.com.tr/turkiye/valilik-acikladi-motosiklet-ve-motokuryeler-trafige-cikamayacak-1066991h",
      "baslik": "Valilik açıkladı: Motosiklet ve motokuryeler trafiğe çıkamayacak",
      "tarih": "2026-12-26T21:54+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haber32.com.tr/ispartada-kuryelere-yagis-yasagi",
+     "baslik": "Isparta’da kuryelere yağış yasağı!",
+     "tarih": "2026-12-26T21:56+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.aksam.com.tr/guncel/ispartada-elektrikli-skuter-ve-motosikletlerin-trafige-cikisi-yasaklandi/haber-1725790",
+     "baslik": "Isparta'da elektrikli skuter ve motosikletlerin trafiğe çıkışı yasaklandı",
+     "tarih": "2026-12-26T21:58+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T16:58+03:00",
-   "guncelleme": "2026-12-27T16:58+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-27T17:11+03:00",
+   "surum": 4,
    "bildirim": {
     "yeni": true,
     "bitti": true,
-    "surum": 2
-   },
-   "kapanis": "Valilikten teyit gelmedi, süre doldu"
+    "surum": 4
+   }
   },
   {
    "id": "57-202612251330",
