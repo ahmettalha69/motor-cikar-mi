@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T13:45+03:00",
+ "guncelleme": "2026-12-27T13:59+03:00",
  "kayitlar": [
   {
    "id": "57-202612251330",
@@ -1811,13 +1811,19 @@
      "baslik": "Muradiye'de deprem sonrası eğitime 4 gün daha ara verildi: 7 mahallede konteyner kentler kuruluyor!",
      "tarih": "2026-12-26T04:25+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberaktuel.com/muradiyede-egitime-1-haftalik-ara-verildi-3552389",
+     "baslik": "Muradiye’de Eğitime 1 Haftalık Ara Verildi",
+     "tarih": "2026-12-27T03:50+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-27T00:02+03:00",
-   "surum": 7,
+   "guncelleme": "2026-12-27T13:59+03:00",
+   "surum": 8,
    "bildirim": {
-    "surum": 7
+    "surum": 8
    }
   },
   {
