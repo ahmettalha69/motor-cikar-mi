@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T18:06+03:00",
+ "guncelleme": "2026-12-27T18:20+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -47,15 +47,21 @@
      "baslik": "Isparta'da elektrikli skuter ve motosikletlerin trafiğe çıkışı yasaklandı",
      "tarih": "2026-12-26T22:07+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/yerel-haberler/isparta/ispartada-elektrikli-skuter-ve-motosikletlerin-43428859",
+     "baslik": "Isparta'da elektrikli skuter ve motosikletlerin trafiğe çıkışı yasaklandı",
+     "tarih": "2026-12-26T22:07+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T16:58+03:00",
-   "guncelleme": "2026-12-27T17:52+03:00",
-   "surum": 6,
+   "guncelleme": "2026-12-27T18:20+03:00",
+   "surum": 7,
    "bildirim": {
     "yeni": true,
     "bitti": true,
-    "surum": 6
+    "surum": 7
    }
   },
   {
