@@ -1,6 +1,40 @@
 {
- "guncelleme": "2026-12-27T16:44+03:00",
+ "guncelleme": "2026-12-27T16:58+03:00",
  "kayitlar": [
+  {
+   "id": "32-202612262154",
+   "plaka": 32,
+   "il": "Isparta",
+   "baslangic": "2026-12-26T21:54+03:00",
+   "bitis": "2026-12-27T15:54+03:00",
+   "bitis_turu": "belirtilmemis",
+   "kapsam": [
+    "motokurye",
+    "motosiklet",
+    "scooter"
+   ],
+   "dogrulandi": false,
+   "kesin": false,
+   "son_teyit": "2026-12-26T21:54+03:00",
+   "ozet": "Valilik açıkladı: Motosiklet ve motokuryeler trafiğe çıkamayacak",
+   "kaynaklar": [
+    {
+     "url": "https://halktv.com.tr/turkiye/valilik-acikladi-motosiklet-ve-motokuryeler-trafige-cikamayacak-1066991h",
+     "baslik": "Valilik açıkladı: Motosiklet ve motokuryeler trafiğe çıkamayacak",
+     "tarih": "2026-12-26T21:54+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-27T16:58+03:00",
+   "guncelleme": "2026-12-27T16:58+03:00",
+   "surum": 2,
+   "bildirim": {
+    "yeni": true,
+    "bitti": true,
+    "surum": 2
+   },
+   "kapanis": "Valilikten teyit gelmedi, süre doldu"
+  },
   {
    "id": "57-202612251330",
    "plaka": 57,
