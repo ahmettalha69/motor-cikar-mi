@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T00:35+03:00",
+ "guncelleme": "2026-12-28T00:48+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -1978,13 +1978,19 @@
      "baslik": "28 Aralık Pazartesi günü Konya’nın 3 ilçesinde okullar tatil edildi!",
      "tarih": "2026-12-27T02:23+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/egitime-kar-engeli-5-ilcede-okullar-tatil-p394179",
+     "baslik": "Eğitime kar engeli: 5 ilçede okullar tatil",
+     "tarih": "2026-12-27T05:39+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:00+03:00",
-   "guncelleme": "2026-12-27T23:53+03:00",
-   "surum": 10,
+   "guncelleme": "2026-12-28T00:48+03:00",
+   "surum": 11,
    "bildirim": {
-    "surum": 10
+    "surum": 11
    }
   },
   {
@@ -2016,13 +2022,19 @@
      "baslik": "Son dakika kar tatili! Isparta ve Konya'da okullar tatil edildi: İşte eğitime ara verilen yerler",
      "tarih": "2026-12-27T03:39+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/egitime-kar-engeli-5-ilcede-okullar-tatil-p394179",
+     "baslik": "Eğitime kar engeli: 5 ilçede okullar tatil",
+     "tarih": "2026-12-27T05:39+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:14+03:00",
-   "guncelleme": "2026-12-27T23:39+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-28T00:48+03:00",
+   "surum": 4,
    "bildirim": {
-    "surum": 3
+    "surum": 4
    }
   },
   {
