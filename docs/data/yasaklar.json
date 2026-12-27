@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T01:02+03:00",
+ "guncelleme": "2026-12-28T01:16+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -1984,13 +1984,19 @@
      "baslik": "Eğitime kar engeli: 5 ilçede okullar tatil",
      "tarih": "2026-12-27T05:39+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.odatv.com/guncel/kar-yagisi-nedeniyle-bazi-il-ve-ilcelerde-okullar-tatil-edildi-28-aralik-pazartesi-okullarin-tatil-oldugu-il-ve-ilceler-120177090",
+     "baslik": "Kar yağışı nedeniyle bazı il ve ilçelerde okullar tatil edildi",
+     "tarih": "2026-12-27T06:04+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:00+03:00",
-   "guncelleme": "2026-12-28T00:48+03:00",
-   "surum": 11,
+   "guncelleme": "2026-12-28T01:16+03:00",
+   "surum": 12,
    "bildirim": {
-    "surum": 11
+    "surum": 12
    }
   },
   {
@@ -2028,13 +2034,19 @@
      "baslik": "Eğitime kar engeli: 5 ilçede okullar tatil",
      "tarih": "2026-12-27T05:39+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.odatv.com/guncel/kar-yagisi-nedeniyle-bazi-il-ve-ilcelerde-okullar-tatil-edildi-28-aralik-pazartesi-okullarin-tatil-oldugu-il-ve-ilceler-120177090",
+     "baslik": "Kar yağışı nedeniyle bazı il ve ilçelerde okullar tatil edildi",
+     "tarih": "2026-12-27T06:04+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:14+03:00",
-   "guncelleme": "2026-12-28T00:48+03:00",
-   "surum": 4,
+   "guncelleme": "2026-12-28T01:16+03:00",
+   "surum": 5,
    "bildirim": {
-    "surum": 4
+    "surum": 5
    }
   },
   {
