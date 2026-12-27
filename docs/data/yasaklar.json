@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T01:57+03:00",
+ "guncelleme": "2026-12-28T02:11+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -1990,13 +1990,19 @@
      "baslik": "Kar yağışı nedeniyle bazı il ve ilçelerde okullar tatil edildi",
      "tarih": "2026-12-27T06:04+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.elipshaber.com/isparta-ve-konyanin-bazi-ilcelerinde-okullar-bir-gun-tatil-edildi",
+     "baslik": "Isparta ve Konya'nın bazı ilçelerinde okullar bir gün tatil edildi",
+     "tarih": "2026-12-27T18:04+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:00+03:00",
-   "guncelleme": "2026-12-28T01:16+03:00",
-   "surum": 12,
+   "guncelleme": "2026-12-28T02:11+03:00",
+   "surum": 13,
    "bildirim": {
-    "surum": 12
+    "surum": 13
    }
   },
   {
@@ -2040,13 +2046,19 @@
      "baslik": "Kar yağışı nedeniyle bazı il ve ilçelerde okullar tatil edildi",
      "tarih": "2026-12-27T06:04+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.elipshaber.com/isparta-ve-konyanin-bazi-ilcelerinde-okullar-bir-gun-tatil-edildi",
+     "baslik": "Isparta ve Konya'nın bazı ilçelerinde okullar bir gün tatil edildi",
+     "tarih": "2026-12-27T18:04+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:14+03:00",
-   "guncelleme": "2026-12-28T01:16+03:00",
-   "surum": 5,
+   "guncelleme": "2026-12-28T02:11+03:00",
+   "surum": 6,
    "bildirim": {
-    "surum": 5
+    "surum": 6
    }
   },
   {
