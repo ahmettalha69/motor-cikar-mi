@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T22:00+03:00",
+ "guncelleme": "2026-12-27T22:14+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -1906,11 +1906,11 @@
    "plaka": 42,
    "il": "Konya",
    "gunler": [
-    "2026-12-27"
+    "2026-12-28"
    ],
    "kapsam": "bazı ilçeler",
    "dogrulandi": false,
-   "kesin": false,
+   "kesin": true,
    "ozet": "Konya’nın bir ilçesinde okullar tatil edildi",
    "kaynaklar": [
     {
@@ -1918,10 +1918,48 @@
      "baslik": "Konya’nın bir ilçesinde okullar tatil edildi",
      "tarih": "2026-12-27T02:47+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://haberdairesi.com/konya/konyanin-bir-ilcesinde-egitime-kar-engeli-okullar-tatil-edildi-200346h",
+     "baslik": "Konya’nın bir ilçesinde eğitime kar engeli! Okullar tatil edildi",
+     "tarih": "2026-12-27T02:45+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.konyaninsesi.com.tr/konya-nin-o-ilcesi-nde-okullar-28-aralik-pazartesi-icin-tatil-edildi/194629/",
+     "baslik": "Konya''nın O İlçesi'nde Okullar 28 Aralık Pazartesi İçin Tatil Edildi",
+     "tarih": "2026-12-27T02:56+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:00+03:00",
-   "guncelleme": "2026-12-27T22:00+03:00",
+   "guncelleme": "2026-12-27T22:14+03:00",
+   "surum": 3,
+   "bildirim": {
+    "surum": 3
+   }
+  },
+  {
+   "id": "32-tatil-2026-12-28",
+   "plaka": 32,
+   "il": "Isparta",
+   "gunler": [
+    "2026-12-28"
+   ],
+   "kapsam": "bazı ilçeler",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Yoğun kar yağışı eğitimi durdurdu! İki köyde okullar tatil edildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.turkiyegazetesi.com.tr/gundem/yogun-kar-yagisi-egitimi-durdurdu-iki-koyde-okullar-tatil-edildi-1838769",
+     "baslik": "Yoğun kar yağışı eğitimi durdurdu! İki köyde okullar tatil edildi",
+     "tarih": "2026-12-27T02:57+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-27T22:14+03:00",
+   "guncelleme": "2026-12-27T22:14+03:00",
    "surum": 1,
    "bildirim": {
     "surum": 1
