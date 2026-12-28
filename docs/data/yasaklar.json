@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T03:33+03:00",
+ "guncelleme": "2026-12-28T03:47+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -1996,13 +1996,19 @@
      "baslik": "Isparta ve Konya'nın bazı ilçelerinde okullar bir gün tatil edildi",
      "tarih": "2026-12-27T18:04+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.urfanatik.com/28-aralik-pazartesi-gunu-okullarin-tatil-edildigi-ilceler-aciklandi",
+     "baslik": "28 Aralık Pazartesi günü okulların tatil edildiği ilçeler açıklandı",
+     "tarih": "2026-12-27T08:22+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:00+03:00",
-   "guncelleme": "2026-12-28T02:11+03:00",
-   "surum": 13,
+   "guncelleme": "2026-12-28T03:47+03:00",
+   "surum": 14,
    "bildirim": {
-    "surum": 13
+    "surum": 14
    }
   },
   {
@@ -2052,13 +2058,19 @@
      "baslik": "Isparta ve Konya'nın bazı ilçelerinde okullar bir gün tatil edildi",
      "tarih": "2026-12-27T18:04+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.urfanatik.com/28-aralik-pazartesi-gunu-okullarin-tatil-edildigi-ilceler-aciklandi",
+     "baslik": "28 Aralık Pazartesi günü okulların tatil edildiği ilçeler açıklandı",
+     "tarih": "2026-12-27T08:22+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:14+03:00",
-   "guncelleme": "2026-12-28T02:11+03:00",
-   "surum": 6,
+   "guncelleme": "2026-12-28T03:47+03:00",
+   "surum": 7,
    "bildirim": {
-    "surum": 6
+    "surum": 7
    }
   },
   {
