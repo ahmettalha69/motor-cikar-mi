@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T22:42+03:00",
+ "guncelleme": "2026-12-28T22:56+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2168,13 +2168,43 @@
      "baslik": "Hakkari ve Yüksekova'da kar nedeniyle eğitime 1 gün ara; RAM'ler de kapalı",
      "tarih": "2026-12-28T13:58+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.posta.com.tr/gundem/hakkari-ve-yuksekovada-egitime-kar-engeli-okullar-tatil-edildi-3081724",
+     "baslik": "Hakkari ve Yüksekova’da eğitime kar engeli…. Okullar tatil edildi",
+     "tarih": "2026-12-28T03:17+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.elipshaber.com/hakkari-merkez-ve-yuksekovada-okullar-tatil-edildi",
+     "baslik": "Hakkari Merkez ve Yüksekova'da okullar tatil edildi",
+     "tarih": "2026-12-28T03:19+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberkenti.com/hakkari-okullar-tatil-merkez-ve-yuksekovada-egitime-ara",
+     "baslik": "Hakkâri okullar tatil: Merkez ve Yüksekova'da eğitime ara",
+     "tarih": "2026-12-28T03:26+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.star.com.tr/guncel/hakkaride-olumsuz-hava-kosullari-nedeniyle-okullar-tatil-edildi-haber-2062990/",
+     "baslik": "Hakkari'de olumsuz hava koşulları nedeniyle okullar tatil edildi",
+     "tarih": "2026-12-28T03:51+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.milliyet.com.tr/gundem/valilik-duyurdu-hakkaride-kar-tatili-7832028",
+     "baslik": "Valilik duyurdu! Hakkari'de kar tatili",
+     "tarih": "2026-12-28T14:48+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-28T22:42+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-28T22:56+03:00",
+   "surum": 20,
    "bildirim": {
-    "surum": 15
+    "surum": 20
    }
   },
   {
