@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T23:38+03:00",
+ "guncelleme": "2026-12-28T23:51+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2258,13 +2258,25 @@
      "baslik": "Valilik sosyal medyadan ilan etti: Okullar tatil edildi",
      "tarih": "2026-12-28T04:24+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.benguturk.com/yerel-haberler/hakkaride-kar-yagisi-nedeniyle-egitime-1-gun-ara-verildi-294478h",
+     "baslik": "Hakkari'de kar yağışı nedeniyle eğitime 1 gün ara verildi",
+     "tarih": "2026-12-28T04:25+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.istiklal.com.tr/genel/hakkaride-egitime-1-gun-ara-verildi-1114333h",
+     "baslik": "Hakkari'de eğitime 1 gün ara verildi",
+     "tarih": "2026-12-28T04:42+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-28T23:38+03:00",
-   "surum": 30,
+   "guncelleme": "2026-12-28T23:51+03:00",
+   "surum": 32,
    "bildirim": {
-    "surum": 30
+    "surum": 32
    }
   },
   {
