@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T09:49+03:00",
+ "guncelleme": "2026-12-28T10:03+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -1913,7 +1913,8 @@
    "il": "Konya",
    "gunler": [
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-31"
    ],
    "kapsam": "bazı ilçeler",
    "dogrulandi": false,
@@ -2027,13 +2028,25 @@
      "baslik": "Konya'nın 3 ilçesinde eğitime ara verildi",
      "tarih": "2026-12-27T19:00+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.elipshaber.com/kar-tatili-kararlari-pes-pese-geldi-farkli-bolgelerde-egitime-ara-verildi",
+     "baslik": "Kar tatili kararları peş peşe geldi: Farklı bölgelerde eğitime ara verildi!",
+     "tarih": "2026-12-27T14:39+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.karar.com/guncel-haberler/egitime-kar-molasi-3-ilce-ve-2-koyde-okullar-tatil-2093052",
+     "baslik": "Eğitime kar molası: 3 ilçe ve 2 köyde okullar tatil",
+     "tarih": "2026-12-27T15:01+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:00+03:00",
-   "guncelleme": "2026-12-28T08:27+03:00",
-   "surum": 18,
+   "guncelleme": "2026-12-28T10:03+03:00",
+   "surum": 20,
    "bildirim": {
-    "surum": 18
+    "surum": 20
    }
   },
   {
@@ -2144,13 +2157,19 @@
      "baslik": "Isparta’da kar yağışı nedeniyle bazı okullar tatil edildi",
      "tarih": "2026-12-27T14:23+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.karar.com/guncel-haberler/egitime-kar-molasi-3-ilce-ve-2-koyde-okullar-tatil-2093052",
+     "baslik": "Eğitime kar molası: 3 ilçe ve 2 köyde okullar tatil",
+     "tarih": "2026-12-27T15:01+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:14+03:00",
-   "guncelleme": "2026-12-28T09:49+03:00",
-   "surum": 16,
+   "guncelleme": "2026-12-28T10:03+03:00",
+   "surum": 17,
    "bildirim": {
-    "surum": 16
+    "surum": 17
    }
   },
   {
