@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T22:29+03:00",
+ "guncelleme": "2026-12-28T22:42+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2144,13 +2144,37 @@
      "baslik": "Hakkari ve Yüksekova’da eğitime kar engeli…. Okullar tatil edildi",
      "tarih": "2026-12-28T14:13+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.malatyaguncel.com/hakkari-de-yarin-egitime-ara-verildi-3130866h.htm",
+     "baslik": "Hakkari'de yarın eğitime ara verildi",
+     "tarih": "2026-12-28T03:00+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.turkiyegazetesi.com.tr/yasam/hakkaride-egitime-kar-engeli-valilik-duyurdu-iste-okullarin-tatil-edildigi-yerler-1838993",
+     "baslik": "Hakkari'de eğitime kar engeli! Valilik duyurdu, işte okulların tatil edildiği yerler",
+     "tarih": "2026-12-28T03:13+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/hakkari-merkez-ve-y%C3%BCksekova-da-okullarda-29-aral%C4%B1k-2026-da-e%C4%9Fitime-1-g%C3%BCn-ara-verildi/vi-AA2kum0l",
+     "baslik": "Hakkari merkez ve Yüksekova'da okullarda 29 Aralık 2026'da eğitime 1 gün ara verildi",
+     "tarih": "2026-12-28T13:57+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/finans/genel/hakkari-ve-y%C3%BCksekova-da-kar-nedeniyle-e%C4%9Fitime-1-g%C3%BCn-ara-ram-ler-de-kapal%C4%B1/vi-AA2kuDDw",
+     "baslik": "Hakkari ve Yüksekova'da kar nedeniyle eğitime 1 gün ara; RAM'ler de kapalı",
+     "tarih": "2026-12-28T13:58+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-28T22:29+03:00",
-   "surum": 11,
+   "guncelleme": "2026-12-28T22:42+03:00",
+   "surum": 15,
    "bildirim": {
-    "surum": 11
+    "surum": 15
    }
   },
   {
