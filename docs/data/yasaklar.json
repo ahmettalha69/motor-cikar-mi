@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T02:24+03:00",
+ "guncelleme": "2026-12-29T02:37+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2330,13 +2330,19 @@
      "baslik": "Yoğun kar yağışı etkisini artırdı! Bir ilde eğitime ara verildi",
      "tarih": "2026-12-28T04:14+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.medyatava.com.tr/yerel-haberler/hakkaride-egitime-kar-engeli-valilik-duyurdu-457389",
+     "baslik": "Hakkari'de eğitime kar engeli! Valilik duyurdu",
+     "tarih": "2026-12-28T18:39+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-29T02:09+03:00",
-   "surum": 42,
+   "guncelleme": "2026-12-29T02:37+03:00",
+   "surum": 43,
    "bildirim": {
-    "surum": 42
+    "surum": 43
    }
   },
   {
