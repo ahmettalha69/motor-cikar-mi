@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T08:13+03:00",
+ "guncelleme": "2026-12-28T08:27+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -1912,6 +1912,7 @@
    "plaka": 42,
    "il": "Konya",
    "gunler": [
+    "2026-12-27",
     "2026-12-28"
    ],
    "kapsam": "bazı ilçeler",
@@ -2020,13 +2021,19 @@
      "baslik": "Kar yağışı nedeniyle bazı ilçelerde okullar tatil edildi",
      "tarih": "2026-12-27T11:53+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.habername.com/haber-konyanin-3-ilcesinde-egitime-ara-verildi-307406.htm",
+     "baslik": "Konya'nın 3 ilçesinde eğitime ara verildi",
+     "tarih": "2026-12-27T19:00+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:00+03:00",
-   "guncelleme": "2026-12-28T07:02+03:00",
-   "surum": 17,
+   "guncelleme": "2026-12-28T08:27+03:00",
+   "surum": 18,
    "bildirim": {
-    "surum": 17
+    "surum": 18
    }
   },
   {
