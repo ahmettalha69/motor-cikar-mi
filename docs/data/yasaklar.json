@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T01:56+03:00",
+ "guncelleme": "2026-12-29T02:09+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2324,13 +2324,19 @@
      "baslik": "İki ilçede taşımalı eğitime kar engeli",
      "tarih": "2026-12-28T15:20+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.hurhaber.com/gundem-haberleri/yogun-kar-yagisi-etkisini-artirdi-bir-ilde-egitime-ara-verildi-526379",
+     "baslik": "Yoğun kar yağışı etkisini artırdı! Bir ilde eğitime ara verildi",
+     "tarih": "2026-12-28T04:14+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-29T01:14+03:00",
-   "surum": 41,
+   "guncelleme": "2026-12-29T02:09+03:00",
+   "surum": 42,
    "bildirim": {
-    "surum": 41
+    "surum": 42
    }
   },
   {
