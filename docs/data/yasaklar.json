@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T06:48+03:00",
+ "guncelleme": "2026-12-28T07:02+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2008,13 +2008,25 @@
      "baslik": "Konya’da kar tatili! O ilçede okullar tatil edildi",
      "tarih": "2026-12-27T18:26+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://heyhaber.com/kar-ve-buzlanma-nedeniyle-isparta-ve-konya-da-egitime-ara",
+     "baslik": "Kar ve buzlanma nedeniyle Isparta ve Konya'da eğitime ara",
+     "tarih": "2026-12-27T09:17+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://ilkha.com/guncel/kar-yagisi-nedeniyle-bazi-ilcelerde-okullar-tatil-edildi-585162",
+     "baslik": "Kar yağışı nedeniyle bazı ilçelerde okullar tatil edildi",
+     "tarih": "2026-12-27T11:53+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:00+03:00",
-   "guncelleme": "2026-12-28T05:25+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-28T07:02+03:00",
+   "surum": 17,
    "bildirim": {
-    "surum": 15
+    "surum": 17
    }
   },
   {
@@ -2070,13 +2082,25 @@
      "baslik": "28 Aralık Pazartesi günü okulların tatil edildiği ilçeler açıklandı",
      "tarih": "2026-12-27T08:22+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://heyhaber.com/kar-ve-buzlanma-nedeniyle-isparta-ve-konya-da-egitime-ara",
+     "baslik": "Kar ve buzlanma nedeniyle Isparta ve Konya'da eğitime ara",
+     "tarih": "2026-12-27T09:17+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://ilkha.com/guncel/kar-yagisi-nedeniyle-bazi-ilcelerde-okullar-tatil-edildi-585162",
+     "baslik": "Kar yağışı nedeniyle bazı ilçelerde okullar tatil edildi",
+     "tarih": "2026-12-27T11:53+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:14+03:00",
-   "guncelleme": "2026-12-28T03:47+03:00",
-   "surum": 7,
+   "guncelleme": "2026-12-28T07:02+03:00",
+   "surum": 9,
    "bildirim": {
-    "surum": 7
+    "surum": 9
    }
   },
   {
