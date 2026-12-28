@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T22:01+03:00",
+ "guncelleme": "2026-12-28T22:15+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2065,6 +2065,68 @@
    "surum": 23,
    "bildirim": {
     "surum": 23
+   }
+  },
+  {
+   "id": "30-tatil-2026-12-29",
+   "plaka": 30,
+   "il": "Hakkari",
+   "gunler": [
+    "2026-12-29"
+   ],
+   "kapsam": "il merkezi",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Kar nedeniyle Hakkari merkez ve Yüksekova'da okullar 1 gün tatil edildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.sondakika.com/egitim/haber-kar-nedeniyle-hakkari-merkez-ve-yuksekova-da-20570263/",
+     "baslik": "Kar nedeniyle Hakkari merkez ve Yüksekova'da okullar 1 gün tatil edildi",
+     "tarih": "2026-12-28T02:58+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/guncel/hakkari-merkez-ve-yuksekova-da-okullarda-29-aralik-20570261-haberi/",
+     "baslik": "Hakkari merkez ve Yüksekova'da okullarda 29 Aralık 2026'da eğitime 1 gün ara verildi",
+     "tarih": "2026-12-28T02:59+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/egitim/hakkari-valiligi-kar-nedeniyle-hakkari-merkez-ve-20570262-haberi/",
+     "baslik": "Hakkari Valiliği, kar nedeniyle Hakkari merkez ve Yüksekova'da eğitime 1 gün ara verdi",
+     "tarih": "2026-12-28T02:59+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://ilkha.com/guncel/hakkaride-yarin-egitime-ara-verildi-585344",
+     "baslik": "Hakkari'de yarın eğitime ara verildi",
+     "tarih": "2026-12-28T03:00+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.ensonhaber.com/hakkari-merkez-ve-yuksekovada-okullar-tatil-edildi-h1595144",
+     "baslik": "Hakkari Merkez ve Yüksekova'da okullar tatil edildi",
+     "tarih": "2026-12-28T03:04+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/hakkari-ve-yuksekova-da-okullara-kar-tatili-p394448",
+     "baslik": "Hakkari ve Yüksekova’da okullara kar tatili",
+     "tarih": "2026-12-28T02:59+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/haber/egitim/kar-yagisi-egitimi-durdurdu-hakkari-ve-yuksekovada-okullar-tatil/",
+     "baslik": "Kar yağışı eğitimi durdurdu! Hakkari ve Yüksekova’da okullar tatil",
+     "tarih": "2026-12-28T03:09+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-28T22:15+03:00",
+   "guncelleme": "2026-12-28T22:15+03:00",
+   "surum": 7,
+   "bildirim": {
+    "surum": 7
    }
   },
   {
