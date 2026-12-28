@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T00:05+03:00",
+ "guncelleme": "2026-12-29T00:19+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2276,13 +2276,25 @@
      "baslik": "Hakkari ve Van'da eğitime kar engeli. Bazı okullar tatil edildi",
      "tarih": "2026-12-28T14:13+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://gdhdijital.com/haber/iki-ilde-egitime-kar-engeli-tatil-edilen-ilceler-aciklandi-so76510jqa",
+     "baslik": "İki ilde eğitime kar engeli! Tatil edilen ilçeler açıklandı",
+     "tarih": "2026-12-28T16:07+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/gundem/hakkari-ve-y%C3%BCksekova-da-e%C4%9Fitime-kar-engeli-okullar-tatil-edildi/ar-AA2kuSpO",
+     "baslik": "Hakkari ve Yüksekova’da eğitime kar engeli…. Okullar tatil edildi",
+     "tarih": "2026-12-28T14:13+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-29T00:05+03:00",
-   "surum": 33,
+   "guncelleme": "2026-12-29T00:19+03:00",
+   "surum": 35,
    "bildirim": {
-    "surum": 33
+    "surum": 35
    }
   },
   {
