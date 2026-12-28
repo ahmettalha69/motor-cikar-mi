@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T22:56+03:00",
+ "guncelleme": "2026-12-28T23:10+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2198,13 +2198,31 @@
      "baslik": "Valilik duyurdu! Hakkari'de kar tatili",
      "tarih": "2026-12-28T14:48+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/guncel/haber-hakkari-ve-yuksekova-da-kar-nedeniyle-egitime-1-20570264/",
+     "baslik": "Hakkari ve Yüksekova'da kar nedeniyle eğitime 1 gün ara; RAM'ler de kapalı",
+     "tarih": "2026-12-28T02:58+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/egitim/hakk%C3%A2ri-merkez-ve-y%C3%BCksekova-da-e%C4%9Fitime-1-g%C3%BCn-ara-verildi/ar-AA2ku4aI",
+     "baslik": "Hakkâri merkez ve Yüksekova’da eğitime 1 gün ara verildi",
+     "tarih": "2026-12-28T13:57+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/diger/valilik-duyurdu-hakkaride-kar-tatili/ar-AA2kv01D",
+     "baslik": "Valilik duyurdu! Hakkari'de kar tatili",
+     "tarih": "2026-12-28T14:48+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-28T22:56+03:00",
-   "surum": 20,
+   "guncelleme": "2026-12-28T23:10+03:00",
+   "surum": 23,
    "bildirim": {
-    "surum": 20
+    "surum": 23
    }
   },
   {
