@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T09:35+03:00",
+ "guncelleme": "2026-12-28T09:49+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2138,13 +2138,19 @@
      "baslik": "Isparta’da kar yağışı nedeniyle bazı okullar tatil edildi",
      "tarih": "2026-12-27T19:00+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://karadenizgazete.com.tr/gundem/ispartada-kar-yagisi-nedeniyle-bazi-okullar-tatil-edildi/638357",
+     "baslik": "Isparta’da kar yağışı nedeniyle bazı okullar tatil edildi",
+     "tarih": "2026-12-27T14:23+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:14+03:00",
-   "guncelleme": "2026-12-28T09:21+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-28T09:49+03:00",
+   "surum": 16,
    "bildirim": {
-    "surum": 15
+    "surum": 16
    }
   },
   {
