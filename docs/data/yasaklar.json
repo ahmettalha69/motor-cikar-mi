@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T23:51+03:00",
+ "guncelleme": "2026-12-29T00:05+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2270,13 +2270,19 @@
      "baslik": "Hakkari'de eğitime 1 gün ara verildi",
      "tarih": "2026-12-28T04:42+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/gundem/hakkari-ve-vanda-e%C4%9Fitime-kar-engeli-baz%C4%B1-okullar-tatil-edildi/ar-AA2kuSpO",
+     "baslik": "Hakkari ve Van'da eğitime kar engeli. Bazı okullar tatil edildi",
+     "tarih": "2026-12-28T14:13+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-28T23:51+03:00",
-   "surum": 32,
+   "guncelleme": "2026-12-29T00:05+03:00",
+   "surum": 33,
    "bildirim": {
-    "surum": 32
+    "surum": 33
    }
   },
   {
