@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T22:15+03:00",
+ "guncelleme": "2026-12-28T22:29+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2120,13 +2120,37 @@
      "baslik": "Kar yağışı eğitimi durdurdu! Hakkari ve Yüksekova’da okullar tatil",
      "tarih": "2026-12-28T03:09+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.bursadabugun.com/haber/hakkari-ve-yuksekova-da-kar-tatili-29-aralik-ta-okullar-tatil-edildi-1975564.html",
+     "baslik": "Hakkari ve Yüksekova'da kar tatili! 29 Aralık'ta okullar tatil edildi",
+     "tarih": "2026-12-28T03:02+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.kamu3.com/kar-yagisi-nedeniyle-29-aralikta-hakkaride-okullara-ara-verildi/1417778",
+     "baslik": "Kar yağışı nedeniyle 29 Aralık’ta Hakkari’de okullara ara verildi",
+     "tarih": "2026-12-28T03:18+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.ajansturkhaber.com/haber/hakkari-ve-yuksekovada-kar-yagisi-nedeniyle-egitime-bir-gun-ara-verildi-438342",
+     "baslik": "Hakkâri ve Yüksekova'da Kar Yağışı Nedeniyle Eğitime Bir Gün Ara Verildi",
+     "tarih": "2026-12-28T03:19+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/havadurumu/a%C5%9F%C4%B1r%C4%B1-hava-olaylar%C4%B1/hakkari-ve-y%C3%BCksekova-da-e%C4%9Fitime-kar-engeli-okullar-tatil-edildi/ar-AA2kuSpO",
+     "baslik": "Hakkari ve Yüksekova’da eğitime kar engeli…. Okullar tatil edildi",
+     "tarih": "2026-12-28T14:13+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-28T22:15+03:00",
-   "surum": 7,
+   "guncelleme": "2026-12-28T22:29+03:00",
+   "surum": 11,
    "bildirim": {
-    "surum": 7
+    "surum": 11
    }
   },
   {
