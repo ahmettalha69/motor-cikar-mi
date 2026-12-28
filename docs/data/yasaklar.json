@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T12:06+03:00",
+ "guncelleme": "2026-12-28T12:20+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2052,13 +2052,19 @@
      "baslik": "Kar tatili kararları peş peşe geldi! 28 Aralık'ta bu illerde okullar kapalı",
      "tarih": "2026-12-27T18:25+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.yenisafak.com/gundem/iki-ilde-okullar-tatil-edildi-4886549",
+     "baslik": "İki ilde okullar tatil edildi",
+     "tarih": "2026-12-28T02:44+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:00+03:00",
-   "guncelleme": "2026-12-28T11:39+03:00",
-   "surum": 22,
+   "guncelleme": "2026-12-28T12:20+03:00",
+   "surum": 23,
    "bildirim": {
-    "surum": 22
+    "surum": 23
    }
   },
   {
@@ -2187,13 +2193,19 @@
      "baslik": "Kar tatili kararları peş peşe geldi! 28 Aralık'ta bu illerde okullar kapalı",
      "tarih": "2026-12-27T18:25+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.yenisafak.com/gundem/iki-ilde-okullar-tatil-edildi-4886549",
+     "baslik": "İki ilde okullar tatil edildi",
+     "tarih": "2026-12-28T02:44+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:14+03:00",
-   "guncelleme": "2026-12-28T11:39+03:00",
-   "surum": 19,
+   "guncelleme": "2026-12-28T12:20+03:00",
+   "surum": 20,
    "bildirim": {
-    "surum": 19
+    "surum": 20
    }
   },
   {
