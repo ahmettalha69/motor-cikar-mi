@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T07:16+03:00",
+ "guncelleme": "2026-12-28T07:31+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2034,6 +2034,7 @@
    "plaka": 32,
    "il": "Isparta",
    "gunler": [
+    "2026-12-27",
     "2026-12-28"
    ],
    "kapsam": "bazı ilçeler",
@@ -2094,13 +2095,25 @@
      "baslik": "Kar yağışı nedeniyle bazı ilçelerde okullar tatil edildi",
      "tarih": "2026-12-27T11:53+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://dogruhaber.com.tr/kar-yagisi-nedeniyle-bazi-ilcelerde-okullar-tatil-edildi",
+     "baslik": "Kar yağışı nedeniyle bazı ilçelerde okullar tatil edildi",
+     "tarih": "2026-12-27T11:59+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.iha.com.tr/isparta-haberleri/ispartada-kar-yagisi-nedeniyle-bazi-okullar-tatil-edildi-1000021859",
+     "baslik": "Isparta’da kar yağışı nedeniyle bazı okullar tatil edildi",
+     "tarih": "2026-12-27T19:00+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-27T22:14+03:00",
-   "guncelleme": "2026-12-28T07:02+03:00",
-   "surum": 9,
+   "guncelleme": "2026-12-28T07:31+03:00",
+   "surum": 11,
    "bildirim": {
-    "surum": 9
+    "surum": 11
    }
   },
   {
