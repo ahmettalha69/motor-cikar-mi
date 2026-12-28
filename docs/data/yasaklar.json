@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T00:33+03:00",
+ "guncelleme": "2026-12-29T00:47+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2312,13 +2312,19 @@
      "baslik": "Hakkari ve Van'da eğitime kar engeli. Bazı okullar tatil edildi",
      "tarih": "2026-12-28T14:13+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://vanpostasigazetesi.com/haber/hakkari-ve-yuksekovada-kar-yagisi-nedeniyle-egitim-ve-idari-hizmetlere-ara-verildi-406554",
+     "baslik": "Hakkâri ve Yüksekova'da Kar Yağışı Nedeniyle Eğitim ve İdari Hizmetlere Ara Verildi",
+     "tarih": "2026-12-28T03:21+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-29T00:33+03:00",
-   "surum": 39,
+   "guncelleme": "2026-12-29T00:47+03:00",
+   "surum": 40,
    "bildirim": {
-    "surum": 39
+    "surum": 40
    }
   },
   {
