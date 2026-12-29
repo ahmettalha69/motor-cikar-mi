@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T11:22+03:00",
+ "guncelleme": "2026-12-29T11:36+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2361,13 +2361,19 @@
      "baslik": "Hakkari ve Yüksekova’da kar tatili: Eğitime bir gün ara verildi",
      "tarih": "2026-12-28T13:55+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://herkesduysun.com/egitim/hakkari-merkez-ve-yuksekova-da-egitime-bir-gun-ara-verildi-291226012/",
+     "baslik": "Hakkari merkez ve Yüksekova'da eğitime bir gün Ara verildi",
+     "tarih": "2026-12-28T19:18+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-29T09:04+03:00",
-   "surum": 47,
+   "guncelleme": "2026-12-29T11:36+03:00",
+   "surum": 48,
    "bildirim": {
-    "surum": 47
+    "surum": 48
    }
   },
   {
