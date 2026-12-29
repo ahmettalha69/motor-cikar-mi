@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T14:23+03:00",
+ "guncelleme": "2026-12-29T14:38+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2367,13 +2367,19 @@
      "baslik": "Hakkari merkez ve Yüksekova'da eğitime bir gün Ara verildi",
      "tarih": "2026-12-28T19:18+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://enerjifm.com.tr/haber/55045/hakkari-ve-vanda-egitime-kar-engeli-bazi-okullar-tatil-edildi",
+     "baslik": "Hakkari ve Van'da eğitime kar engeli…. Bazı okullar tatil edildi",
+     "tarih": "2026-12-28T18:59+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-29T11:36+03:00",
-   "surum": 48,
+   "guncelleme": "2026-12-29T14:38+03:00",
+   "surum": 49,
    "bildirim": {
-    "surum": 48
+    "surum": 49
    }
   },
   {
