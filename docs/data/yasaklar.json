@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T02:00+03:00",
+ "guncelleme": "2026-12-30T02:14+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2109,13 +2109,19 @@
      "baslik": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
      "tarih": "2026-12-29T04:58+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.tgrthaber.com/egitim/egitime-kar-engeli-2-ilde-okullar-tatil-edildi-3380047",
+     "baslik": "Eğitime kar engeli: 2 ilde okullar tatil edildi",
+     "tarih": "2026-12-29T06:47+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T00:37+03:00",
-   "guncelleme": "2026-12-30T01:05+03:00",
-   "surum": 5,
+   "guncelleme": "2026-12-30T02:14+03:00",
+   "surum": 6,
    "bildirim": {
-    "surum": 5
+    "surum": 6
    }
   },
   {
