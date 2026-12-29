@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T18:07+03:00",
+ "guncelleme": "2026-12-29T18:21+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2073,7 +2073,8 @@
    "il": "Hakkari",
    "gunler": [
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
    "kapsam": "il merkezi",
    "dogrulandi": true,
@@ -2379,13 +2380,19 @@
      "baslik": "2 ilde kar molası: Eğitime 1 gün ara verildi",
      "tarih": "2026-12-29T07:00+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberaktuel.com/hakkaride-kar-yagisi-nedeniyle-okullar-tatil-edildi-3553310",
+     "baslik": "Hakkari’de Kar Yağışı Nedeniyle Okullar Tatil Edildi",
+     "tarih": "2026-12-28T20:04+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-29T15:05+03:00",
-   "surum": 50,
+   "guncelleme": "2026-12-29T18:21+03:00",
+   "surum": 51,
    "bildirim": {
-    "surum": 50
+    "surum": 51
    }
   },
   {
