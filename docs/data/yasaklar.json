@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T08:50+03:00",
+ "guncelleme": "2026-12-29T09:04+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2072,12 +2072,13 @@
    "plaka": 30,
    "il": "Hakkari",
    "gunler": [
+    "2026-12-28",
     "2026-12-29"
    ],
    "kapsam": "il merkezi",
-   "dogrulandi": false,
+   "dogrulandi": true,
    "kesin": true,
-   "ozet": "Kar nedeniyle Hakkari merkez ve Yüksekova'da okullar 1 gün tatil edildi",
+   "ozet": "BASIN DUYURUSU Yoğun Kar Yağışı ve Olumsuz Hava Koşulları Nedeniyle Eğitime Ara Verilmesi - 28.12.2026.",
    "kaynaklar": [
     {
      "url": "https://www.sondakika.com/egitim/haber-kar-nedeniyle-hakkari-merkez-ve-yuksekova-da-20570263/",
@@ -2348,13 +2349,25 @@
      "baslik": "Valilik: Kar nedeniyle 29 Aralık'ta eğitime ara",
      "tarih": "2026-12-28T09:53+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.hakkari.gov.tr/basin-duyurusu-yogun-kar-yagisi-ve-olumsuz-hava-kosullari-nedeniyle-egitime-ara-verilmesi---28122026",
+     "baslik": "BASIN DUYURUSU Yoğun Kar Yağışı ve Olumsuz Hava Koşulları Nedeniyle Eğitime Ara Verilmesi - 28.12.2026",
+     "tarih": "2026-12-28T12:00+03:00",
+     "tur": "valilik"
+    },
+    {
+     "url": "https://ilketv.com.tr/hakkari-ve-yuksekovada-kar-tatili-egitime-bir-gun-ara-verildi/",
+     "baslik": "Hakkari ve Yüksekova’da kar tatili: Eğitime bir gün ara verildi",
+     "tarih": "2026-12-28T13:55+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-29T05:11+03:00",
-   "surum": 45,
+   "guncelleme": "2026-12-29T09:04+03:00",
+   "surum": 47,
    "bildirim": {
-    "surum": 45
+    "surum": 47
    }
   },
   {
