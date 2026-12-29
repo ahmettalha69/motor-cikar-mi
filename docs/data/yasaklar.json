@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T00:51+03:00",
+ "guncelleme": "2026-12-30T01:05+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2103,13 +2103,19 @@
      "baslik": "Sivas'ın o ilçesi için karar açıklandı. Okullar tatil edildi",
      "tarih": "2026-12-29T05:37+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.aa.com.tr/tr/gundem/sivasin-zara-ilcesinde-egitime-1-gun-ara-verildi/4175097",
+     "baslik": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
+     "tarih": "2026-12-29T04:58+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T00:37+03:00",
-   "guncelleme": "2026-12-30T00:51+03:00",
-   "surum": 4,
+   "guncelleme": "2026-12-30T01:05+03:00",
+   "surum": 5,
    "bildirim": {
-    "surum": 4
+    "surum": 5
    }
   },
   {
