@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T14:52+03:00",
+ "guncelleme": "2026-12-29T15:05+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2373,13 +2373,19 @@
      "baslik": "Hakkari ve Van'da eğitime kar engeli…. Bazı okullar tatil edildi",
      "tarih": "2026-12-28T18:59+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.bursadabugun.com/haber/2-ilde-kar-molasi-egitime-1-gun-ara-verildi-1975756.html",
+     "baslik": "2 ilde kar molası: Eğitime 1 gün ara verildi",
+     "tarih": "2026-12-29T07:00+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-29T14:38+03:00",
-   "surum": 49,
+   "guncelleme": "2026-12-29T15:05+03:00",
+   "surum": 50,
    "bildirim": {
-    "surum": 49
+    "surum": 50
    }
   },
   {
