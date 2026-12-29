@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T00:37+03:00",
+ "guncelleme": "2026-12-30T00:51+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2072,6 +2072,7 @@
    "plaka": 58,
    "il": "Sivas",
    "gunler": [
+    "2026-12-29",
     "2026-12-30"
    ],
    "kapsam": "bazı ilçeler",
@@ -2096,13 +2097,19 @@
      "baslik": "Sivas'ın Zara ilçesinde okullar tatil edildi",
      "tarih": "2026-12-29T04:58+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/sivasin-o-ilcesi-icin-karar-aciklandi-okullar-tatil-edildi-174451",
+     "baslik": "Sivas'ın o ilçesi için karar açıklandı. Okullar tatil edildi",
+     "tarih": "2026-12-29T05:37+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T00:37+03:00",
-   "guncelleme": "2026-12-30T00:37+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-30T00:51+03:00",
+   "surum": 4,
    "bildirim": {
-    "surum": 3
+    "surum": 4
    }
   },
   {
