@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T00:23+03:00",
+ "guncelleme": "2026-12-30T00:37+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2065,6 +2065,44 @@
    "surum": 23,
    "bildirim": {
     "surum": 23
+   }
+  },
+  {
+   "id": "58-tatil-2026-12-30",
+   "plaka": 58,
+   "il": "Sivas",
+   "gunler": [
+    "2026-12-30"
+   ],
+   "kapsam": "bazı ilçeler",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Sivas'ın O İlçesinde 30 Aralık Çarşamba Günü Okullar Tatil Edildi!",
+   "kaynaklar": [
+    {
+     "url": "https://www.sivasmemleket.com.tr/foto-galeri/genel/sivasin-o-ilcesinde-30-aralik-carsamba-gunu-okullar-tatil-edildi/229536",
+     "baslik": "Sivas'ın O İlçesinde 30 Aralık Çarşamba Günü Okullar Tatil Edildi!",
+     "tarih": "2026-12-29T04:51+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.istiklal.com.tr/genel/sivasta-gece-yarisi-tatil-karari-bir-ilcede-okullar-tatil-edildi-1114425h",
+     "baslik": "Sivas'ta gece yarısı tatil kararı! Bir ilçede okullar tatil edildi",
+     "tarih": "2026-12-29T04:59+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.superhaber.com/sivasin-zara-ilcesinde-okullar-tatil-edildi-592487",
+     "baslik": "Sivas'ın Zara ilçesinde okullar tatil edildi",
+     "tarih": "2026-12-29T04:58+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-30T00:37+03:00",
+   "guncelleme": "2026-12-30T00:37+03:00",
+   "surum": 3,
+   "bildirim": {
+    "surum": 3
    }
   },
   {
