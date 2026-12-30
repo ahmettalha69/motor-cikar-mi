@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T08:57+03:00",
+ "guncelleme": "2026-12-30T09:10+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2114,13 +2114,19 @@
      "baslik": "Tunceli’de kar yağışı eğitimi etkiledi",
      "tarih": "2026-12-29T12:00+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/haber/egitim/tuncelide-kar-tatili-3-ilcede-egitim-faaliyetlerine-ara-verildi/",
+     "baslik": "Tunceli'de kar tatili! 3 ilçede eğitim faaliyetlerine ara verildi",
+     "tarih": "2026-12-29T13:57+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T08:15+03:00",
-   "guncelleme": "2026-12-30T08:57+03:00",
-   "surum": 6,
+   "guncelleme": "2026-12-30T09:10+03:00",
+   "surum": 7,
    "bildirim": {
-    "surum": 6
+    "surum": 7
    }
   },
   {
