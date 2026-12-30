@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T08:29+03:00",
+ "guncelleme": "2026-12-30T08:43+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2102,13 +2102,19 @@
      "baslik": "Tunceli’nin bazı ilçelerinde eğitime ara verildi",
      "tarih": "2026-12-29T13:12+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.turkgun.com/gundem/tuncelide-kar-tatili-ovacikta-egitime-ara-verildi/430736",
+     "baslik": "Tunceli'de kar tatili: Ovacık'ta eğitime ara verildi",
+     "tarih": "2026-12-29T13:29+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T08:15+03:00",
-   "guncelleme": "2026-12-30T08:29+03:00",
-   "surum": 4,
+   "guncelleme": "2026-12-30T08:43+03:00",
+   "surum": 5,
    "bildirim": {
-    "surum": 4
+    "surum": 5
    }
   },
   {
