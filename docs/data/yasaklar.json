@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T08:43+03:00",
+ "guncelleme": "2026-12-30T08:57+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2108,13 +2108,19 @@
      "baslik": "Tunceli'de kar tatili: Ovacık'ta eğitime ara verildi",
      "tarih": "2026-12-29T13:29+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://nirvanahaber.com/haber/tunceli-de-kar-yagisi-egitimi-etkiledi",
+     "baslik": "Tunceli’de kar yağışı eğitimi etkiledi",
+     "tarih": "2026-12-29T12:00+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T08:15+03:00",
-   "guncelleme": "2026-12-30T08:43+03:00",
-   "surum": 5,
+   "guncelleme": "2026-12-30T08:57+03:00",
+   "surum": 6,
    "bildirim": {
-    "surum": 5
+    "surum": 6
    }
   },
   {
