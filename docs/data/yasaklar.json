@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T23:29+03:00",
+ "guncelleme": "2026-12-30T23:43+03:00",
  "kayitlar": [
   {
    "id": "04-202612302359",
@@ -70,14 +70,20 @@
      "baslik": "Muş'ta iki ilçede okullar tatil edildi: Motokuryelere de yasak geldi",
      "tarih": "2026-12-30T04:10+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/egitim/haber-mus-un-iki-ilcesinde-kar-ve-buzlanma-nedeniyle-20577095/",
+     "baslik": "Muş'un iki ilçesinde kar ve buzlanma nedeniyle okullar bir gün tatil edildi",
+     "tarih": "2026-12-30T03:41+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-30T23:29+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-30T23:43+03:00",
+   "surum": 3,
    "bildirim": {
     "yeni": true,
-    "surum": 2
+    "surum": 3
    }
   },
   {
@@ -2089,13 +2095,25 @@
      "baslik": "Eğitime kar engeli... Bazı il ve ilçelerde eğitime ara verildi",
      "tarih": "2026-12-30T12:55+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/egitim/haber-mus-un-iki-ilcesinde-kar-ve-buzlanma-nedeniyle-20577095/",
+     "baslik": "Muş'un iki ilçesinde kar ve buzlanma nedeniyle okullar bir gün tatil edildi",
+     "tarih": "2026-12-30T03:41+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://heyhaber.com/kar-ve-buzlanma-nedeniyle-4-ilde-egitime-ara-verildi",
+     "baslik": "Kar ve buzlanma nedeniyle 4 ilde eğitime ara verildi",
+     "tarih": "2026-12-30T07:16+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T22:48+03:00",
-   "guncelleme": "2026-12-30T23:29+03:00",
-   "surum": 5,
+   "guncelleme": "2026-12-30T23:43+03:00",
+   "surum": 7,
    "bildirim": {
-    "surum": 5
+    "surum": 7
    }
   },
   {
@@ -2461,13 +2479,25 @@
      "baslik": "Eğitime kar engeli... Bazı il ve ilçelerde eğitime ara verildi",
      "tarih": "2026-12-30T12:55+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.karar.com/guncel-haberler/karsta-egitime-kar-molasi-okullar-tatil-edildi-2093745",
+     "baslik": "Kars'ta eğitime kar molası: Okullar tatil edildi",
+     "tarih": "2026-12-30T04:34+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://heyhaber.com/kar-ve-buzlanma-nedeniyle-4-ilde-egitime-ara-verildi",
+     "baslik": "Kar ve buzlanma nedeniyle 4 ilde eğitime ara verildi",
+     "tarih": "2026-12-30T07:16+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-30T23:29+03:00",
-   "surum": 32,
+   "guncelleme": "2026-12-30T23:43+03:00",
+   "surum": 34,
    "bildirim": {
-    "surum": 32
+    "surum": 34
    }
   },
   {
@@ -2826,13 +2856,19 @@
      "baslik": "Eğitime kar engeli... Bazı il ve ilçelerde eğitime ara verildi",
      "tarih": "2026-12-30T12:55+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://heyhaber.com/kar-ve-buzlanma-nedeniyle-4-ilde-egitime-ara-verildi",
+     "baslik": "Kar ve buzlanma nedeniyle 4 ilde eğitime ara verildi",
+     "tarih": "2026-12-30T07:16+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-30T23:29+03:00",
-   "surum": 57,
+   "guncelleme": "2026-12-30T23:43+03:00",
+   "surum": 58,
    "bildirim": {
-    "surum": 57
+    "surum": 58
    }
   },
   {
@@ -2888,13 +2924,19 @@
      "baslik": "Eğitime kar engeli... Bazı il ve ilçelerde eğitime ara verildi",
      "tarih": "2026-12-30T12:55+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://heyhaber.com/kar-ve-buzlanma-nedeniyle-4-ilde-egitime-ara-verildi",
+     "baslik": "Kar ve buzlanma nedeniyle 4 ilde eğitime ara verildi",
+     "tarih": "2026-12-30T07:16+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-30T23:29+03:00",
-   "surum": 7,
+   "guncelleme": "2026-12-30T23:43+03:00",
+   "surum": 8,
    "bildirim": {
-    "surum": 7
+    "surum": 8
    }
   },
   {
