@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T21:24+03:00",
+ "guncelleme": "2026-12-30T21:38+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2192,13 +2192,19 @@
      "baslik": "Bir ilde eğitime kar engeli: Valilik duyurdu",
      "tarih": "2026-12-30T02:16+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.iha.com.tr/kars-haberleri/karsta-egitime-1-gun-ara-verildi-arpacay-cildir-yolu-ulasima-kapatildi-1000024100",
+     "baslik": "Kars’ta eğitime 1 gün ara verildi: Arpaçay-Çıldır yolu ulaşıma kapatıldı",
+     "tarih": "2026-12-30T02:24+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-30T21:24+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-30T21:38+03:00",
+   "surum": 16,
    "bildirim": {
-    "surum": 15
+    "surum": 16
    }
   },
   {
