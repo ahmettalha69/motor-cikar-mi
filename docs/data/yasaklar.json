@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T01:48+03:00",
+ "guncelleme": "2026-12-31T02:02+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -2390,13 +2390,19 @@
      "baslik": "Kar ve buzlanma nedeniyle 6 ilde eğitime ara verildi",
      "tarih": "2026-12-30T16:37+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberege.com.tr/dogu-anadoluda-kar-tatili-agri-igdir-kars-ve-hakkaride-egitim-durdu-9011530",
+     "baslik": "Doğu Anadolu’da kar tatili: Ağrı, Iğdır, Kars ve Hakkari’de eğitim durdu",
+     "tarih": "2026-12-30T06:50+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-31T01:07+03:00",
-   "surum": 39,
+   "guncelleme": "2026-12-31T02:02+03:00",
+   "surum": 40,
    "bildirim": {
-    "surum": 39
+    "surum": 40
    }
   },
   {
@@ -3037,13 +3043,25 @@
      "baslik": "Hakkari Şemdinli'de okullar tatil edildi! Kaymakamlıktan kar ve buzlanma kararı",
      "tarih": "2026-12-30T05:52+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberege.com.tr/dogu-anadoluda-kar-tatili-agri-igdir-kars-ve-hakkaride-egitim-durdu-9011530",
+     "baslik": "Doğu Anadolu’da kar tatili: Ağrı, Iğdır, Kars ve Hakkari’de eğitim durdu",
+     "tarih": "2026-12-30T06:50+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sabah.com.tr/hakkari/2026/12/30/hakkari-ve-yuksekovada-egitime-1-gun-ara-verildi",
+     "baslik": "Hakkari ve Yüksekova’da eğitime 1 gün ara verildi",
+     "tarih": "2026-12-30T17:21+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-31T01:20+03:00",
-   "surum": 64,
+   "guncelleme": "2026-12-31T02:02+03:00",
+   "surum": 66,
    "bildirim": {
-    "surum": 64
+    "surum": 66
    }
   },
   {
@@ -3183,13 +3201,19 @@
      "baslik": "Kar nedeniyle Ağrı'da okullar tatil edildi, Tuzluca'da 22 köyde derslere ara verildi",
      "tarih": "2026-12-30T05:09+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberege.com.tr/dogu-anadoluda-kar-tatili-agri-igdir-kars-ve-hakkaride-egitim-durdu-9011530",
+     "baslik": "Doğu Anadolu’da kar tatili: Ağrı, Iğdır, Kars ve Hakkari’de eğitim durdu",
+     "tarih": "2026-12-30T06:50+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T01:20+03:00",
-   "surum": 21,
+   "guncelleme": "2026-12-31T02:02+03:00",
+   "surum": 22,
    "bildirim": {
-    "surum": 21
+    "surum": 22
    }
   },
   {
