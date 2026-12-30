@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T02:02+03:00",
+ "guncelleme": "2026-12-31T02:15+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -2135,13 +2135,19 @@
      "baslik": "Van'da kar yağışı eğitimi durdurdu! 2 ilçede okullar tatil edildi",
      "tarih": "2026-12-30T04:57+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/egitime-kar-engeli-tatil-kararlari-pes-pese-geldi-p395050",
+     "baslik": "Eğitime kar engeli! Tatil kararları peş peşe geldi",
+     "tarih": "2026-12-30T07:14+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-31T01:20+03:00",
-   "surum": 15,
+   "guncelleme": "2026-12-31T02:15+03:00",
+   "surum": 16,
    "bildirim": {
-    "surum": 15
+    "surum": 16
    }
   },
   {
@@ -2396,13 +2402,19 @@
      "baslik": "Doğu Anadolu’da kar tatili: Ağrı, Iğdır, Kars ve Hakkari’de eğitim durdu",
      "tarih": "2026-12-30T06:50+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/egitime-kar-engeli-tatil-kararlari-pes-pese-geldi-p395050",
+     "baslik": "Eğitime kar engeli! Tatil kararları peş peşe geldi",
+     "tarih": "2026-12-30T07:14+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-31T02:02+03:00",
-   "surum": 40,
+   "guncelleme": "2026-12-31T02:15+03:00",
+   "surum": 41,
    "bildirim": {
-    "surum": 40
+    "surum": 41
    }
   },
   {
@@ -2476,13 +2488,19 @@
      "baslik": "Kar ve buzlanma nedeniyle 6 ilde eğitime ara verildi",
      "tarih": "2026-12-30T16:37+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/egitime-kar-engeli-tatil-kararlari-pes-pese-geldi-p395050",
+     "baslik": "Eğitime kar engeli! Tatil kararları peş peşe geldi",
+     "tarih": "2026-12-30T07:14+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T22:48+03:00",
-   "guncelleme": "2026-12-31T01:07+03:00",
-   "surum": 10,
+   "guncelleme": "2026-12-31T02:15+03:00",
+   "surum": 11,
    "bildirim": {
-    "surum": 10
+    "surum": 11
    }
   },
   {
@@ -3055,13 +3073,19 @@
      "baslik": "Hakkari ve Yüksekova’da eğitime 1 gün ara verildi",
      "tarih": "2026-12-30T17:21+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/egitime-kar-engeli-tatil-kararlari-pes-pese-geldi-p395050",
+     "baslik": "Eğitime kar engeli! Tatil kararları peş peşe geldi",
+     "tarih": "2026-12-30T07:14+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-31T02:02+03:00",
-   "surum": 66,
+   "guncelleme": "2026-12-31T02:15+03:00",
+   "surum": 67,
    "bildirim": {
-    "surum": 66
+    "surum": 67
    }
   },
   {
@@ -3207,13 +3231,19 @@
      "baslik": "Doğu Anadolu’da kar tatili: Ağrı, Iğdır, Kars ve Hakkari’de eğitim durdu",
      "tarih": "2026-12-30T06:50+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/egitime-kar-engeli-tatil-kararlari-pes-pese-geldi-p395050",
+     "baslik": "Eğitime kar engeli! Tatil kararları peş peşe geldi",
+     "tarih": "2026-12-30T07:14+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T02:02+03:00",
-   "surum": 22,
+   "guncelleme": "2026-12-31T02:15+03:00",
+   "surum": 23,
    "bildirim": {
-    "surum": 22
+    "surum": 23
    }
   },
   {
