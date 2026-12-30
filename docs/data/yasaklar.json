@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T20:56+03:00",
+ "guncelleme": "2026-12-30T21:10+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2162,13 +2162,25 @@
      "baslik": "Kars'ta okullar tatil edildi",
      "tarih": "2026-12-30T01:52+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://gdhdijital.com/haber/kars-ta-kar-ve-tipi-ulasimi-felc-etti-il-genelinde-egitime-ara-verildi-lu8pdq5k46l",
+     "baslik": "Kars'ta kar ve tipi ulaşımı felç etti: İl genelinde eğitime ara verildi",
+     "tarih": "2026-12-30T01:49+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/kars-ta-e%C4%9Fitime-ara-verildi/ar-AA2kCFL2",
+     "baslik": "Kars’ta eğitime ara verildi",
+     "tarih": "2026-12-30T12:55+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-30T20:56+03:00",
-   "surum": 10,
+   "guncelleme": "2026-12-30T21:10+03:00",
+   "surum": 12,
    "bildirim": {
-    "surum": 10
+    "surum": 12
    }
   },
   {
