@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T06:23+03:00",
+ "guncelleme": "2026-12-30T06:38+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2121,13 +2121,19 @@
      "baslik": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
      "tarih": "2026-12-29T05:05+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.yeniakit.com.tr/haber/kar-tatili-haberleri-pes-pese-geldi-iste-egitime-ara-verilen-ilceler-2041598.html",
+     "baslik": "Kar tatili haberleri peş peşe geldi! İşte eğitime ara verilen ilçeler",
+     "tarih": "2026-12-29T11:16+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T00:37+03:00",
-   "guncelleme": "2026-12-30T02:27+03:00",
-   "surum": 7,
+   "guncelleme": "2026-12-30T06:38+03:00",
+   "surum": 8,
    "bildirim": {
-    "surum": 7
+    "surum": 8
    }
   },
   {
