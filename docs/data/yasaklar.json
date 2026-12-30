@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T08:02+03:00",
+ "guncelleme": "2026-12-30T08:15+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2065,6 +2065,32 @@
    "surum": 23,
    "bildirim": {
     "surum": 23
+   }
+  },
+  {
+   "id": "62-tatil-2026-12-30",
+   "plaka": 62,
+   "il": "Tunceli",
+   "gunler": [
+    "2026-12-30"
+   ],
+   "kapsam": "taşımalı eğitim",
+   "dogrulandi": false,
+   "kesin": false,
+   "ozet": "Tunceli’nin 3 ilçesinde eğitime ara verildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.iha.com.tr/tunceli-haberleri/tuncelinin-3-ilcesinde-egitime-ara-verildi-1000023365",
+     "baslik": "Tunceli’nin 3 ilçesinde eğitime ara verildi",
+     "tarih": "2026-12-29T19:00+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-30T08:15+03:00",
+   "guncelleme": "2026-12-30T08:15+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
