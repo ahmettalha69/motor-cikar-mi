@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T02:42+03:00",
+ "guncelleme": "2026-12-31T02:57+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -100,14 +100,20 @@
      "baslik": "Kar nedeniyle Ağrı'da okullar tatil edildi, Tuzluca'da 22 köyde derslere ara verildi",
      "tarih": "2026-12-30T05:09+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/haberler/valilikler-pes-pese-duyurdu-6-il-10-ilcede-20577270-haberi/",
+     "baslik": "Valilikler peş peşe duyurdu! 6 il, 10 ilçede eğitime kar engeli!",
+     "tarih": "2026-12-30T05:24+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:16+03:00",
-   "guncelleme": "2026-12-31T01:20+03:00",
-   "surum": 9,
+   "guncelleme": "2026-12-31T02:57+03:00",
+   "surum": 10,
    "bildirim": {
     "yeni": true,
-    "surum": 9
+    "surum": 10
    }
   },
   {
@@ -3237,13 +3243,19 @@
      "baslik": "Eğitime kar engeli! Tatil kararları peş peşe geldi",
      "tarih": "2026-12-30T07:14+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/haberler/valilikler-pes-pese-duyurdu-6-il-10-ilcede-20577270-haberi/",
+     "baslik": "Valilikler peş peşe duyurdu! 6 il, 10 ilçede eğitime kar engeli!",
+     "tarih": "2026-12-30T05:24+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T02:15+03:00",
-   "surum": 23,
+   "guncelleme": "2026-12-31T02:57+03:00",
+   "surum": 24,
    "bildirim": {
-    "surum": 23
+    "surum": 24
    }
   },
   {
