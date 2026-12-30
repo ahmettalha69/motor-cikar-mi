@@ -1,6 +1,68 @@
 {
- "guncelleme": "2026-12-30T22:48+03:00",
+ "guncelleme": "2026-12-30T23:02+03:00",
  "kayitlar": [
+  {
+   "id": "49-202612300339",
+   "plaka": 49,
+   "il": "Muş",
+   "baslangic": "2026-12-30T03:39+03:00",
+   "bitis": "2027-01-01T08:00+03:00",
+   "bitis_turu": "saat",
+   "kapsam": [
+    "motosiklet"
+   ],
+   "dogrulandi": false,
+   "kesin": true,
+   "son_teyit": "2026-12-30T03:39+03:00",
+   "ozet": "Muş'ta 2 ilçede okullar tatil edildi! Motosikletlere de yasak geldi",
+   "kaynaklar": [
+    {
+     "url": "https://www.bursadabugun.com/haber/mus-ta-2-ilcede-okullar-tatil-edildi-motosikletlere-de-yasak-geldi-1976309.html",
+     "baslik": "Muş'ta 2 ilçede okullar tatil edildi! Motosikletlere de yasak geldi",
+     "tarih": "2026-12-30T03:39+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-30T23:02+03:00",
+   "guncelleme": "2026-12-30T23:02+03:00",
+   "surum": 1,
+   "bildirim": {
+    "yeni": true,
+    "surum": 1
+   }
+  },
+  {
+   "id": "04-202612300331",
+   "plaka": 4,
+   "il": "Ağrı",
+   "baslangic": "2026-12-30T03:31+03:00",
+   "bitis": "2026-12-30T21:31+03:00",
+   "bitis_turu": "belirtilmemis",
+   "kapsam": [
+    "motokurye"
+   ],
+   "dogrulandi": false,
+   "kesin": false,
+   "son_teyit": "2026-12-30T03:31+03:00",
+   "ozet": "Ağrı'da eğitime kar engeli",
+   "kaynaklar": [
+    {
+     "url": "https://ilkha.com/guncel/agrida-egitime-kar-engeli-585843",
+     "baslik": "Ağrı'da eğitime kar engeli",
+     "tarih": "2026-12-30T03:31+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-30T23:02+03:00",
+   "guncelleme": "2026-12-30T23:02+03:00",
+   "surum": 2,
+   "bildirim": {
+    "yeni": true,
+    "bitti": true,
+    "surum": 2
+   },
+   "kapanis": "Valilikten teyit gelmedi, süre doldu"
+  },
   {
    "id": "32-202612262154",
    "plaka": 32,
@@ -1948,13 +2010,19 @@
      "baslik": "Muş’ta iki ilçede eğitime ara verildi",
      "tarih": "2026-12-30T11:16+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.bursadabugun.com/haber/mus-ta-2-ilcede-okullar-tatil-edildi-motosikletlere-de-yasak-geldi-1976309.html",
+     "baslik": "Muş'ta 2 ilçede okullar tatil edildi! Motosikletlere de yasak geldi",
+     "tarih": "2026-12-30T03:39+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T22:48+03:00",
-   "guncelleme": "2026-12-30T22:48+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-30T23:02+03:00",
+   "surum": 2,
    "bildirim": {
-    "surum": 1
+    "surum": 2
    }
   },
   {
@@ -2644,6 +2712,32 @@
    "surum": 53,
    "bildirim": {
     "surum": 53
+   }
+  },
+  {
+   "id": "04-tatil-2026-12-31",
+   "plaka": 4,
+   "il": "Ağrı",
+   "gunler": [
+    "2026-12-31"
+   ],
+   "kapsam": "il merkezi",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Ağrı'da eğitime kar engeli",
+   "kaynaklar": [
+    {
+     "url": "https://ilkha.com/guncel/agrida-egitime-kar-engeli-585843",
+     "baslik": "Ağrı'da eğitime kar engeli",
+     "tarih": "2026-12-30T03:31+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-30T23:02+03:00",
+   "guncelleme": "2026-12-30T23:02+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
