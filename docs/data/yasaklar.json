@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T20:28+03:00",
+ "guncelleme": "2026-12-30T20:42+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2120,13 +2120,37 @@
      "baslik": "Kars'ta olumsuz hava koşulları nedeniyle eğitime perşembe günü bir gün ara verildi",
      "tarih": "2026-12-30T01:10+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.politikars.com/kars-valiligi-duyurdu-kent-genelinde-egitim-ve-ogretime-bir-gun-ara-verildi-590472h.htm",
+     "baslik": "Kars Valiliği Duyurdu.. Kent Genelinde Eğitim ve Öğretime Bir Gün Ara Verildi!",
+     "tarih": "2026-12-30T12:17+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.bursadabugun.com/haber/kars-ta-kar-yagisi-egitimi-durdurdu-valilikten-bir-gunluk-tatil-karari-1976290.html",
+     "baslik": "Kars'ta kar yağışı eğitimi durdurdu! Valilikten bir günlük tatil kararı",
+     "tarih": "2026-12-30T01:18+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.posta.com.tr/gundem/karsta-okullar-tatil-edildi-3082782",
+     "baslik": "Kars'ta okullar tatil edildi",
+     "tarih": "2026-12-30T01:26+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.memurlar.net/haber/1188955/kars-ta-okullar-bir-gun-tatil-edildi.html",
+     "baslik": "Kars’ta okullar bir gün tatil edildi",
+     "tarih": "2026-12-30T01:28+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-30T20:28+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-30T20:42+03:00",
+   "surum": 7,
    "bildirim": {
-    "surum": 3
+    "surum": 7
    }
   },
   {
