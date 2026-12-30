@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T23:16+03:00",
+ "guncelleme": "2026-12-30T23:29+03:00",
  "kayitlar": [
   {
    "id": "04-202612302359",
@@ -27,14 +27,20 @@
      "baslik": "Ağrı merkez ve 4 ilçede kar nedeniyle eğitime ara verildi",
      "tarih": "2026-12-30T04:06+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/guncel/agri-valiligi-merkez-ve-4-ilcede-persembe-gunu-20577137-haberi/",
+     "baslik": "Ağrı Valiliği, merkez ve 4 ilçede perşembe günü eğitime ara verildiğini duyurdu",
+     "tarih": "2026-12-30T03:57+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:16+03:00",
-   "guncelleme": "2026-12-30T23:16+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-30T23:29+03:00",
+   "surum": 3,
    "bildirim": {
     "yeni": true,
-    "surum": 2
+    "surum": 3
    }
   },
   {
@@ -45,11 +51,12 @@
    "bitis": "2027-01-01T08:00+03:00",
    "bitis_turu": "saat",
    "kapsam": [
+    "motokurye",
     "motosiklet"
    ],
    "dogrulandi": false,
    "kesin": true,
-   "son_teyit": "2026-12-30T03:39+03:00",
+   "son_teyit": "2026-12-30T04:10+03:00",
    "ozet": "Muş'ta 2 ilçede okullar tatil edildi! Motosikletlere de yasak geldi",
    "kaynaklar": [
     {
@@ -57,14 +64,20 @@
      "baslik": "Muş'ta 2 ilçede okullar tatil edildi! Motosikletlere de yasak geldi",
      "tarih": "2026-12-30T03:39+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/haber/gundem/musta-iki-ilcede-okullar-tatil-edildi-motokuryelere-de-yasak-geldi/",
+     "baslik": "Muş'ta iki ilçede okullar tatil edildi: Motokuryelere de yasak geldi",
+     "tarih": "2026-12-30T04:10+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-30T23:02+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-30T23:29+03:00",
+   "surum": 2,
    "bildirim": {
     "yeni": true,
-    "surum": 1
+    "surum": 2
    }
   },
   {
@@ -2058,13 +2071,31 @@
      "baslik": "Muş'ta 2 ilçede okullar tatil edildi! Motosikletlere de yasak geldi",
      "tarih": "2026-12-30T03:39+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sonmuhur.com/valilikler-pes-pese-duyurdu-o-illerde-egitime-ara-verildi",
+     "baslik": "Valilikler peş peşe duyurdu! O illerde eğitime ara verildi",
+     "tarih": "2026-12-30T04:03+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/haber/gundem/musta-iki-ilcede-okullar-tatil-edildi-motokuryelere-de-yasak-geldi/",
+     "baslik": "Muş'ta iki ilçede okullar tatil edildi: Motokuryelere de yasak geldi",
+     "tarih": "2026-12-30T04:10+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/gundem/e%C4%9Fitime-kar-engeli-baz%C4%B1-illerde-e%C4%9Fitime-ara-verildi/ar-AA2kCFL2",
+     "baslik": "Eğitime kar engeli... Bazı il ve ilçelerde eğitime ara verildi",
+     "tarih": "2026-12-30T12:55+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T22:48+03:00",
-   "guncelleme": "2026-12-30T23:02+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-30T23:29+03:00",
+   "surum": 5,
    "bildirim": {
-    "surum": 2
+    "surum": 5
    }
   },
   {
@@ -2412,13 +2443,31 @@
      "baslik": "İki ilde okullara kar tatili! Valilikler peş peşe duyurdu",
      "tarih": "2026-12-30T14:49+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sonmuhur.com/valilikler-pes-pese-duyurdu-o-illerde-egitime-ara-verildi",
+     "baslik": "Valilikler peş peşe duyurdu! O illerde eğitime ara verildi",
+     "tarih": "2026-12-30T04:03+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.medyatava.com.tr/yerel-haberler/kar-tatili-kararlari-pes-pese-geldi-2-ilde-egitime-ara-457493",
+     "baslik": "Kar tatili kararları peş peşe geldi! 2 ilde eğitime ara",
+     "tarih": "2026-12-30T04:21+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/gundem/e%C4%9Fitime-kar-engeli-baz%C4%B1-illerde-e%C4%9Fitime-ara-verildi/ar-AA2kCFL2",
+     "baslik": "Eğitime kar engeli... Bazı il ve ilçelerde eğitime ara verildi",
+     "tarih": "2026-12-30T12:55+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-30T23:16+03:00",
-   "surum": 29,
+   "guncelleme": "2026-12-30T23:29+03:00",
+   "surum": 32,
    "bildirim": {
-    "surum": 29
+    "surum": 32
    }
   },
   {
@@ -2759,13 +2808,31 @@
      "baslik": "İki ilde okullara kar tatili! Valilikler peş peşe duyurdu",
      "tarih": "2026-12-30T14:49+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sonmuhur.com/valilikler-pes-pese-duyurdu-o-illerde-egitime-ara-verildi",
+     "baslik": "Valilikler peş peşe duyurdu! O illerde eğitime ara verildi",
+     "tarih": "2026-12-30T04:03+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.medyatava.com.tr/yerel-haberler/kar-tatili-kararlari-pes-pese-geldi-2-ilde-egitime-ara-457493",
+     "baslik": "Kar tatili kararları peş peşe geldi! 2 ilde eğitime ara",
+     "tarih": "2026-12-30T04:21+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/gundem/e%C4%9Fitime-kar-engeli-baz%C4%B1-illerde-e%C4%9Fitime-ara-verildi/ar-AA2kCFL2",
+     "baslik": "Eğitime kar engeli... Bazı il ve ilçelerde eğitime ara verildi",
+     "tarih": "2026-12-30T12:55+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-30T23:16+03:00",
-   "surum": 54,
+   "guncelleme": "2026-12-30T23:29+03:00",
+   "surum": 57,
    "bildirim": {
-    "surum": 54
+    "surum": 57
    }
   },
   {
@@ -2809,13 +2876,25 @@
      "baslik": "Ağrı merkez ve 4 ilçede kar nedeniyle eğitime ara verildi",
      "tarih": "2026-12-30T04:06+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/guncel/agri-valiligi-merkez-ve-4-ilcede-persembe-gunu-20577137-haberi/",
+     "baslik": "Ağrı Valiliği, merkez ve 4 ilçede perşembe günü eğitime ara verildiğini duyurdu",
+     "tarih": "2026-12-30T03:57+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/gundem/e%C4%9Fitime-kar-engeli-baz%C4%B1-illerde-e%C4%9Fitime-ara-verildi/ar-AA2kCFL2",
+     "baslik": "Eğitime kar engeli... Bazı il ve ilçelerde eğitime ara verildi",
+     "tarih": "2026-12-30T12:55+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-30T23:16+03:00",
-   "surum": 5,
+   "guncelleme": "2026-12-30T23:29+03:00",
+   "surum": 7,
    "bildirim": {
-    "surum": 5
+    "surum": 7
    }
   },
   {
