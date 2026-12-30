@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T09:52+03:00",
+ "guncelleme": "2026-12-30T10:06+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -1898,13 +1898,19 @@
      "baslik": "Muradiye’de Eğitime 1 Haftalık Ara Verildi",
      "tarih": "2026-12-27T03:50+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.karar.com/guncel-haberler/kar-yagisi-egitimi-vurdu-van-tunceli-ve-bayburtta-egitime-kar-engeli-2093566",
+     "baslik": "Kar yağışı eğitimi vurdu: Van, Tunceli ve Bayburt'ta eğitime kar engeli",
+     "tarih": "2026-12-29T14:52+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-27T13:59+03:00",
-   "surum": 8,
+   "guncelleme": "2026-12-30T10:06+03:00",
+   "surum": 9,
    "bildirim": {
-    "surum": 8
+    "surum": 9
    }
   },
   {
@@ -2151,13 +2157,25 @@
      "baslik": "Valilik duyurdu: Üç ilçede eğitime ara verildi",
      "tarih": "2026-12-29T13:07+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://halktv.com.tr/turkiye/pes-pese-duyuruldu-iki-ilde-okullar-bugun-tatil-1067509h",
+     "baslik": "Peş peşe duyuruldu: İki ilde okullar bugün tatil",
+     "tarih": "2026-12-29T14:47+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.karar.com/guncel-haberler/kar-yagisi-egitimi-vurdu-van-tunceli-ve-bayburtta-egitime-kar-engeli-2093566",
+     "baslik": "Kar yağışı eğitimi vurdu: Van, Tunceli ve Bayburt'ta eğitime kar engeli",
+     "tarih": "2026-12-29T14:52+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T08:15+03:00",
-   "guncelleme": "2026-12-30T09:52+03:00",
-   "surum": 12,
+   "guncelleme": "2026-12-30T10:06+03:00",
+   "surum": 14,
    "bildirim": {
-    "surum": 12
+    "surum": 14
    }
   },
   {
@@ -2592,11 +2610,17 @@
      "baslik": "İki ilimizde eğitime kar engeli! Okullar 1 gün daha tatil edildi",
      "tarih": "2026-12-29T13:30+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://halktv.com.tr/turkiye/pes-pese-duyuruldu-iki-ilde-okullar-bugun-tatil-1067509h",
+     "baslik": "Peş peşe duyuruldu: İki ilde okullar bugün tatil",
+     "tarih": "2026-12-29T14:47+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T09:24+03:00",
-   "guncelleme": "2026-12-30T09:38+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-30T10:06+03:00",
+   "surum": 3,
    "bildirim": {
     "surum": 1
    }
