@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T22:20+03:00",
+ "guncelleme": "2026-12-30T22:34+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2252,271 +2252,25 @@
      "baslik": "Kars'ta eğitime 1 gün ara verildi",
      "tarih": "2026-12-30T03:18+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.mersinhaber.com/haber-karsta-olumsuz-hava-kosullari-nedeniyle-egitime-1-gun-ara-verildi/882590",
+     "baslik": "Kars'ta Olumsuz Hava Koşulları Nedeniyle Eğitime 1 Gün Ara Verildi",
+     "tarih": "2026-12-30T02:39+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.habererk.com/haber/kars-ta-kar-nedeniyle-egitime-bir-gun-ara_369323/",
+     "baslik": "Kars'ta kar nedeniyle eğitime bir gün ara",
+     "tarih": "2026-12-30T03:20+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-30T22:20+03:00",
-   "surum": 25,
+   "guncelleme": "2026-12-30T22:34+03:00",
+   "surum": 27,
    "bildirim": {
-    "surum": 25
-   }
-  },
-  {
-   "id": "62-tatil-2026-12-30",
-   "plaka": 62,
-   "il": "Tunceli",
-   "gunler": [
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "kapsam": "bazı ilçeler",
-   "dogrulandi": false,
-   "kesin": true,
-   "ozet": "Tunceli’nin 3 ilçesinde eğitime ara verildi",
-   "kaynaklar": [
-    {
-     "url": "https://www.iha.com.tr/tunceli-haberleri/tuncelinin-3-ilcesinde-egitime-ara-verildi-1000023365",
-     "baslik": "Tunceli’nin 3 ilçesinde eğitime ara verildi",
-     "tarih": "2026-12-29T19:00+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.sondakika.com/yerel/haber-tunceli-de-ovacik-okullari-tatil-edildi-iki-ilcede-20573964/",
-     "baslik": "Tunceli'de Ovacık okulları tatil edildi, iki ilçede taşımalı eğitim durdu",
-     "tarih": "2026-12-29T13:10+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.haberler.com/yerel/tunceli-de-ovacik-ta-egitime-ara-verilirken-iki-20573963-haberi/",
-     "baslik": "Tunceli'de Ovacık'ta eğitime ara verilirken iki ilçede taşımalı eğitime ara verildi",
-     "tarih": "2026-12-29T13:11+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.ekonomim.com/gundem/tuncelinin-bazi-ilcelerinde-egitime-ara-verildi-haberi-940608",
-     "baslik": "Tunceli’nin bazı ilçelerinde eğitime ara verildi",
-     "tarih": "2026-12-29T13:12+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.turkgun.com/gundem/tuncelide-kar-tatili-ovacikta-egitime-ara-verildi/430736",
-     "baslik": "Tunceli'de kar tatili: Ovacık'ta eğitime ara verildi",
-     "tarih": "2026-12-29T13:29+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://nirvanahaber.com/haber/tunceli-de-kar-yagisi-egitimi-etkiledi",
-     "baslik": "Tunceli’de kar yağışı eğitimi etkiledi",
-     "tarih": "2026-12-29T12:00+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://mansethaber.com/haber/egitim/tuncelide-kar-tatili-3-ilcede-egitim-faaliyetlerine-ara-verildi/",
-     "baslik": "Tunceli'de kar tatili! 3 ilçede eğitim faaliyetlerine ara verildi",
-     "tarih": "2026-12-29T13:57+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.memurlar.net/haber/1188866/tunceli-de-kar-yagisi-nedeniyle-bazi-ilcelerde-egitime-ara-verildi.html",
-     "baslik": "Tunceli'de kar engeli: Bazı ilçelerde eğitime bugün ara verildi",
-     "tarih": "2026-12-29T14:06+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.ulusal.com.tr/yurt/30-aralik-kar-tatili-kar-yagisi-nedeniyle-egitime-ara-15107101",
-     "baslik": "30 Aralık kar tatili: Kar yağışı nedeniyle eğitime ara:",
-     "tarih": "2026-12-29T14:20+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.habererk.com/haber/tunceli-de-bazi-ilcelerde-egitime-ara-verildi_369231/",
-     "baslik": "Tunceli'de bazı ilçelerde eğitime ara verildi",
-     "tarih": "2026-12-29T14:22+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.aydinpost.com/tuncelide-kar-yagisi-nedeniyle-bazi-ilcelerde-egitime-ara-verildi",
-     "baslik": "Tunceli'de kar yağışı nedeniyle bazı ilçelerde eğitime ara verildi",
-     "tarih": "2026-12-29T14:22+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.sondakika23.com/valilik-duyurdu-uc-ilcede-egitime-ara-verildi/134322/",
-     "baslik": "Valilik duyurdu: Üç ilçede eğitime ara verildi",
-     "tarih": "2026-12-29T13:07+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://halktv.com.tr/turkiye/pes-pese-duyuruldu-iki-ilde-okullar-bugun-tatil-1067509h",
-     "baslik": "Peş peşe duyuruldu: İki ilde okullar bugün tatil",
-     "tarih": "2026-12-29T14:47+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.karar.com/guncel-haberler/kar-yagisi-egitimi-vurdu-van-tunceli-ve-bayburtta-egitime-kar-engeli-2093566",
-     "baslik": "Kar yağışı eğitimi vurdu: Van, Tunceli ve Bayburt'ta eğitime kar engeli",
-     "tarih": "2026-12-29T14:52+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.bursadabugun.com/haber/kar-yagisi-egitimi-vurdu-van-tunceli-ve-bayburt-ta-egitime-kar-engeli-1976071.html",
-     "baslik": "Kar yağışı eğitimi vurdu: Van, Tunceli ve Bayburt'ta eğitime kar engeli",
-     "tarih": "2026-12-29T14:56+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://haberton.com/tuncelide-kar-tatili-ovacikta-tum-okullarda-pulumur-ve-nazimiyede-tasimali-egitime-ara-verildi/",
-     "baslik": "Tunceli’de kar tatili! Ovacık’ta tüm okullarda, Pülümür ve Nazımiye’de taşımalı eğitime ara verildi",
-     "tarih": "2026-12-29T19:00+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.sozcu.com.tr/tunceli-de-kar-tatili-3-ilcede-egitime-1-gun-ara-verildi-p394835",
-     "baslik": "Tunceli'de kar tatili! 3 ilçede eğitime 1 gün ara verildi",
-     "tarih": "2026-12-29T15:07+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.nefes.com.tr/uc-ilde-okullar-tatil-edildi-174498",
-     "baslik": "Üç ilde okullar tatil edildi",
-     "tarih": "2026-12-29T15:12+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.internethaber.com/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi-2473821h.htm",
-     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
-     "tarih": "2026-12-29T15:51+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.sabah.com.tr/tunceli/2026/12/30/tuncelinin-bir-ilcesinde-tum-okullarda-iki-ilcede-ise-tasimali-egitime-bir-gun-ara-verildi",
-     "baslik": "Tunceli’nin bir ilçesinde tüm okullarda, iki ilçede ise taşımalı eğitime bir gün ara verildi",
-     "tarih": "2026-12-30T03:44+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.tunceliemek.com.tr/haber/29423422/tuncelide-1-ilcede-tum-okullar-2-ilcede-tasimali-egitim-tatil",
-     "baslik": "Tunceli’de 1 İlçede Tüm Okullar, 2 İlçede Taşımalı Eğitim Tatil!",
-     "tarih": "2026-12-29T17:04+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://karadenizgazete.com.tr/gundem/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi/638644",
-     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
-     "tarih": "2026-12-29T17:32+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-30T08:15+03:00",
-   "guncelleme": "2026-12-30T13:46+03:00",
-   "surum": 22,
-   "bildirim": {
-    "surum": 22
-   }
-  },
-  {
-   "id": "58-tatil-2026-12-30",
-   "plaka": 58,
-   "il": "Sivas",
-   "gunler": [
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "kapsam": "bazı ilçeler",
-   "dogrulandi": false,
-   "kesin": true,
-   "ozet": "Sivas'ın O İlçesinde 30 Aralık Çarşamba Günü Okullar Tatil Edildi!",
-   "kaynaklar": [
-    {
-     "url": "https://www.sivasmemleket.com.tr/foto-galeri/genel/sivasin-o-ilcesinde-30-aralik-carsamba-gunu-okullar-tatil-edildi/229536",
-     "baslik": "Sivas'ın O İlçesinde 30 Aralık Çarşamba Günü Okullar Tatil Edildi!",
-     "tarih": "2026-12-29T04:51+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.istiklal.com.tr/genel/sivasta-gece-yarisi-tatil-karari-bir-ilcede-okullar-tatil-edildi-1114425h",
-     "baslik": "Sivas'ta gece yarısı tatil kararı! Bir ilçede okullar tatil edildi",
-     "tarih": "2026-12-29T04:59+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.superhaber.com/sivasin-zara-ilcesinde-okullar-tatil-edildi-592487",
-     "baslik": "Sivas'ın Zara ilçesinde okullar tatil edildi",
-     "tarih": "2026-12-29T04:58+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.nefes.com.tr/sivasin-o-ilcesi-icin-karar-aciklandi-okullar-tatil-edildi-174451",
-     "baslik": "Sivas'ın o ilçesi için karar açıklandı. Okullar tatil edildi",
-     "tarih": "2026-12-29T05:37+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.aa.com.tr/tr/gundem/sivasin-zara-ilcesinde-egitime-1-gun-ara-verildi/4175097",
-     "baslik": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
-     "tarih": "2026-12-29T04:58+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.tgrthaber.com/egitim/egitime-kar-engeli-2-ilde-okullar-tatil-edildi-3380047",
-     "baslik": "Eğitime kar engeli: 2 ilde okullar tatil edildi",
-     "tarih": "2026-12-29T06:47+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.sozcu.com.tr/sivas-in-zara-ilcesinde-egitime-1-gun-ara-verildi-p394753",
-     "baslik": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
-     "tarih": "2026-12-29T05:05+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.yeniakit.com.tr/haber/kar-tatili-haberleri-pes-pese-geldi-iste-egitime-ara-verilen-ilceler-2041598.html",
-     "baslik": "Kar tatili haberleri peş peşe geldi! İşte eğitime ara verilen ilçeler",
-     "tarih": "2026-12-29T11:16+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.egedesonsoz.com/uc-ilde-egitime-kar-engeli-okullar-tatil-edildi",
-     "baslik": "Üç ilde eğitime kar engeli: Okullar tatil edildi",
-     "tarih": "2026-12-29T12:59+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.haber3.com/guncel/iki-ilimizde-egitime-kar-engeli-okullar-1-gun-daha-tatil-edildi-haberi-6272038",
-     "baslik": "İki ilimizde eğitime kar engeli! Okullar 1 gün daha tatil edildi",
-     "tarih": "2026-12-29T13:30+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.nefes.com.tr/uc-ilde-okullar-tatil-edildi-174498",
-     "baslik": "Üç ilde okullar tatil edildi",
-     "tarih": "2026-12-29T15:12+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.internethaber.com/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi-2473821h.htm",
-     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
-     "tarih": "2026-12-29T15:51+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://karadenizgazete.com.tr/gundem/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi/638644",
-     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
-     "tarih": "2026-12-29T17:32+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.evrensel.net/haber/6016148/4-ilde-kar-yagisi-nedeniyle-egitime-ara-verildi-bazi-ilcelerde-okullar-tatil",
-     "baslik": "4 ilde kar yağışı nedeniyle eğitime ara verildi: Bazı ilçelerde okullar tatil",
-     "tarih": "2026-12-30T03:51+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-30T00:37+03:00",
-   "guncelleme": "2026-12-30T13:46+03:00",
-   "surum": 14,
-   "bildirim": {
-    "surum": 14
+    "surum": 27
    }
   },
   {
@@ -2526,7 +2280,8 @@
    "gunler": [
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "kapsam": "il merkezi",
    "dogrulandi": true,
@@ -2844,13 +2599,277 @@
      "baslik": "Hakkari’de eğitime 1 gün ara verildi",
      "tarih": "2026-12-30T03:08+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.iha.com.tr/hakkari-haberleri/hakkaride-egitime-1-gun-ara-verildi-1000024108",
+     "baslik": "Hakkari’de eğitime 1 gün ara verildi",
+     "tarih": "2026-12-30T10:54+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-30T22:20+03:00",
-   "surum": 52,
+   "guncelleme": "2026-12-30T22:34+03:00",
+   "surum": 53,
    "bildirim": {
-    "surum": 52
+    "surum": 53
+   }
+  },
+  {
+   "id": "62-tatil-2026-12-30",
+   "plaka": 62,
+   "il": "Tunceli",
+   "gunler": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "kapsam": "bazı ilçeler",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Tunceli’nin 3 ilçesinde eğitime ara verildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.iha.com.tr/tunceli-haberleri/tuncelinin-3-ilcesinde-egitime-ara-verildi-1000023365",
+     "baslik": "Tunceli’nin 3 ilçesinde eğitime ara verildi",
+     "tarih": "2026-12-29T19:00+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/yerel/haber-tunceli-de-ovacik-okullari-tatil-edildi-iki-ilcede-20573964/",
+     "baslik": "Tunceli'de Ovacık okulları tatil edildi, iki ilçede taşımalı eğitim durdu",
+     "tarih": "2026-12-29T13:10+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/yerel/tunceli-de-ovacik-ta-egitime-ara-verilirken-iki-20573963-haberi/",
+     "baslik": "Tunceli'de Ovacık'ta eğitime ara verilirken iki ilçede taşımalı eğitime ara verildi",
+     "tarih": "2026-12-29T13:11+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.ekonomim.com/gundem/tuncelinin-bazi-ilcelerinde-egitime-ara-verildi-haberi-940608",
+     "baslik": "Tunceli’nin bazı ilçelerinde eğitime ara verildi",
+     "tarih": "2026-12-29T13:12+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.turkgun.com/gundem/tuncelide-kar-tatili-ovacikta-egitime-ara-verildi/430736",
+     "baslik": "Tunceli'de kar tatili: Ovacık'ta eğitime ara verildi",
+     "tarih": "2026-12-29T13:29+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://nirvanahaber.com/haber/tunceli-de-kar-yagisi-egitimi-etkiledi",
+     "baslik": "Tunceli’de kar yağışı eğitimi etkiledi",
+     "tarih": "2026-12-29T12:00+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://mansethaber.com/haber/egitim/tuncelide-kar-tatili-3-ilcede-egitim-faaliyetlerine-ara-verildi/",
+     "baslik": "Tunceli'de kar tatili! 3 ilçede eğitim faaliyetlerine ara verildi",
+     "tarih": "2026-12-29T13:57+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.memurlar.net/haber/1188866/tunceli-de-kar-yagisi-nedeniyle-bazi-ilcelerde-egitime-ara-verildi.html",
+     "baslik": "Tunceli'de kar engeli: Bazı ilçelerde eğitime bugün ara verildi",
+     "tarih": "2026-12-29T14:06+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.ulusal.com.tr/yurt/30-aralik-kar-tatili-kar-yagisi-nedeniyle-egitime-ara-15107101",
+     "baslik": "30 Aralık kar tatili: Kar yağışı nedeniyle eğitime ara:",
+     "tarih": "2026-12-29T14:20+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.habererk.com/haber/tunceli-de-bazi-ilcelerde-egitime-ara-verildi_369231/",
+     "baslik": "Tunceli'de bazı ilçelerde eğitime ara verildi",
+     "tarih": "2026-12-29T14:22+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.aydinpost.com/tuncelide-kar-yagisi-nedeniyle-bazi-ilcelerde-egitime-ara-verildi",
+     "baslik": "Tunceli'de kar yağışı nedeniyle bazı ilçelerde eğitime ara verildi",
+     "tarih": "2026-12-29T14:22+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika23.com/valilik-duyurdu-uc-ilcede-egitime-ara-verildi/134322/",
+     "baslik": "Valilik duyurdu: Üç ilçede eğitime ara verildi",
+     "tarih": "2026-12-29T13:07+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://halktv.com.tr/turkiye/pes-pese-duyuruldu-iki-ilde-okullar-bugun-tatil-1067509h",
+     "baslik": "Peş peşe duyuruldu: İki ilde okullar bugün tatil",
+     "tarih": "2026-12-29T14:47+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.karar.com/guncel-haberler/kar-yagisi-egitimi-vurdu-van-tunceli-ve-bayburtta-egitime-kar-engeli-2093566",
+     "baslik": "Kar yağışı eğitimi vurdu: Van, Tunceli ve Bayburt'ta eğitime kar engeli",
+     "tarih": "2026-12-29T14:52+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.bursadabugun.com/haber/kar-yagisi-egitimi-vurdu-van-tunceli-ve-bayburt-ta-egitime-kar-engeli-1976071.html",
+     "baslik": "Kar yağışı eğitimi vurdu: Van, Tunceli ve Bayburt'ta eğitime kar engeli",
+     "tarih": "2026-12-29T14:56+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://haberton.com/tuncelide-kar-tatili-ovacikta-tum-okullarda-pulumur-ve-nazimiyede-tasimali-egitime-ara-verildi/",
+     "baslik": "Tunceli’de kar tatili! Ovacık’ta tüm okullarda, Pülümür ve Nazımiye’de taşımalı eğitime ara verildi",
+     "tarih": "2026-12-29T19:00+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/tunceli-de-kar-tatili-3-ilcede-egitime-1-gun-ara-verildi-p394835",
+     "baslik": "Tunceli'de kar tatili! 3 ilçede eğitime 1 gün ara verildi",
+     "tarih": "2026-12-29T15:07+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/uc-ilde-okullar-tatil-edildi-174498",
+     "baslik": "Üç ilde okullar tatil edildi",
+     "tarih": "2026-12-29T15:12+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.internethaber.com/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi-2473821h.htm",
+     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
+     "tarih": "2026-12-29T15:51+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sabah.com.tr/tunceli/2026/12/30/tuncelinin-bir-ilcesinde-tum-okullarda-iki-ilcede-ise-tasimali-egitime-bir-gun-ara-verildi",
+     "baslik": "Tunceli’nin bir ilçesinde tüm okullarda, iki ilçede ise taşımalı eğitime bir gün ara verildi",
+     "tarih": "2026-12-30T03:44+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.tunceliemek.com.tr/haber/29423422/tuncelide-1-ilcede-tum-okullar-2-ilcede-tasimali-egitim-tatil",
+     "baslik": "Tunceli’de 1 İlçede Tüm Okullar, 2 İlçede Taşımalı Eğitim Tatil!",
+     "tarih": "2026-12-29T17:04+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://karadenizgazete.com.tr/gundem/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi/638644",
+     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
+     "tarih": "2026-12-29T17:32+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-30T08:15+03:00",
+   "guncelleme": "2026-12-30T13:46+03:00",
+   "surum": 22,
+   "bildirim": {
+    "surum": 22
+   }
+  },
+  {
+   "id": "58-tatil-2026-12-30",
+   "plaka": 58,
+   "il": "Sivas",
+   "gunler": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "kapsam": "bazı ilçeler",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Sivas'ın O İlçesinde 30 Aralık Çarşamba Günü Okullar Tatil Edildi!",
+   "kaynaklar": [
+    {
+     "url": "https://www.sivasmemleket.com.tr/foto-galeri/genel/sivasin-o-ilcesinde-30-aralik-carsamba-gunu-okullar-tatil-edildi/229536",
+     "baslik": "Sivas'ın O İlçesinde 30 Aralık Çarşamba Günü Okullar Tatil Edildi!",
+     "tarih": "2026-12-29T04:51+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.istiklal.com.tr/genel/sivasta-gece-yarisi-tatil-karari-bir-ilcede-okullar-tatil-edildi-1114425h",
+     "baslik": "Sivas'ta gece yarısı tatil kararı! Bir ilçede okullar tatil edildi",
+     "tarih": "2026-12-29T04:59+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.superhaber.com/sivasin-zara-ilcesinde-okullar-tatil-edildi-592487",
+     "baslik": "Sivas'ın Zara ilçesinde okullar tatil edildi",
+     "tarih": "2026-12-29T04:58+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/sivasin-o-ilcesi-icin-karar-aciklandi-okullar-tatil-edildi-174451",
+     "baslik": "Sivas'ın o ilçesi için karar açıklandı. Okullar tatil edildi",
+     "tarih": "2026-12-29T05:37+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.aa.com.tr/tr/gundem/sivasin-zara-ilcesinde-egitime-1-gun-ara-verildi/4175097",
+     "baslik": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
+     "tarih": "2026-12-29T04:58+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.tgrthaber.com/egitim/egitime-kar-engeli-2-ilde-okullar-tatil-edildi-3380047",
+     "baslik": "Eğitime kar engeli: 2 ilde okullar tatil edildi",
+     "tarih": "2026-12-29T06:47+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/sivas-in-zara-ilcesinde-egitime-1-gun-ara-verildi-p394753",
+     "baslik": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
+     "tarih": "2026-12-29T05:05+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.yeniakit.com.tr/haber/kar-tatili-haberleri-pes-pese-geldi-iste-egitime-ara-verilen-ilceler-2041598.html",
+     "baslik": "Kar tatili haberleri peş peşe geldi! İşte eğitime ara verilen ilçeler",
+     "tarih": "2026-12-29T11:16+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.egedesonsoz.com/uc-ilde-egitime-kar-engeli-okullar-tatil-edildi",
+     "baslik": "Üç ilde eğitime kar engeli: Okullar tatil edildi",
+     "tarih": "2026-12-29T12:59+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haber3.com/guncel/iki-ilimizde-egitime-kar-engeli-okullar-1-gun-daha-tatil-edildi-haberi-6272038",
+     "baslik": "İki ilimizde eğitime kar engeli! Okullar 1 gün daha tatil edildi",
+     "tarih": "2026-12-29T13:30+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/uc-ilde-okullar-tatil-edildi-174498",
+     "baslik": "Üç ilde okullar tatil edildi",
+     "tarih": "2026-12-29T15:12+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.internethaber.com/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi-2473821h.htm",
+     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
+     "tarih": "2026-12-29T15:51+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://karadenizgazete.com.tr/gundem/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi/638644",
+     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
+     "tarih": "2026-12-29T17:32+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.evrensel.net/haber/6016148/4-ilde-kar-yagisi-nedeniyle-egitime-ara-verildi-bazi-ilcelerde-okullar-tatil",
+     "baslik": "4 ilde kar yağışı nedeniyle eğitime ara verildi: Bazı ilçelerde okullar tatil",
+     "tarih": "2026-12-30T03:51+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-30T00:37+03:00",
+   "guncelleme": "2026-12-30T13:46+03:00",
+   "surum": 14,
+   "bildirim": {
+    "surum": 14
    }
   },
   {
