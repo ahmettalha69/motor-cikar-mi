@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T12:24+03:00",
+ "guncelleme": "2026-12-30T12:37+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2217,13 +2217,19 @@
      "baslik": "Tunceli’nin bir ilçesinde tüm okullarda, iki ilçede ise taşımalı eğitime bir gün ara verildi",
      "tarih": "2026-12-30T03:44+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.tunceliemek.com.tr/haber/29423422/tuncelide-1-ilcede-tum-okullar-2-ilcede-tasimali-egitim-tatil",
+     "baslik": "Tunceli’de 1 İlçede Tüm Okullar, 2 İlçede Taşımalı Eğitim Tatil!",
+     "tarih": "2026-12-29T17:04+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T08:15+03:00",
-   "guncelleme": "2026-12-30T12:10+03:00",
-   "surum": 20,
+   "guncelleme": "2026-12-30T12:37+03:00",
+   "surum": 21,
    "bildirim": {
-    "surum": 20
+    "surum": 21
    }
   },
   {
