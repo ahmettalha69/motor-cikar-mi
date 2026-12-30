@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T00:25+03:00",
+ "guncelleme": "2026-12-31T00:38+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -39,11 +39,12 @@
    "bitis": "2027-01-01T08:00+03:00",
    "bitis_turu": "saat",
    "kapsam": [
-    "motokurye"
+    "motokurye",
+    "motosiklet"
    ],
    "dogrulandi": false,
    "kesin": true,
-   "son_teyit": "2026-12-30T04:51+03:00",
+   "son_teyit": "2026-12-30T05:24+03:00",
    "ozet": "Ağrı'da kar yağışı nedeniyle eğitime bir gün ara verildi",
    "kaynaklar": [
     {
@@ -81,14 +82,26 @@
      "baslik": "Ağrı'da 5 ilçede okullar tatil edildi! Valilikten kar ve buzlanma önlemi",
      "tarih": "2026-12-30T04:45+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/guncel/agri-merkez-ve-4-ilcede-okullar-tatil-edildi-20577247-haberi/",
+     "baslik": "Ağrı merkez ve 4 ilçede okullar tatil edildi, Tuzluca'da 22 köyde eğitime ara verildi",
+     "tarih": "2026-12-30T05:10+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/haber/haber-valilikler-pes-pese-duyurdu-6-il-10-ilcede-20577271/",
+     "baslik": "Valilikler peş peşe duyurdu! 6 il, 10 ilçede eğitime kar engeli!",
+     "tarih": "2026-12-30T05:24+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:16+03:00",
-   "guncelleme": "2026-12-31T00:11+03:00",
-   "surum": 6,
+   "guncelleme": "2026-12-31T00:38+03:00",
+   "surum": 8,
    "bildirim": {
     "yeni": true,
-    "surum": 6
+    "surum": 8
    }
   },
   {
@@ -2098,13 +2111,19 @@
      "baslik": "4 ilde kar yağışı nedeniyle eğitime ara verildi: Bazı ilçelerde okullar tatil",
      "tarih": "2026-12-30T03:51+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.iha.com.tr/van-haberleri/caldiranda-okullar-1-gun-tatil-edildi-1000024137",
+     "baslik": "Çaldıran’da okullar 1 gün tatil edildi",
+     "tarih": "2026-12-30T06:08+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-30T13:46+03:00",
-   "surum": 12,
+   "guncelleme": "2026-12-31T00:38+03:00",
+   "surum": 13,
    "bildirim": {
-    "surum": 12
+    "surum": 13
    }
   },
   {
@@ -2962,7 +2981,7 @@
    "gunler": [
     "2026-12-31"
    ],
-   "kapsam": "il merkezi",
+   "kapsam": "il geneli",
    "dogrulandi": false,
    "kesin": true,
    "ozet": "Ağrı'da eğitime kar engeli",
@@ -3050,13 +3069,31 @@
      "baslik": "5 ilde kar yağışı nedeniyle okullar tatil edildi",
      "tarih": "2026-12-30T04:18+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.dha.com.tr/gundem/agrida-il-merkezi-ve-4-ilcede-igdir-tuzlucada-ise-22-koyde-okullar-tatil-edildi-3009903",
+     "baslik": "Ağrı’da il merkezi ve 4 ilçede, Iğdır Tuzluca’da ise 22 köyde okullar tatil edildi",
+     "tarih": "2026-12-30T05:10+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/guncel/agri-merkez-ve-4-ilcede-okullar-tatil-edildi-20577247-haberi/",
+     "baslik": "Ağrı merkez ve 4 ilçede okullar tatil edildi, Tuzluca'da 22 köyde eğitime ara verildi",
+     "tarih": "2026-12-30T05:10+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/haber/haber-valilikler-pes-pese-duyurdu-6-il-10-ilcede-20577271/",
+     "baslik": "Valilikler peş peşe duyurdu! 6 il, 10 ilçede eğitime kar engeli!",
+     "tarih": "2026-12-30T05:24+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T00:25+03:00",
-   "surum": 14,
+   "guncelleme": "2026-12-31T00:38+03:00",
+   "surum": 17,
    "bildirim": {
-    "surum": 14
+    "surum": 17
    }
   },
   {
