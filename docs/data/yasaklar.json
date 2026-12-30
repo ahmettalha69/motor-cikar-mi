@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T22:34+03:00",
+ "guncelleme": "2026-12-30T22:48+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -1932,6 +1932,32 @@
    }
   },
   {
+   "id": "49-tatil-2026-12-31",
+   "plaka": 49,
+   "il": "Muş",
+   "gunler": [
+    "2026-12-31"
+   ],
+   "kapsam": "bazı ilçeler",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "Muş’ta iki ilçede eğitime ara verildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.iha.com.tr/van-haberleri/musta-iki-ilcede-egitime-ara-verildi-1000024118",
+     "baslik": "Muş’ta iki ilçede eğitime ara verildi",
+     "tarih": "2026-12-30T11:16+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-30T22:48+03:00",
+   "guncelleme": "2026-12-30T22:48+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
+   }
+  },
+  {
    "id": "42-tatil-2026-12-27",
    "plaka": 42,
    "il": "Konya",
@@ -2264,13 +2290,19 @@
      "baslik": "Kars'ta kar nedeniyle eğitime bir gün ara",
      "tarih": "2026-12-30T03:20+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://ilketv.com.tr/karsta-52-koy-yolu-ulasima-kapandi-egitime-1-gun-ara-verildi/",
+     "baslik": "Kars’ta 52 köy yolu ulaşıma kapandı, eğitime 1 gün ara verildi",
+     "tarih": "2026-12-30T03:37+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-30T22:34+03:00",
-   "surum": 27,
+   "guncelleme": "2026-12-30T22:48+03:00",
+   "surum": 28,
    "bildirim": {
-    "surum": 27
+    "surum": 28
    }
   },
   {
