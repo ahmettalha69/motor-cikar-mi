@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T13:32+03:00",
+ "guncelleme": "2026-12-30T13:46+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -1916,13 +1916,19 @@
      "baslik": "Üç ilde okullar tatil edildi",
      "tarih": "2026-12-29T15:12+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.evrensel.net/haber/6016148/4-ilde-kar-yagisi-nedeniyle-egitime-ara-verildi-bazi-ilcelerde-okullar-tatil",
+     "baslik": "4 ilde kar yağışı nedeniyle eğitime ara verildi: Bazı ilçelerde okullar tatil",
+     "tarih": "2026-12-30T03:51+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-30T10:19+03:00",
-   "surum": 11,
+   "guncelleme": "2026-12-30T13:46+03:00",
+   "surum": 12,
    "bildirim": {
-    "surum": 11
+    "surum": 12
    }
   },
   {
@@ -2223,13 +2229,19 @@
      "baslik": "Tunceli’de 1 İlçede Tüm Okullar, 2 İlçede Taşımalı Eğitim Tatil!",
      "tarih": "2026-12-29T17:04+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://karadenizgazete.com.tr/gundem/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi/638644",
+     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
+     "tarih": "2026-12-29T17:32+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T08:15+03:00",
-   "guncelleme": "2026-12-30T12:37+03:00",
-   "surum": 21,
+   "guncelleme": "2026-12-30T13:46+03:00",
+   "surum": 22,
    "bildirim": {
-    "surum": 21
+    "surum": 22
    }
   },
   {
@@ -2316,13 +2328,25 @@
      "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
      "tarih": "2026-12-29T15:51+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://karadenizgazete.com.tr/gundem/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi/638644",
+     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
+     "tarih": "2026-12-29T17:32+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.evrensel.net/haber/6016148/4-ilde-kar-yagisi-nedeniyle-egitime-ara-verildi-bazi-ilcelerde-okullar-tatil",
+     "baslik": "4 ilde kar yağışı nedeniyle eğitime ara verildi: Bazı ilçelerde okullar tatil",
+     "tarih": "2026-12-30T03:51+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T00:37+03:00",
-   "guncelleme": "2026-12-30T11:14+03:00",
-   "surum": 12,
+   "guncelleme": "2026-12-30T13:46+03:00",
+   "surum": 14,
    "bildirim": {
-    "surum": 12
+    "surum": 14
    }
   },
   {
@@ -2688,11 +2712,17 @@
      "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
      "tarih": "2026-12-29T15:51+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://karadenizgazete.com.tr/gundem/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi/638644",
+     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
+     "tarih": "2026-12-29T17:32+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T09:24+03:00",
-   "guncelleme": "2026-12-30T11:14+03:00",
-   "surum": 4,
+   "guncelleme": "2026-12-30T13:46+03:00",
+   "surum": 5,
    "bildirim": {
     "surum": 1
    }
