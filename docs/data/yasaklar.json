@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T22:06+03:00",
+ "guncelleme": "2026-12-30T22:20+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2228,13 +2228,37 @@
      "baslik": "Kars’ta eğitime 1 gün ara verildi: Arpaçay-Çıldır yolu ulaşıma kapatıldı",
      "tarih": "2026-12-30T13:24+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/yogun-kar-nedeniyle-okullar-tatil-edildi-yollar-kapatildi-bazi-araclarin-gecisine-izin-verilmiyor-174653",
+     "baslik": "Yoğun kar nedeniyle okullar tatil edildi. Yollar kapatıldı. Bazı araçların geçişine izin verilmiyor",
+     "tarih": "2026-12-30T03:00+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/yerel/haber-kars-valiligi-kar-ve-tipi-nedeniyle-egitime-31-20577031/",
+     "baslik": "Kars Valiliği, kar ve tipi nedeniyle eğitime 31 Aralık 2026'da bir gün ara verdi",
+     "tarih": "2026-12-30T03:13+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/yerel/kars-ta-yogun-kar-ve-tipi-nedeniyle-egitime-31-20577030-haberi/",
+     "baslik": "Kars'ta yoğun kar ve tipi nedeniyle eğitime 31 Aralık 2026'da 1 gün ara verildi",
+     "tarih": "2026-12-30T03:14+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sabah.com.tr/yasam/karsta-egitime-1-gun-ara-verildi-7733051",
+     "baslik": "Kars'ta eğitime 1 gün ara verildi",
+     "tarih": "2026-12-30T03:18+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-30T22:06+03:00",
-   "surum": 21,
+   "guncelleme": "2026-12-30T22:20+03:00",
+   "surum": 25,
    "bildirim": {
-    "surum": 21
+    "surum": 25
    }
   },
   {
@@ -2814,13 +2838,19 @@
      "baslik": "Hakkari’de Kar Yağışı Nedeniyle Okullar Tatil Edildi",
      "tarih": "2026-12-28T20:04+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.karsmanset.com/haber/hakkaride-egitime-1-gun-ara-verildi-1861216.htm",
+     "baslik": "Hakkari’de eğitime 1 gün ara verildi",
+     "tarih": "2026-12-30T03:08+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-29T18:21+03:00",
-   "surum": 51,
+   "guncelleme": "2026-12-30T22:20+03:00",
+   "surum": 52,
    "bildirim": {
-    "surum": 51
+    "surum": 52
    }
   },
   {
