@@ -1,6 +1,42 @@
 {
- "guncelleme": "2026-12-30T23:02+03:00",
+ "guncelleme": "2026-12-30T23:16+03:00",
  "kayitlar": [
+  {
+   "id": "04-202612302359",
+   "plaka": 4,
+   "il": "Ağrı",
+   "baslangic": "2026-12-30T23:59+03:00",
+   "bitis": "2026-12-31T08:00+03:00",
+   "bitis_turu": "saat",
+   "kapsam": [
+    "motokurye"
+   ],
+   "dogrulandi": false,
+   "kesin": true,
+   "son_teyit": "2026-12-30T04:06+03:00",
+   "ozet": "Ağrı'da kar yağışı nedeniyle eğitime bir gün ara verildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.aksam.com.tr/guncel/agrida-kar-yagisi-nedeniyle-egitime-bir-gun-ara-verildi/haber-1726632",
+     "baslik": "Ağrı'da kar yağışı nedeniyle eğitime bir gün ara verildi",
+     "tarih": "2026-12-30T04:02+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.milliyet.com.tr/gundem/agri-merkez-ve-4-ilcede-kar-nedeniyle-egitime-ara-verildi-7835148",
+     "baslik": "Ağrı merkez ve 4 ilçede kar nedeniyle eğitime ara verildi",
+     "tarih": "2026-12-30T04:06+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-30T23:16+03:00",
+   "guncelleme": "2026-12-30T23:16+03:00",
+   "surum": 2,
+   "bildirim": {
+    "yeni": true,
+    "surum": 2
+   }
+  },
   {
    "id": "49-202612300339",
    "plaka": 49,
@@ -43,7 +79,7 @@
    ],
    "dogrulandi": false,
    "kesin": false,
-   "son_teyit": "2026-12-30T03:31+03:00",
+   "son_teyit": "2026-12-30T04:01+03:00",
    "ozet": "Ağrı'da eğitime kar engeli",
    "kaynaklar": [
     {
@@ -51,11 +87,17 @@
      "baslik": "Ağrı'da eğitime kar engeli",
      "tarih": "2026-12-30T03:31+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.turkgun.com/gundem/agri-valiliginden-okullar-icin-kar-tatili-aciklamasi-motokuryelere-de-yasak-geldi/431071",
+     "baslik": "Ağrı Valiliğinden okullar için kar tatili açıklaması: Motokuryelere de yasak geldi",
+     "tarih": "2026-12-30T04:01+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-30T23:02+03:00",
-   "surum": 2,
+   "guncelleme": "2026-12-30T23:16+03:00",
+   "surum": 3,
    "bildirim": {
     "yeni": true,
     "bitti": true,
@@ -2364,13 +2406,19 @@
      "baslik": "Kars’ta 52 köy yolu ulaşıma kapandı, eğitime 1 gün ara verildi",
      "tarih": "2026-12-30T03:37+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.turkiyeegitim.com/iki-ilde-okullara-kar-tatili-valilikler-pes-pese-duyurdu-144272h.htm",
+     "baslik": "İki ilde okullara kar tatili! Valilikler peş peşe duyurdu",
+     "tarih": "2026-12-30T14:49+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-30T22:48+03:00",
-   "surum": 28,
+   "guncelleme": "2026-12-30T23:16+03:00",
+   "surum": 29,
    "bildirim": {
-    "surum": 28
+    "surum": 29
    }
   },
   {
@@ -2705,13 +2753,19 @@
      "baslik": "Hakkari’de eğitime 1 gün ara verildi",
      "tarih": "2026-12-30T10:54+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.turkiyeegitim.com/iki-ilde-okullara-kar-tatili-valilikler-pes-pese-duyurdu-144272h.htm",
+     "baslik": "İki ilde okullara kar tatili! Valilikler peş peşe duyurdu",
+     "tarih": "2026-12-30T14:49+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-30T22:34+03:00",
-   "surum": 53,
+   "guncelleme": "2026-12-30T23:16+03:00",
+   "surum": 54,
    "bildirim": {
-    "surum": 53
+    "surum": 54
    }
   },
   {
@@ -2731,13 +2785,37 @@
      "baslik": "Ağrı'da eğitime kar engeli",
      "tarih": "2026-12-30T03:31+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sabah.com.tr/yasam/egitime-kar-engeli-4-ilde-okullar-tatil-edildi-7733068",
+     "baslik": "Eğitime kar engeli! 4 ilde okullar tatil edildi",
+     "tarih": "2026-12-30T04:06+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.turkgun.com/gundem/agri-valiliginden-okullar-icin-kar-tatili-aciklamasi-motokuryelere-de-yasak-geldi/431071",
+     "baslik": "Ağrı Valiliğinden okullar için kar tatili açıklaması: Motokuryelere de yasak geldi",
+     "tarih": "2026-12-30T04:01+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.aksam.com.tr/guncel/agrida-kar-yagisi-nedeniyle-egitime-bir-gun-ara-verildi/haber-1726632",
+     "baslik": "Ağrı'da kar yağışı nedeniyle eğitime bir gün ara verildi",
+     "tarih": "2026-12-30T04:02+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.milliyet.com.tr/gundem/agri-merkez-ve-4-ilcede-kar-nedeniyle-egitime-ara-verildi-7835148",
+     "baslik": "Ağrı merkez ve 4 ilçede kar nedeniyle eğitime ara verildi",
+     "tarih": "2026-12-30T04:06+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-30T23:02+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-30T23:16+03:00",
+   "surum": 5,
    "bildirim": {
-    "surum": 1
+    "surum": 5
    }
   },
   {
