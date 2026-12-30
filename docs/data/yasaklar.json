@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T01:07+03:00",
+ "guncelleme": "2026-12-31T01:20+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -94,14 +94,20 @@
      "baslik": "Valilikler peş peşe duyurdu! 6 il, 10 ilçede eğitime kar engeli!",
      "tarih": "2026-12-30T05:24+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/guncel/haber-kar-nedeniyle-agri-da-okullar-tatil-edildi-tuzluca-20577248/",
+     "baslik": "Kar nedeniyle Ağrı'da okullar tatil edildi, Tuzluca'da 22 köyde derslere ara verildi",
+     "tarih": "2026-12-30T05:09+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:16+03:00",
-   "guncelleme": "2026-12-31T00:38+03:00",
-   "surum": 8,
+   "guncelleme": "2026-12-31T01:20+03:00",
+   "surum": 9,
    "bildirim": {
     "yeni": true,
-    "surum": 8
+    "surum": 9
    }
   },
   {
@@ -2123,13 +2129,19 @@
      "baslik": "Kar ve buzlanma nedeniyle 6 ilde eğitime ara verildi",
      "tarih": "2026-12-30T16:37+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.bursadabugun.com/haber/van-da-kar-yagisi-egitimi-durdurdu-2-ilcede-okullar-tatil-edildi-1976319.html",
+     "baslik": "Van'da kar yağışı eğitimi durdurdu! 2 ilçede okullar tatil edildi",
+     "tarih": "2026-12-30T04:57+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-31T01:07+03:00",
-   "surum": 14,
+   "guncelleme": "2026-12-31T01:20+03:00",
+   "surum": 15,
    "bildirim": {
-    "surum": 14
+    "surum": 15
    }
   },
   {
@@ -3019,13 +3031,19 @@
      "baslik": "Kar ve buzlanma nedeniyle 6 ilde eğitime ara verildi",
      "tarih": "2026-12-30T16:37+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.bursadabugun.com/haber/hakkari-semdinli-de-okullar-tatil-edildi-kaymakamliktan-kar-ve-buzlanma-karari-1976327.html",
+     "baslik": "Hakkari Şemdinli'de okullar tatil edildi! Kaymakamlıktan kar ve buzlanma kararı",
+     "tarih": "2026-12-30T05:52+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-31T01:07+03:00",
-   "surum": 63,
+   "guncelleme": "2026-12-31T01:20+03:00",
+   "surum": 64,
    "bildirim": {
-    "surum": 63
+    "surum": 64
    }
   },
   {
@@ -3159,13 +3177,19 @@
      "baslik": "Kar ve buzlanma nedeniyle 6 ilde eğitime ara verildi",
      "tarih": "2026-12-30T16:37+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/guncel/haber-kar-nedeniyle-agri-da-okullar-tatil-edildi-tuzluca-20577248/",
+     "baslik": "Kar nedeniyle Ağrı'da okullar tatil edildi, Tuzluca'da 22 köyde derslere ara verildi",
+     "tarih": "2026-12-30T05:09+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T01:07+03:00",
-   "surum": 20,
+   "guncelleme": "2026-12-31T01:20+03:00",
+   "surum": 21,
    "bildirim": {
-    "surum": 20
+    "surum": 21
    }
   },
   {
