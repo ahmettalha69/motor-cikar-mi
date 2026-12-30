@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T09:38+03:00",
+ "guncelleme": "2026-12-30T09:52+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2145,13 +2145,19 @@
      "baslik": "Tunceli'de kar yağışı nedeniyle bazı ilçelerde eğitime ara verildi",
      "tarih": "2026-12-29T14:22+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika23.com/valilik-duyurdu-uc-ilcede-egitime-ara-verildi/134322/",
+     "baslik": "Valilik duyurdu: Üç ilçede eğitime ara verildi",
+     "tarih": "2026-12-29T13:07+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T08:15+03:00",
-   "guncelleme": "2026-12-30T09:38+03:00",
-   "surum": 11,
+   "guncelleme": "2026-12-30T09:52+03:00",
+   "surum": 12,
    "bildirim": {
-    "surum": 11
+    "surum": 12
    }
   },
   {
