@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T21:38+03:00",
+ "guncelleme": "2026-12-30T21:52+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2198,13 +2198,25 @@
      "baslik": "Kars’ta eğitime 1 gün ara verildi: Arpaçay-Çıldır yolu ulaşıma kapatıldı",
      "tarih": "2026-12-30T02:24+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberport.com/haber/karsta-kar-nedeniyle-okullar-tatil-edildi-arpacay-cildir-yolu-kapandi/97981",
+     "baslik": "Kars'ta kar nedeniyle okullar tatil edildi, Arpaçay-Çıldır yolu kapandı",
+     "tarih": "2026-12-30T02:25+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.gazetekars.com/karsta-egitim-ogretime-bir-gun-ara-verildi-51309h.htm",
+     "baslik": "Kars’ta eğitim-öğretime bir gün ara verildi!",
+     "tarih": "2026-12-30T13:15+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-30T21:38+03:00",
-   "surum": 16,
+   "guncelleme": "2026-12-30T21:52+03:00",
+   "surum": 18,
    "bildirim": {
-    "surum": 16
+    "surum": 18
    }
   },
   {
