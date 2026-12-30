@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T11:00+03:00",
+ "guncelleme": "2026-12-30T11:14+03:00",
  "kayitlar": [
   {
    "id": "32-202612262154",
@@ -2205,13 +2205,19 @@
      "baslik": "Üç ilde okullar tatil edildi",
      "tarih": "2026-12-29T15:12+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.internethaber.com/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi-2473821h.htm",
+     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
+     "tarih": "2026-12-29T15:51+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T08:15+03:00",
-   "guncelleme": "2026-12-30T10:19+03:00",
-   "surum": 18,
+   "guncelleme": "2026-12-30T11:14+03:00",
+   "surum": 19,
    "bildirim": {
-    "surum": 18
+    "surum": 19
    }
   },
   {
@@ -2292,13 +2298,19 @@
      "baslik": "Üç ilde okullar tatil edildi",
      "tarih": "2026-12-29T15:12+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.internethaber.com/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi-2473821h.htm",
+     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
+     "tarih": "2026-12-29T15:51+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T00:37+03:00",
-   "guncelleme": "2026-12-30T10:19+03:00",
-   "surum": 11,
+   "guncelleme": "2026-12-30T11:14+03:00",
+   "surum": 12,
    "bildirim": {
-    "surum": 11
+    "surum": 12
    }
   },
   {
@@ -2658,11 +2670,17 @@
      "baslik": "Peş peşe duyuruldu: İki ilde okullar bugün tatil",
      "tarih": "2026-12-29T14:47+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.internethaber.com/tunceli-sivas-ve-vanda-okullar-bugun-tatil-ilan-edildi-2473821h.htm",
+     "baslik": "Tunceli, Sivas ve Van'da okullar bugün tatil ilan edildi",
+     "tarih": "2026-12-29T15:51+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T09:24+03:00",
-   "guncelleme": "2026-12-30T10:06+03:00",
-   "surum": 3,
+   "guncelleme": "2026-12-30T11:14+03:00",
+   "surum": 4,
    "bildirim": {
     "surum": 1
    }
