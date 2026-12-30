@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T23:57+03:00",
+ "guncelleme": "2026-12-31T00:11+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -69,13 +69,68 @@
      "baslik": "Ağrı Merkez ve 4 İlçede Eğitime 1 Gün Ara Verildi",
      "tarih": "2026-12-30T04:51+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberport.com/haber/agrida-okullar-tatil-edildi-motokuryelerin-trafige-cikisi-yasaklandi/98010",
+     "baslik": "Ağrı’da okullar tatil edildi, motokuryelerin trafiğe çıkışı yasaklandı",
+     "tarih": "2026-12-30T04:49+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.bursadabugun.com/haber/agri-da-5-ilcede-okullar-tatil-edildi-valilikten-kar-ve-buzlanma-onlemi-1976316.html",
+     "baslik": "Ağrı'da 5 ilçede okullar tatil edildi! Valilikten kar ve buzlanma önlemi",
+     "tarih": "2026-12-30T04:45+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:16+03:00",
-   "guncelleme": "2026-12-30T23:57+03:00",
+   "guncelleme": "2026-12-31T00:11+03:00",
+   "surum": 6,
+   "bildirim": {
+    "yeni": true,
+    "surum": 6
+   }
+  },
+  {
+   "id": "04-202612300331",
+   "plaka": 4,
+   "il": "Ağrı",
+   "baslangic": "2026-12-30T04:59+03:00",
+   "bitis": "2027-01-01T08:00+03:00",
+   "bitis_turu": "saat",
+   "kapsam": [
+    "motokurye"
+   ],
+   "dogrulandi": false,
+   "kesin": true,
+   "son_teyit": "2026-12-30T04:59+03:00",
+   "ozet": "Ağrı Valiliği'nden 31 Aralık'ta 5 ilçede kar tatili ve motokurye yasağı",
+   "kaynaklar": [
+    {
+     "url": "https://ilkha.com/guncel/agrida-egitime-kar-engeli-585843",
+     "baslik": "Ağrı'da eğitime kar engeli",
+     "tarih": "2026-12-30T03:31+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.turkgun.com/gundem/agri-valiliginden-okullar-icin-kar-tatili-aciklamasi-motokuryelere-de-yasak-geldi/431071",
+     "baslik": "Ağrı Valiliğinden okullar için kar tatili açıklaması: Motokuryelere de yasak geldi",
+     "tarih": "2026-12-30T04:01+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.habergo.com.tr/haber/agri-valiligi-nden-31-aralik-ta-5-ilcede-kar-tatili-ve-motokurye-yasagi",
+     "baslik": "Ağrı Valiliği'nden 31 Aralık'ta 5 ilçede kar tatili ve motokurye yasağı",
+     "tarih": "2026-12-30T04:59+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-30T23:02+03:00",
+   "guncelleme": "2026-12-31T00:11+03:00",
    "surum": 4,
    "bildirim": {
     "yeni": true,
+    "bitti": true,
     "surum": 4
    }
   },
@@ -121,44 +176,6 @@
     "yeni": true,
     "surum": 3
    }
-  },
-  {
-   "id": "04-202612300331",
-   "plaka": 4,
-   "il": "Ağrı",
-   "baslangic": "2026-12-30T03:31+03:00",
-   "bitis": "2026-12-30T21:31+03:00",
-   "bitis_turu": "belirtilmemis",
-   "kapsam": [
-    "motokurye"
-   ],
-   "dogrulandi": false,
-   "kesin": false,
-   "son_teyit": "2026-12-30T04:01+03:00",
-   "ozet": "Ağrı'da eğitime kar engeli",
-   "kaynaklar": [
-    {
-     "url": "https://ilkha.com/guncel/agrida-egitime-kar-engeli-585843",
-     "baslik": "Ağrı'da eğitime kar engeli",
-     "tarih": "2026-12-30T03:31+03:00",
-     "tur": "haber"
-    },
-    {
-     "url": "https://www.turkgun.com/gundem/agri-valiliginden-okullar-icin-kar-tatili-aciklamasi-motokuryelere-de-yasak-geldi/431071",
-     "baslik": "Ağrı Valiliğinden okullar için kar tatili açıklaması: Motokuryelere de yasak geldi",
-     "tarih": "2026-12-30T04:01+03:00",
-     "tur": "haber"
-    }
-   ],
-   "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-30T23:16+03:00",
-   "surum": 3,
-   "bildirim": {
-    "yeni": true,
-    "bitti": true,
-    "surum": 2
-   },
-   "kapanis": "Valilikten teyit gelmedi, süre doldu"
   },
   {
    "id": "32-202612262154",
@@ -2985,13 +3002,37 @@
      "baslik": "Ağrı Merkez ve 4 İlçede Eğitime 1 Gün Ara Verildi",
      "tarih": "2026-12-30T04:51+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.bursadabugun.com/haber/agri-da-5-ilcede-okullar-tatil-edildi-valilikten-kar-ve-buzlanma-onlemi-1976316.html",
+     "baslik": "Ağrı'da 5 ilçede okullar tatil edildi! Valilikten kar ve buzlanma önlemi",
+     "tarih": "2026-12-30T04:45+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.haberport.com/haber/agrida-okullar-tatil-edildi-motokuryelerin-trafige-cikisi-yasaklandi/98010",
+     "baslik": "Ağrı’da okullar tatil edildi, motokuryelerin trafiğe çıkışı yasaklandı",
+     "tarih": "2026-12-30T04:49+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.habergo.com.tr/haber/agri-valiligi-nden-31-aralik-ta-5-ilcede-kar-tatili-ve-motokurye-yasagi",
+     "baslik": "Ağrı Valiliği'nden 31 Aralık'ta 5 ilçede kar tatili ve motokurye yasağı",
+     "tarih": "2026-12-30T04:59+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/a%C4%9Fr%C4%B1-da-5-il%C3%A7ede-e%C4%9Fitime-kar-engeli/ar-AA2kDMdL",
+     "baslik": "Ağrı’da 5 ilçede eğitime kar engeli",
+     "tarih": "2026-12-30T15:41+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-30T23:57+03:00",
-   "surum": 9,
+   "guncelleme": "2026-12-31T00:11+03:00",
+   "surum": 13,
    "bildirim": {
-    "surum": 9
+    "surum": 13
    }
   },
   {
