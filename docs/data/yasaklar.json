@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T09:41+03:00",
+ "guncelleme": "2026-12-31T09:54+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -2196,13 +2196,19 @@
      "baslik": "Bir ilde kar tatili genişletildi",
      "tarih": "2026-12-30T14:26+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sozcu.com.tr/bir-ilcede-daha-okullar-tatil-oldu-p395119",
+     "baslik": "Bir ilçede daha okullar tatil oldu",
+     "tarih": "2026-12-30T14:40+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-31T09:41+03:00",
-   "surum": 20,
+   "guncelleme": "2026-12-31T09:54+03:00",
+   "surum": 21,
    "bildirim": {
-    "surum": 20
+    "surum": 21
    }
   },
   {
@@ -2500,13 +2506,19 @@
      "baslik": "Kars’ta olumsuz hava koşulları nedeniyle eğitime 1 gün ara verildi",
      "tarih": "2026-12-30T18:35+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.bha.net.tr/gundem-egitim-kars/karsta-egitime-1-gun-ara-verildi/473024",
+     "baslik": "Kars’ta Eğitime 1 Gün Ara Verildi!",
+     "tarih": "2026-12-30T15:10+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-31T09:41+03:00",
-   "surum": 47,
+   "guncelleme": "2026-12-31T09:54+03:00",
+   "surum": 48,
    "bildirim": {
-    "surum": 47
+    "surum": 48
    }
   },
   {
