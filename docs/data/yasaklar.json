@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T10:24+03:00",
+ "guncelleme": "2026-12-31T10:38+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -73,7 +73,7 @@
    "plaka": 4,
    "il": "Ağrı",
    "baslangic": "2026-12-30T23:59+03:00",
-   "bitis": "2027-01-01T08:00+03:00",
+   "bitis": "2026-12-31T08:00+03:00",
    "bitis_turu": "saat",
    "kapsam": [
     "motokurye",
@@ -161,14 +161,21 @@
      "baslik": "Ağrı’da kar tatili… 4 ilçe ve il merkezinde eğitime bir gün ara verildi",
      "tarih": "2026-12-30T19:00+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.diyadinnet.com/agri-merkez-ve-4-ilcede-kar-tatili-egitime-bir-gun-ara-verildi-h399807/",
+     "baslik": "Ağrı Merkez ve 4 İlçede Kar Tatili: Eğitime Bir Gün Ara Verildi",
+     "tarih": "2026-12-30T18:00+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:16+03:00",
-   "guncelleme": "2026-12-31T09:27+03:00",
-   "surum": 13,
+   "guncelleme": "2026-12-31T10:38+03:00",
+   "surum": 14,
    "bildirim": {
     "yeni": true,
-    "surum": 13
+    "surum": 13,
+    "bitti": true
    }
   },
   {
@@ -3559,13 +3566,19 @@
      "baslik": "Eğitime kar engeli: 4 ilimizde birçok ilçe ve il genelinde eğitime ara verildi!",
      "tarih": "2026-12-30T14:35+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.diyadinnet.com/agri-merkez-ve-4-ilcede-kar-tatili-egitime-bir-gun-ara-verildi-h399807/",
+     "baslik": "Ağrı Merkez ve 4 İlçede Kar Tatili: Eğitime Bir Gün Ara Verildi",
+     "tarih": "2026-12-30T18:00+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T10:09+03:00",
-   "surum": 33,
+   "guncelleme": "2026-12-31T10:38+03:00",
+   "surum": 34,
    "bildirim": {
-    "surum": 33
+    "surum": 34
    }
   },
   {
