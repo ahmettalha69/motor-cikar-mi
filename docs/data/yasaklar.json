@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T14:46+03:00",
+ "guncelleme": "2026-12-31T15:00+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -3626,13 +3626,19 @@
      "baslik": "Ağrı’da okullar tatil edildi, çocuklar karın tadını çıkardı",
      "tarih": "2026-12-31T04:31+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/finans/genel/a%C4%9Fr%C4%B1-da-5-il%C3%A7ede-e%C4%9Fitime-kar-engeli/ar-AA2kDMdL",
+     "baslik": "Ağrı’da 5 ilçede eğitime kar engeli",
+     "tarih": "2026-12-30T18:51+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T13:09+03:00",
-   "surum": 39,
+   "guncelleme": "2026-12-31T15:00+03:00",
+   "surum": 40,
    "bildirim": {
-    "surum": 39
+    "surum": 40
    }
   },
   {
