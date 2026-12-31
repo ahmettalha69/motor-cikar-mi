@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T08:45+03:00",
+ "guncelleme": "2026-12-31T08:59+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -3390,13 +3390,19 @@
      "baslik": "Kar tatili açıklanan şehirlerin listesi",
      "tarih": "2026-12-30T13:16+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.ulusal.com.tr/yurt/31-aralikta-5-ilcede-egitime-ara-verildi-15107155",
+     "baslik": "31 Aralık'ta 5 ilçede eğitime ara verildi",
+     "tarih": "2026-12-30T13:53+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T08:45+03:00",
-   "surum": 28,
+   "guncelleme": "2026-12-31T08:59+03:00",
+   "surum": 29,
    "bildirim": {
-    "surum": 28
+    "surum": 29
    }
   },
   {
