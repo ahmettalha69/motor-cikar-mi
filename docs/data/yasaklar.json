@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T03:52+03:00",
+ "guncelleme": "2026-12-31T04:06+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -3085,13 +3085,19 @@
      "baslik": "Eğitime kar engeli! Tatil kararları peş peşe geldi",
      "tarih": "2026-12-30T07:14+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/guncel/haber-valilik-hakkari-merkez-ve-yuksekova-da-egitime-31-20577037/",
+     "baslik": "Valilik, Hakkari merkez ve Yüksekova'da eğitime 31 Aralık'ta ara verildiğini duyurdu",
+     "tarih": "2026-12-30T17:15+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-31T02:15+03:00",
-   "surum": 67,
+   "guncelleme": "2026-12-31T04:06+03:00",
+   "surum": 68,
    "bildirim": {
-    "surum": 67
+    "surum": 68
    }
   },
   {
