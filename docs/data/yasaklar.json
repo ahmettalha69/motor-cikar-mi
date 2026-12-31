@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T10:38+03:00",
+ "guncelleme": "2026-12-31T10:52+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -190,7 +190,7 @@
    ],
    "dogrulandi": false,
    "kesin": true,
-   "son_teyit": "2026-12-30T04:59+03:00",
+   "son_teyit": "2026-12-30T15:22+03:00",
    "ozet": "Ağrı Valiliği'nden 31 Aralık'ta 5 ilçede kar tatili ve motokurye yasağı",
    "kaynaklar": [
     {
@@ -210,15 +210,21 @@
      "baslik": "Ağrı Valiliği'nden 31 Aralık'ta 5 ilçede kar tatili ve motokurye yasağı",
      "tarih": "2026-12-30T04:59+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sonhaberler.com/agrida-kar-tatili-okullar-kapatildi-motokuryelerin-trafige-cikisi-yasaklandi-haber-914705",
+     "baslik": "Ağrı'da kar tatili! Okullar kapatıldı, motokuryelerin trafiğe çıkışı yasaklandı",
+     "tarih": "2026-12-30T15:22+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T00:11+03:00",
-   "surum": 4,
+   "guncelleme": "2026-12-31T10:52+03:00",
+   "surum": 5,
    "bildirim": {
     "yeni": true,
     "bitti": true,
-    "surum": 4
+    "surum": 5
    }
   },
   {
@@ -3572,13 +3578,19 @@
      "baslik": "Ağrı Merkez ve 4 İlçede Kar Tatili: Eğitime Bir Gün Ara Verildi",
      "tarih": "2026-12-30T18:00+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.sonhaberler.com/agrida-kar-tatili-okullar-kapatildi-motokuryelerin-trafige-cikisi-yasaklandi-haber-914705",
+     "baslik": "Ağrı'da kar tatili! Okullar kapatıldı, motokuryelerin trafiğe çıkışı yasaklandı",
+     "tarih": "2026-12-30T15:22+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T10:38+03:00",
-   "surum": 34,
+   "guncelleme": "2026-12-31T10:52+03:00",
+   "surum": 35,
    "bildirim": {
-    "surum": 34
+    "surum": 35
    }
   },
   {
