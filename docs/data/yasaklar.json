@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T09:27+03:00",
+ "guncelleme": "2026-12-31T09:41+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -2190,13 +2190,19 @@
      "baslik": "Kar tatili açıklanan şehirlerin listesi",
      "tarih": "2026-12-30T13:16+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.nefes.com.tr/bir-ilde-kar-tatili-genisletildi-174716",
+     "baslik": "Bir ilde kar tatili genişletildi",
+     "tarih": "2026-12-30T14:26+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-31T08:45+03:00",
-   "surum": 19,
+   "guncelleme": "2026-12-31T09:41+03:00",
+   "surum": 20,
    "bildirim": {
-    "surum": 19
+    "surum": 20
    }
   },
   {
@@ -2488,13 +2494,19 @@
      "baslik": "Kar tatili açıklanan şehirlerin listesi",
      "tarih": "2026-12-30T13:16+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.hurriyet.com.tr/yerel-haberler/kars/merkez/karsta-olumsuz-hava-kosullari-nedeniyle-egitim-43432447",
+     "baslik": "Kars’ta olumsuz hava koşulları nedeniyle eğitime 1 gün ara verildi",
+     "tarih": "2026-12-30T18:35+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-31T08:45+03:00",
-   "surum": 46,
+   "guncelleme": "2026-12-31T09:41+03:00",
+   "surum": 47,
    "bildirim": {
-    "surum": 46
+    "surum": 47
    }
   },
   {
