@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T12:56+03:00",
+ "guncelleme": "2026-12-31T13:09+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -3608,13 +3608,19 @@
      "baslik": "Ağrı'da okulların bir gün tatil edilmesi çocuklara kar sevinci yaşattı",
      "tarih": "2026-12-30T17:34+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/a%C4%9Fr%C4%B1-da-okullar-tatil-edildi-%C3%A7ocuklar-kar%C4%B1n-tad%C4%B1n%C4%B1-%C3%A7%C4%B1kard%C4%B1/ar-AA2kFt31",
+     "baslik": "Ağrı’da okullar tatil edildi, çocuklar karın tadını çıkardı",
+     "tarih": "2026-12-31T04:31+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T12:56+03:00",
-   "surum": 38,
+   "guncelleme": "2026-12-31T13:09+03:00",
+   "surum": 39,
    "bildirim": {
-    "surum": 38
+    "surum": 39
    }
   },
   {
