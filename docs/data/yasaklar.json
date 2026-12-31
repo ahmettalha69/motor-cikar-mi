@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T10:52+03:00",
+ "guncelleme": "2026-12-31T11:05+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -3584,13 +3584,19 @@
      "baslik": "Ağrı'da kar tatili! Okullar kapatıldı, motokuryelerin trafiğe çıkışı yasaklandı",
      "tarih": "2026-12-30T15:22+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.msn.com/tr-tr/haber/other/bir-ilimizde-kar-tatili-sadece-%C3%B6%C4%9Frencileri-kapsam%C4%B1yor/ar-AA2kEFMM",
+     "baslik": "Bir ilimizde kar tatili! Sadece öğrencileri kapsamıyor",
+     "tarih": "2026-12-31T00:29+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T10:52+03:00",
-   "surum": 35,
+   "guncelleme": "2026-12-31T11:05+03:00",
+   "surum": 36,
    "bildirim": {
-    "surum": 35
+    "surum": 36
    }
   },
   {
