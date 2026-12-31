@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T12:42+03:00",
+ "guncelleme": "2026-12-31T12:56+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -3596,13 +3596,25 @@
      "baslik": "Bir ilimizde kar tatili! Sadece öğrencileri kapsamıyor",
      "tarih": "2026-12-31T00:29+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.gazeterize.com/agrida-okullar-tatil-edildi-cocuklar-karin-tadini-cikardi",
+     "baslik": "Ağrı'da okullar tatil edildi, çocuklar karın tadını çıkardı",
+     "tarih": "2026-12-30T17:31+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.sondakika.com/cevre/haber-agri-da-okullarin-bir-gun-tatil-edilmesi-cocuklara-20578830/",
+     "baslik": "Ağrı'da okulların bir gün tatil edilmesi çocuklara kar sevinci yaşattı",
+     "tarih": "2026-12-30T17:34+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T11:05+03:00",
-   "surum": 36,
+   "guncelleme": "2026-12-31T12:56+03:00",
+   "surum": 38,
    "bildirim": {
-    "surum": 36
+    "surum": 38
    }
   },
   {
