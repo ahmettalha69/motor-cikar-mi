@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T07:20+03:00",
+ "guncelleme": "2026-12-31T07:35+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -9,7 +9,8 @@
    "bitis": "2027-01-01T08:00+03:00",
    "bitis_turu": "saat",
    "kapsam": [
-    "motokurye"
+    "motokurye",
+    "motosiklet"
    ],
    "dogrulandi": false,
    "kesin": true,
@@ -21,14 +22,20 @@
      "baslik": "Bazı illerde kar nedeniyle eğitime bir gün ara verildi",
      "tarih": "2026-12-30T15:24+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://dogruhaber.com.tr/valiliklerden-art-arda-acikalamalar-cok-sayida-ilde-egitime-ara-verildi",
+     "baslik": "Valiliklerden art arda açıkalamalar! Çok sayıda ilde eğitime ara verildi!",
+     "tarih": "2026-12-30T12:10+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:57+03:00",
-   "guncelleme": "2026-12-30T23:57+03:00",
-   "surum": 1,
+   "guncelleme": "2026-12-31T07:35+03:00",
+   "surum": 2,
    "bildirim": {
     "yeni": true,
-    "surum": 1
+    "surum": 2
    }
   },
   {
@@ -2161,6 +2168,7 @@
    "plaka": 36,
    "il": "Kars",
    "gunler": [
+    "2026-12-30",
     "2026-12-31",
     "2027-01-01"
    ],
@@ -2420,13 +2428,19 @@
      "baslik": "Kars ve Hakkari’de Eğitime Kar Engeli",
      "tarih": "2026-12-30T10:03+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://dogruhaber.com.tr/valiliklerden-art-arda-acikalamalar-cok-sayida-ilde-egitime-ara-verildi",
+     "baslik": "Valiliklerden art arda açıkalamalar! Çok sayıda ilde eğitime ara verildi!",
+     "tarih": "2026-12-30T12:10+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-31T06:52+03:00",
-   "surum": 42,
+   "guncelleme": "2026-12-31T07:35+03:00",
+   "surum": 43,
    "bildirim": {
-    "surum": 42
+    "surum": 43
    }
   },
   {
