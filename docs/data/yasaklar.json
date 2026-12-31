@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T12:01+03:00",
+ "guncelleme": "2026-12-31T12:15+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -2264,13 +2264,19 @@
      "baslik": "Van'da kar nedeniyle 92 yerleşim yolu kapandı, bazı ilçelerde okullar tatil edildi",
      "tarih": "2026-12-30T13:59+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.milliyet.com.tr/yerel-haberler/van/vanin-3-ilcesinde-tum-okullar-bir-ilcede-ise-7835406",
+     "baslik": "Van'ın 3 ilçesinde tüm okullar, bir ilçede ise taşımalı eğitime kar tatili",
+     "tarih": "2026-12-30T16:58+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-31T10:24+03:00",
-   "surum": 24,
+   "guncelleme": "2026-12-31T12:15+03:00",
+   "surum": 25,
    "bildirim": {
-    "surum": 24
+    "surum": 25
    }
   },
   {
