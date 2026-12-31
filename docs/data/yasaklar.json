@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T10:09+03:00",
+ "guncelleme": "2026-12-31T10:24+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -36,6 +36,36 @@
    "bildirim": {
     "yeni": true,
     "surum": 2
+   }
+  },
+  {
+   "id": "36-202612310000",
+   "plaka": 36,
+   "il": "Kars",
+   "baslangic": "2026-12-31T00:00+03:00",
+   "bitis": "2027-01-01T08:00+03:00",
+   "bitis_turu": "saat",
+   "kapsam": [
+    "motosiklet"
+   ],
+   "dogrulandi": false,
+   "kesin": true,
+   "son_teyit": "2026-12-30T19:00+03:00",
+   "ozet": "7 ilde eğitime kar engeli",
+   "kaynaklar": [
+    {
+     "url": "https://www.cinarinsesi.com/7-ilde-egitime-kar-engeli-1-304821h.htm",
+     "baslik": "7 ilde eğitime kar engeli",
+     "tarih": "2026-12-30T19:00+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2026-12-31T10:24+03:00",
+   "guncelleme": "2026-12-31T10:24+03:00",
+   "surum": 1,
+   "bildirim": {
+    "yeni": true,
+    "surum": 1
    }
   },
   {
@@ -2067,6 +2097,7 @@
    "plaka": 65,
    "il": "Van",
    "gunler": [
+    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
@@ -2214,13 +2245,19 @@
      "baslik": "Eğitime kar engeli: 4 ilimizde birçok ilçe ve il genelinde eğitime ara verildi!",
      "tarih": "2026-12-30T14:35+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.haberler.com/guncel/van-da-kar-nedeniyle-92-yerlesim-yolu-kapandi-bazi-20577496-haberi/",
+     "baslik": "Van'da kar nedeniyle 92 yerleşim yolu kapandı, bazı ilçelerde okullar tatil edildi",
+     "tarih": "2026-12-30T13:59+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-31T10:09+03:00",
-   "surum": 23,
+   "guncelleme": "2026-12-31T10:24+03:00",
+   "surum": 24,
    "bildirim": {
-    "surum": 23
+    "surum": 24
    }
   },
   {
@@ -2536,13 +2573,25 @@
      "baslik": "Eğitime kar engeli: 4 ilimizde birçok ilçe ve il genelinde eğitime ara verildi!",
      "tarih": "2026-12-30T14:35+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.posta.com.tr/yerel-haberler/kars/merkez/karsta-olumsuz-hava-kosullari-nedeniyle-egitim-3082851",
+     "baslik": "Kars’ta olumsuz hava koşulları nedeniyle eğitime 1 gün ara verildi",
+     "tarih": "2026-12-30T04:10+03:00",
+     "tur": "haber"
+    },
+    {
+     "url": "https://www.cinarinsesi.com/7-ilde-egitime-kar-engeli-1-304821h.htm",
+     "baslik": "7 ilde eğitime kar engeli",
+     "tarih": "2026-12-30T19:00+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-31T10:09+03:00",
-   "surum": 50,
+   "guncelleme": "2026-12-31T10:24+03:00",
+   "surum": 52,
    "bildirim": {
-    "surum": 50
+    "surum": 52
    }
   },
   {
