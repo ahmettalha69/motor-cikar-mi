@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T02:59+03:00",
+ "guncelleme": "2027-01-01T03:12+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -2282,13 +2282,19 @@
      "baslik": "Van'ın 3 ilçesinde tüm okullar, bir ilçede ise taşımalı eğitime kar tatili",
      "tarih": "2026-12-30T18:44+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.gercekhaberci.com/gundem/doguda-kar-tatili-5-ilde-okullar-kapandi-kamu-personeline-izin/274124",
+     "baslik": "Doğu'da kar tatili: 5 ilde okullar kapandı, kamu personeline izin",
+     "tarih": "2026-12-31T11:24+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-26T20:44+03:00",
-   "guncelleme": "2026-12-31T14:32+03:00",
-   "surum": 27,
+   "guncelleme": "2027-01-01T03:12+03:00",
+   "surum": 28,
    "bildirim": {
-    "surum": 27
+    "surum": 28
    }
   },
   {
@@ -2616,13 +2622,19 @@
      "baslik": "7 ilde eğitime kar engeli",
      "tarih": "2026-12-30T19:00+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.gercekhaberci.com/gundem/doguda-kar-tatili-5-ilde-okullar-kapandi-kamu-personeline-izin/274124",
+     "baslik": "Doğu'da kar tatili: 5 ilde okullar kapandı, kamu personeline izin",
+     "tarih": "2026-12-31T11:24+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T20:14+03:00",
-   "guncelleme": "2026-12-31T10:24+03:00",
-   "surum": 52,
+   "guncelleme": "2027-01-01T03:12+03:00",
+   "surum": 53,
    "bildirim": {
-    "surum": 52
+    "surum": 53
    }
   },
   {
@@ -2738,11 +2750,17 @@
      "baslik": "Eğitime kar engeli: 4 ilimizde birçok ilçe ve il genelinde eğitime ara verildi!",
      "tarih": "2026-12-30T14:35+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.gercekhaberci.com/gundem/doguda-kar-tatili-5-ilde-okullar-kapandi-kamu-personeline-izin/274124",
+     "baslik": "Doğu'da kar tatili: 5 ilde okullar kapandı, kamu personeline izin",
+     "tarih": "2026-12-31T11:24+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T22:48+03:00",
-   "guncelleme": "2026-12-31T10:09+03:00",
-   "surum": 17,
+   "guncelleme": "2027-01-01T03:12+03:00",
+   "surum": 18,
    "bildirim": {
     "surum": 17
    }
@@ -3371,11 +3389,17 @@
      "baslik": "Eğitime kar engeli: 4 ilimizde birçok ilçe ve il genelinde eğitime ara verildi!",
      "tarih": "2026-12-30T14:35+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.gercekhaberci.com/gundem/doguda-kar-tatili-5-ilde-okullar-kapandi-kamu-personeline-izin/274124",
+     "baslik": "Doğu'da kar tatili: 5 ilde okullar kapandı, kamu personeline izin",
+     "tarih": "2026-12-31T11:24+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-28T22:15+03:00",
-   "guncelleme": "2026-12-31T10:09+03:00",
-   "surum": 75,
+   "guncelleme": "2027-01-01T03:12+03:00",
+   "surum": 76,
    "bildirim": {
     "surum": 75
    }
@@ -3644,11 +3668,17 @@
      "baslik": "Ağrı Merkez'de Kar Yağışı Nedeniyle Okullar Bir Gün Tatil Edildi",
      "tarih": "2026-12-31T07:41+03:00",
      "tur": "haber"
+    },
+    {
+     "url": "https://www.gercekhaberci.com/gundem/doguda-kar-tatili-5-ilde-okullar-kapandi-kamu-personeline-izin/274124",
+     "baslik": "Doğu'da kar tatili: 5 ilde okullar kapandı, kamu personeline izin",
+     "tarih": "2026-12-31T11:24+03:00",
+     "tur": "haber"
     }
    ],
    "olusturma": "2026-12-30T23:02+03:00",
-   "guncelleme": "2026-12-31T18:28+03:00",
-   "surum": 42,
+   "guncelleme": "2027-01-01T03:12+03:00",
+   "surum": 43,
    "bildirim": {
     "surum": 42
    }
