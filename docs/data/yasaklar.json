@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T18:18+03:00",
+ "guncelleme": "2027-01-01T18:32+03:00",
  "kayitlar": [
   {
    "id": "36-202612310800",
@@ -2106,6 +2106,36 @@
    "surum": 3,
    "bildirim": {
     "surum": 3
+   }
+  },
+  {
+   "id": "65-tatil-2027-01-08",
+   "plaka": 65,
+   "il": "Van",
+   "gunler": [
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12"
+   ],
+   "kapsam": "bazı ilçeler",
+   "dogrulandi": false,
+   "kesin": true,
+   "ozet": "O İlçede Eğitime 5 gün ara verildi",
+   "kaynaklar": [
+    {
+     "url": "https://www.sivasmemleket.com.tr/genel/o-ilcede-egitime-5-gun-ara-verildi/229671",
+     "baslik": "O İlçede Eğitime 5 gün ara verildi",
+     "tarih": "2026-12-31T23:09+03:00",
+     "tur": "haber"
+    }
+   ],
+   "olusturma": "2027-01-01T18:32+03:00",
+   "guncelleme": "2027-01-01T18:32+03:00",
+   "surum": 1,
+   "bildirim": {
+    "surum": 1
    }
   },
   {
